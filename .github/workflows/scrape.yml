@@ -32,6 +32,7 @@ jobs:
           git config user.email "woninga-bot@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "Stand bijgewerkt"
+          git pull --rebase --autostash -q
           git push
           if [ -n "$API_URL" ]; then curl -fsS -L -m 120 "${API_URL}?actie=ronde&sha=$(git rev-parse HEAD)" || echo "meldingen niet bereikt"; fi
       - name: Andere sites verkennen
@@ -43,4 +44,5 @@ jobs:
         run: |
           git add data
           git diff --cached --quiet || git commit -m "Andere sites verkend"
+          git pull --rebase --autostash -q
           git push
