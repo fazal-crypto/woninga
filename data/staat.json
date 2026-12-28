@@ -14527,7 +14527,7 @@
     "1456607b1094bcef": {
       "id": "1456607b1094bcef",
       "url": "https://www.123wonen.nl/huur/baarn/half-vrijstaand/nieuw+schoonoordstraat-2547-10",
-      "titel": "Nieuw Schoonoordstraat",
+      "titel": "Schoonoordstraat",
       "stad": "Baarn",
       "wijk": "",
       "postcode": "",
@@ -29932,7 +29932,7 @@
     "e50f04746aed468b": {
       "id": "e50f04746aed468b",
       "url": "https://zenhomerentals.nl/rental-listings/johan_van_hasseltkade_for_rent_amsterdam/",
-      "titel": "Johan van Hasseltkade For Rent",
+      "titel": "Johan van Hasseltkade",
       "stad": "Amsterdam",
       "wijk": "",
       "postcode": "",
@@ -29949,7 +29949,7 @@
     "a056fe7724ec5573": {
       "id": "a056fe7724ec5573",
       "url": "https://zenhomerentals.nl/rental-listings/runstraat-27-2-apartment-for-rent/",
-      "titel": "Runstraat 27 2 Apartment For Rent",
+      "titel": "Runstraat 27 2",
       "stad": "Amsterdam",
       "wijk": "",
       "postcode": "",
@@ -30002,7 +30002,7 @@
     "799c5841592cddb4": {
       "id": "799c5841592cddb4",
       "url": "https://zenhomerentals.nl/rental-listings/albatrospad-apartment-for-rent-amsterdam/",
-      "titel": "Albatrospad Apartment For Rent",
+      "titel": "Albatrospad",
       "stad": "Amsterdam",
       "wijk": "",
       "postcode": "",
@@ -35376,7 +35376,7 @@
     "8f87991eba811e65": {
       "id": "8f87991eba811e65",
       "url": "https://zenhomerentals.nl/rental-listings/kuipersstraat-apartment-for-rent-amsterdam/",
-      "titel": "Kuipersstraat Apartment For Rent",
+      "titel": "Kuipersstraat",
       "stad": "Amsterdam",
       "wijk": "",
       "postcode": "",
@@ -35393,7 +35393,7 @@
     "c59119cae7429d1a": {
       "id": "c59119cae7429d1a",
       "url": "https://zenhomerentals.nl/rental-listings/rapenburg-apartment-for-rent-amsterdam/",
-      "titel": "Rapenburg Apartment For Rent",
+      "titel": "Rapenburg",
       "stad": "Amsterdam",
       "wijk": "",
       "postcode": "",
@@ -35428,7 +35428,7 @@
     "24779a00931b84c1": {
       "id": "24779a00931b84c1",
       "url": "https://zenhomerentals.nl/rental-listings/rietlandpark-apartment-for-rent-amsterdam/",
-      "titel": "Rietlandpark Apartment For Rent",
+      "titel": "Rietlandpark",
       "stad": "Amsterdam",
       "wijk": "",
       "postcode": "",
@@ -35967,7 +35967,7 @@
     "27f9f70d40cd4407": {
       "id": "27f9f70d40cd4407",
       "url": "https://zenhomerentals.nl/rental-listings/funenpark-apartment-for-rent-amsterdam/",
-      "titel": "Funenpark Apartment For Rent",
+      "titel": "Funenpark",
       "stad": "Amsterdam",
       "wijk": "",
       "postcode": "",
@@ -36018,7 +36018,7 @@
     "621ea201b46d2b85": {
       "id": "621ea201b46d2b85",
       "url": "https://zenhomerentals.nl/rental-listings/van-nijenrodeweg-apartment-for-rent-amsterdam/",
-      "titel": "Van Nijenrodeweg Apartment For Rent",
+      "titel": "Van Nijenrodeweg",
       "stad": "Amsterdam",
       "wijk": "",
       "postcode": "",
@@ -36035,7 +36035,7 @@
     "a234c14148d22f3e": {
       "id": "a234c14148d22f3e",
       "url": "https://zenhomerentals.nl/rental-listings/herengracht-apartment-for-rent-amsterdam/",
-      "titel": "Herengracht Apartment For Rent",
+      "titel": "Herengracht",
       "stad": "Amsterdam",
       "wijk": "",
       "postcode": "",
@@ -36052,7 +36052,7 @@
     "7b0e7f36b37d15e3": {
       "id": "7b0e7f36b37d15e3",
       "url": "https://zenhomerentals.nl/rental-listings/wijttenbachstraat-apartment-for-rent-amsterdam/",
-      "titel": "Wijttenbachstraat Apartment For Rent",
+      "titel": "Wijttenbachstraat",
       "stad": "Amsterdam",
       "wijk": "",
       "postcode": "",
@@ -41420,7 +41420,7 @@
     "818126454f9e8257": {
       "id": "818126454f9e8257",
       "url": "https://hopmanswonen.nl/object/dorpsstraat-breskens-h107290584/",
-      "titel": "Dorpsstraat Breskens",
+      "titel": "Dorpsstraat",
       "stad": "Breskens",
       "wijk": "",
       "postcode": "",
@@ -46377,8 +46377,8 @@
     "ff4828edcbcb324c": {
       "id": "ff4828edcbcb324c",
       "url": "https://rabhousing.nl/Object/utrecht-lucasbolwerk-18a/",
-      "titel": "Utrecht, Lucasbolwerk 18A – De Muzen",
-      "stad": "Nederland Slaapkamers",
+      "titel": "Lucasbolwerk 18A – De Muzen",
+      "stad": "Utrecht",
       "wijk": "",
       "postcode": "3512 EH",
       "huur": 3000,
@@ -61214,42 +61214,6 @@
       "nagekeken": true,
       "melden": true
     },
-    "08fcca707876c541": {
-      "id": "08fcca707876c541",
-      "url": "https://caresto.com/property/roodeweg-2/",
-      "titel": "Roodeweg",
-      "stad": "",
-      "wijk": "",
-      "postcode": "",
-      "huur": 1000,
-      "m2": 259,
-      "kamers": 2,
-      "type": "Appartement",
-      "oplevering": "",
-      "bron": "caresto.com",
-      "eerstGezien": "2026-12-28T21:47:44.353Z",
-      "laatstGezien": "2026-12-28T21:47:44.353Z",
-      "melden": true,
-      "nagekeken": true
-    },
-    "88c8e0cbc29a8637": {
-      "id": "88c8e0cbc29a8637",
-      "url": "https://caresto.com/property/schouwburgweg/",
-      "titel": "Schouwburgweg",
-      "stad": "",
-      "wijk": "",
-      "postcode": "",
-      "huur": 1062,
-      "m2": 259,
-      "kamers": 2,
-      "type": "Appartement",
-      "oplevering": "",
-      "bron": "caresto.com",
-      "eerstGezien": "2026-12-28T21:47:44.355Z",
-      "laatstGezien": "2026-12-28T21:47:44.355Z",
-      "melden": true,
-      "nagekeken": true
-    },
     "50a6fd38266d2dc9": {
       "id": "50a6fd38266d2dc9",
       "url": "https://www.firstclasshousing.nl/en-gb/woning/zaandam-irene-vorrinkplein-H00352730955",
@@ -61589,24 +61553,6 @@
       "bron": "Domica",
       "eerstGezien": "2026-12-28T21:48:27.228Z",
       "laatstGezien": "2026-12-28T21:48:27.228Z",
-      "nagekeken": true,
-      "melden": true
-    },
-    "ed984e6926c41c09": {
-      "id": "ed984e6926c41c09",
-      "url": "https://geurtsmakelaars.nl/woning/hillegom-deltahof-4/",
-      "titel": "Deltahof 4 - Geurts Makelaars",
-      "stad": "Hillegom",
-      "wijk": "",
-      "postcode": "2182 ER",
-      "huur": 1046,
-      "m2": 303,
-      "kamers": 4,
-      "type": "Appartement",
-      "oplevering": "",
-      "bron": "geurtsmakelaars.nl",
-      "eerstGezien": "2026-12-28T21:48:30.703Z",
-      "laatstGezien": "2026-12-28T21:48:30.703Z",
       "nagekeken": true,
       "melden": true
     },
@@ -62843,6 +62789,114 @@
       "laatstGezien": "2026-12-28T21:49:57.948Z",
       "nagekeken": true,
       "melden": true
+    },
+    "2e4b80b8579399fd": {
+      "id": "2e4b80b8579399fd",
+      "url": "https://www.bpd.nl/actueel/persberichten/rabobank-neemt-via-bpd-2828-huurwoningen-over-van-vesteda",
+      "titel": "Rabobank neemt via BPD 2828 huurwoningen over van Vesteda",
+      "stad": "",
+      "wijk": "",
+      "postcode": "",
+      "huur": 1200,
+      "m2": null,
+      "kamers": null,
+      "type": "Woning",
+      "oplevering": "",
+      "bron": "bemog.nl",
+      "eerstGezien": "2026-12-28T21:51:00.760Z",
+      "laatstGezien": "2026-12-28T21:51:00.760Z",
+      "nagekeken": true,
+      "melden": false
+    },
+    "b60edf1fda30cf54": {
+      "id": "b60edf1fda30cf54",
+      "url": "https://www.bpd.nl/actueel/persberichten/15000-middeldure-huurwoningen-voor-oplossing-woningtekort",
+      "titel": "15.000 middeldure huurwoningen voor oplossing woningtekort",
+      "stad": "",
+      "wijk": "",
+      "postcode": "",
+      "huur": 1250,
+      "m2": null,
+      "kamers": null,
+      "type": "Woning",
+      "oplevering": "",
+      "bron": "bemog.nl",
+      "eerstGezien": "2026-12-28T21:51:03.667Z",
+      "laatstGezien": "2026-12-28T21:51:03.667Z",
+      "nagekeken": true,
+      "melden": false
+    },
+    "f93656523dc0c05c": {
+      "id": "f93656523dc0c05c",
+      "url": "https://www.bpd.nl/actueel/persberichten/duizendste-middenhuurwoning-bpd-woningfonds-in-verhuur",
+      "titel": "Havenkade",
+      "stad": "Nijmegen",
+      "wijk": "",
+      "postcode": "",
+      "huur": 1000,
+      "m2": null,
+      "kamers": 3,
+      "type": "Woning",
+      "oplevering": "",
+      "bron": "bemog.nl",
+      "eerstGezien": "2026-12-28T21:51:09.279Z",
+      "laatstGezien": "2026-12-28T21:51:09.279Z",
+      "nagekeken": true,
+      "melden": false
+    },
+    "60909ced5b609582": {
+      "id": "60909ced5b609582",
+      "url": "https://www.bpd.nl/actueel/persberichten/voor-het-eerst-online-inschrijven-voor-huurwoningen-bpd-woningfonds",
+      "titel": "Voor het eerst online inschrijven voor huurwoningen BPD Woningfonds",
+      "stad": "Waddinxveen",
+      "wijk": "",
+      "postcode": "",
+      "huur": 995,
+      "m2": null,
+      "kamers": 3,
+      "type": "Woning",
+      "oplevering": "",
+      "bron": "bemog.nl",
+      "eerstGezien": "2026-12-28T21:51:12.106Z",
+      "laatstGezien": "2026-12-28T21:51:12.106Z",
+      "nagekeken": true,
+      "melden": false
+    },
+    "2ffed7837a8fd9cc": {
+      "id": "2ffed7837a8fd9cc",
+      "url": "https://www.ekz.nl/woning/uithoorn-boterbloem-14/",
+      "titel": "Boterbloem 14",
+      "stad": "Uithoorn",
+      "wijk": "",
+      "postcode": "1422 CB",
+      "huur": 372,
+      "m2": 84,
+      "kamers": 3,
+      "type": "Woning",
+      "oplevering": "",
+      "bron": "ekz.nl",
+      "eerstGezien": "2026-12-28T21:54:11.938Z",
+      "laatstGezien": "2026-12-28T21:54:11.938Z",
+      "nagekeken": true,
+      "melden": false
+    },
+    "fb01bd60ff68ef75": {
+      "id": "fb01bd60ff68ef75",
+      "url": "https://www.ekz.nl/woning/amstelveen-felix-de-nobelhof-38/",
+      "titel": "Amstelveen – Felix de Nobelhof 38",
+      "stad": "Uithoorn",
+      "wijk": "",
+      "postcode": "1422 CB",
+      "huur": 243,
+      "m2": 108,
+      "kamers": 4,
+      "type": "Woning",
+      "oplevering": "",
+      "bron": "ekz.nl",
+      "eerstGezien": "2026-12-28T21:54:30.229Z",
+      "laatstGezien": "2026-12-28T21:54:30.229Z",
+      "nagekeken": true,
+      "melden": false
     }
   },
   "bronnen": {
@@ -63166,10 +63220,12 @@
     },
     "Rental Rotterdam": {
       "paginas": {},
-      "pauzeTot": 1798485051348,
-      "laatst": 1798463451348,
+      "pauzeTot": 1798516212706,
+      "laatst": 1798494612706,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516212706
     },
     "Rotterdam Apartments": {
       "paginas": {
@@ -63686,10 +63742,12 @@
     },
     "Amstel Housing": {
       "paginas": {},
-      "pauzeTot": 1798485050878,
-      "laatst": 1798463450878,
+      "pauzeTot": 1798516212687,
+      "laatst": 1798494612687,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516212687
     },
     "HB Housing": {
       "paginas": {
@@ -63740,10 +63798,12 @@
     },
     "Brockhoff": {
       "paginas": {},
-      "laatst": 1798460029583,
+      "laatst": 1798494616615,
       "status": "geweigerd",
       "gevonden": 0,
-      "pauzeTot": 1798481629583
+      "pauzeTot": 1798516216615,
+      "missers": 1,
+      "ontdekNa": 1798516216615
     },
     "Lankhuijzen": {
       "paginas": {},
@@ -64685,17 +64745,21 @@
     },
     "Housing Agency": {
       "paginas": {},
-      "pauzeTot": 1798480530260,
-      "laatst": 1798458930260,
+      "pauzeTot": 1798516211364,
+      "laatst": 1798494611364,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516211364
     },
     "ADD Makelaardij": {
       "paginas": {},
-      "pauzeTot": 1798480530165,
-      "laatst": 1798458930165,
+      "pauzeTot": 1798516209542,
+      "laatst": 1798494609542,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516209542
     },
     "Homecrew": {
       "paginas": {
@@ -64715,10 +64779,12 @@
     },
     "Inter Immo": {
       "paginas": {},
-      "pauzeTot": 1798480530173,
-      "laatst": 1798458930173,
+      "pauzeTot": 1798516209675,
+      "laatst": 1798494609675,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516209675
     },
     "Koops Makelaardij": {
       "paginas": {}
@@ -65083,10 +65149,12 @@
     },
     "Makelaardij Stek": {
       "paginas": {},
-      "pauzeTot": 1798480533519,
-      "laatst": 1798458933519,
+      "pauzeTot": 1798516209666,
+      "laatst": 1798494609666,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516209666
     },
     "Novem Vastgoed": {
       "paginas": {},
@@ -65318,10 +65386,12 @@
     },
     "SOOF Verhuurmakelaar": {
       "paginas": {},
-      "pauzeTot": 1798480538929,
-      "laatst": 1798458938929,
+      "pauzeTot": 1798516209669,
+      "laatst": 1798494609669,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516209669
     },
     "Fix Vastgoed": {
       "paginas": {},
@@ -65986,17 +66056,21 @@
     },
     "The Property Agency": {
       "paginas": {},
-      "pauzeTot": 1798480550140,
-      "laatst": 1798458950140,
+      "pauzeTot": 1798516209671,
+      "laatst": 1798494609671,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516209671
     },
     "Valerius Rentals": {
       "paginas": {},
-      "pauzeTot": 1798480549850,
-      "laatst": 1798458949850,
+      "pauzeTot": 1798516209626,
+      "laatst": 1798494609626,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516209626
     },
     "Visch & Van Zeggelaar": {
       "paginas": {},
@@ -66025,10 +66099,12 @@
     },
     "At Home Vastgoed Beheer": {
       "paginas": {},
-      "pauzeTot": 1798480551858,
-      "laatst": 1798458951858,
+      "pauzeTot": 1798516211581,
+      "laatst": 1798494611581,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516211581
     },
     "EHR": {
       "paginas": {
@@ -66048,10 +66124,12 @@
     },
     "Rent an Apartment": {
       "paginas": {},
-      "pauzeTot": 1798480553950,
-      "laatst": 1798458953950,
+      "pauzeTot": 1798516209749,
+      "laatst": 1798494609749,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516209749
     },
     "Realestate.nl": {
       "paginas": {},
@@ -66565,10 +66643,12 @@
     },
     "KI-Makelaardij": {
       "paginas": {},
-      "pauzeTot": 1798480561792,
-      "laatst": 1798458961792,
+      "pauzeTot": 1798516209744,
+      "laatst": 1798494609744,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516209744
     },
     "Housing Totaal": {
       "paginas": {},
@@ -66679,10 +66759,12 @@
     },
     "Fischer Verhuur": {
       "paginas": {},
-      "pauzeTot": 1798480564673,
-      "laatst": 1798458964673,
+      "pauzeTot": 1798516209716,
+      "laatst": 1798494609716,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516209716
     },
     "Ditters Makelaars": {
       "paginas": {
@@ -66749,10 +66831,12 @@
     },
     "codomo.eu": {
       "paginas": {},
-      "pauzeTot": 1798480566280,
-      "laatst": 1798458966280,
+      "pauzeTot": 1798516209841,
+      "laatst": 1798494609841,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516209841
     },
     "Roofz The Cohesion": {
       "paginas": {},
@@ -67076,10 +67160,12 @@
     },
     "Xior Student Housing": {
       "paginas": {},
-      "pauzeTot": 1798480572174,
-      "laatst": 1798458972174,
+      "pauzeTot": 1798516209770,
+      "laatst": 1798494609770,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516209770
     },
     "THE FIZZ Leiden": {
       "paginas": {},
@@ -67181,10 +67267,12 @@
     },
     "Student Housing The Hague": {
       "paginas": {},
-      "pauzeTot": 1798480574662,
-      "laatst": 1798458974662,
+      "pauzeTot": 1798516210125,
+      "laatst": 1798494610125,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516210125
     },
     "Homey Housing": {
       "paginas": {},
@@ -67196,10 +67284,12 @@
     },
     "Room to Rent": {
       "paginas": {},
-      "pauzeTot": 1798480574787,
-      "laatst": 1798458974787,
+      "pauzeTot": 1798516210062,
+      "laatst": 1798494610062,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516210062
     },
     "Stayokay Student Stay": {
       "paginas": {},
@@ -67549,10 +67639,12 @@
     },
     "Woonnet Rijnmond mid-rent and free sector": {
       "paginas": {},
-      "pauzeTot": 1798480579434,
-      "laatst": 1798458979434,
+      "pauzeTot": 1798516210263,
+      "laatst": 1798494610263,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516210263
     },
     "Woonnet Haaglanden mid-rent": {
       "paginas": {},
@@ -67908,10 +68000,12 @@
     },
     "Expatdesk Nijmegen": {
       "paginas": {},
-      "pauzeTot": 1798480582462,
-      "laatst": 1798458982462,
+      "pauzeTot": 1798516210116,
+      "laatst": 1798494610116,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516210116
     },
     "Dutch Home Hunters": {
       "paginas": {},
@@ -68005,10 +68099,12 @@
     },
     "Huurstek": {
       "paginas": {},
-      "pauzeTot": 1798480584679,
-      "laatst": 1798458984679,
+      "pauzeTot": 1798516211598,
+      "laatst": 1798494611598,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516211598
     },
     "agriteam.nl": {
       "paginas": {},
@@ -68101,10 +68197,12 @@
     },
     "grootnieuweboer.nl": {
       "paginas": {},
-      "pauzeTot": 1798480586368,
-      "laatst": 1798458986368,
+      "pauzeTot": 1798516210181,
+      "laatst": 1798494610181,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516210181
     },
     "jongewaard-meijer.nl": {
       "paginas": {},
@@ -68256,10 +68354,12 @@
     },
     "muldermakelaardij.nl": {
       "paginas": {},
-      "pauzeTot": 1798480587449,
-      "laatst": 1798458987449,
+      "pauzeTot": 1798516210303,
+      "laatst": 1798494610303,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516210303
     },
     "ouwejanvastgoedadvies.nl": {
       "paginas": {},
@@ -68567,10 +68667,12 @@
     },
     "herbrink.nl": {
       "paginas": {},
-      "pauzeTot": 1798480593711,
-      "laatst": 1798458993711,
+      "pauzeTot": 1798516210277,
+      "laatst": 1798494610277,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516210277
     },
     "hetmooistehuis.nl": {
       "paginas": {},
@@ -69625,10 +69727,12 @@
     },
     "cantrijnmakelaardij.nl": {
       "paginas": {},
-      "pauzeTot": 1798480614267,
-      "laatst": 1798459014267,
+      "pauzeTot": 1798516210294,
+      "laatst": 1798494610294,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516210294
     },
     "castelijn-makelaardij.nl": {
       "paginas": {},
@@ -69862,10 +69966,12 @@
     },
     "bijzonderwonen.com": {
       "paginas": {},
-      "pauzeTot": 1798480617045,
-      "laatst": 1798459017045,
+      "pauzeTot": 1798516210378,
+      "laatst": 1798494610378,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516210378
     },
     "hetwaarehuis.nl": {
       "paginas": {},
@@ -70039,10 +70145,12 @@
     },
     "bergenbroek.nl": {
       "paginas": {},
-      "pauzeTot": 1798480618668,
-      "laatst": 1798459018668,
+      "pauzeTot": 1798516210494,
+      "laatst": 1798494610494,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516210494
     },
     "krabben.nl": {
       "paginas": {},
@@ -70218,10 +70326,12 @@
     },
     "vanbrero-breugem.nl": {
       "paginas": {},
-      "pauzeTot": 1798480624496,
-      "laatst": 1798459024496,
+      "pauzeTot": 1798516210419,
+      "laatst": 1798494610419,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516210419
     },
     "vandaalmakelaardij.nl": {
       "paginas": {},
@@ -70378,10 +70488,12 @@
     },
     "fransmulder.nl": {
       "paginas": {},
-      "pauzeTot": 1798480631515,
-      "laatst": 1798459031515,
+      "pauzeTot": 1798516213067,
+      "laatst": 1798494613067,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516213067
     },
     "lydios.nl": {
       "paginas": {},
@@ -70972,10 +71084,12 @@
     },
     "avoort.nl": {
       "paginas": {},
-      "pauzeTot": 1798480644148,
-      "laatst": 1798459044148,
+      "pauzeTot": 1798516210660,
+      "laatst": 1798494610660,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516210660
     },
     "de-munt.nl": {
       "paginas": {},
@@ -71125,10 +71239,12 @@
     },
     "vandermeeradviesgroep.nl": {
       "paginas": {},
-      "pauzeTot": 1798480648084,
-      "laatst": 1798459048084,
+      "pauzeTot": 1798516211568,
+      "laatst": 1798494611568,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516211568
     },
     "vantrigtenpartners.nl": {
       "paginas": {},
@@ -71157,10 +71273,12 @@
     },
     "makelaardijvanwijnen.nl": {
       "paginas": {},
-      "pauzeTot": 1798480649142,
-      "laatst": 1798459049142,
+      "pauzeTot": 1798516210874,
+      "laatst": 1798494610874,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516210874
     },
     "vanwestrhenen.nl": {
       "paginas": {},
@@ -71198,10 +71316,12 @@
     },
     "agricola.nl": {
       "paginas": {},
-      "pauzeTot": 1798480649822,
-      "laatst": 1798459049822,
+      "pauzeTot": 1798516211454,
+      "laatst": 1798494611454,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516211454
     },
     "agrivastgoed.nl": {
       "paginas": {},
@@ -71404,10 +71524,12 @@
     },
     "jillisbaggerman.nl": {
       "paginas": {},
-      "pauzeTot": 1798480654047,
-      "laatst": 1798459054047,
+      "pauzeTot": 1798516211204,
+      "laatst": 1798494611204,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516211204
     },
     "kroezen.nl": {
       "paginas": {},
@@ -72021,10 +72143,12 @@
     },
     "mielankok.nl": {
       "paginas": {},
-      "pauzeTot": 1798480665622,
-      "laatst": 1798459065622,
+      "pauzeTot": 1798516211488,
+      "laatst": 1798494611488,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516211488
     },
     "topar.nl": {
       "paginas": {
@@ -72094,10 +72218,12 @@
     },
     "vastgoedadviesgroep.nl": {
       "paginas": {},
-      "pauzeTot": 1798480667497,
-      "laatst": 1798459067497,
+      "pauzeTot": 1798516211479,
+      "laatst": 1798494611479,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516211479
     },
     "wildeboer.nl": {
       "paginas": {},
@@ -72337,10 +72463,12 @@
     },
     "meer-advies.nl": {
       "paginas": {},
-      "pauzeTot": 1798480670031,
-      "laatst": 1798459070031,
+      "pauzeTot": 1798516211514,
+      "laatst": 1798494611514,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516211514
     },
     "vijfsterrenleiden.nl": {
       "paginas": {},
@@ -73056,10 +73184,12 @@
     },
     "nemass.nl": {
       "paginas": {},
-      "pauzeTot": 1798480684276,
-      "laatst": 1798459084276,
+      "pauzeTot": 1798516211487,
+      "laatst": 1798494611487,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516211487
     },
     "nieuwwestmakelaardij.nl": {
       "paginas": {},
@@ -73266,10 +73396,12 @@
     },
     "coenabsil.nl": {
       "paginas": {},
-      "pauzeTot": 1798480687835,
-      "laatst": 1798459087835,
+      "pauzeTot": 1798516211491,
+      "laatst": 1798494611491,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516211491
     },
     "dronkersvastgoed.nl": {
       "paginas": {},
@@ -73335,10 +73467,12 @@
     },
     "eugeneschreinemachers.nl": {
       "paginas": {},
-      "pauzeTot": 1798480689186,
-      "laatst": 1798459089186,
+      "pauzeTot": 1798516211503,
+      "laatst": 1798494611503,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516211503
     },
     "raemaekers.nl": {
       "paginas": {},
@@ -73818,10 +73952,12 @@
     },
     "matchmakelaars.nl": {
       "paginas": {},
-      "pauzeTot": 1798480697635,
-      "laatst": 1798459097635,
+      "pauzeTot": 1798516211521,
+      "laatst": 1798494611521,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516211521
     },
     "prinsmakelaardij.nl": {
       "paginas": {},
@@ -73872,10 +74008,12 @@
     },
     "vinck-makelaardij.nl": {
       "paginas": {},
-      "pauzeTot": 1798480700456,
-      "laatst": 1798459100456,
+      "pauzeTot": 1798516212694,
+      "laatst": 1798494612694,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516212694
     },
     "wonenmvm.nl": {
       "paginas": {},
@@ -74180,10 +74318,12 @@
     },
     "ansdewijn.nl": {
       "paginas": {},
-      "pauzeTot": 1798480705270,
-      "laatst": 1798459105270,
+      "pauzeTot": 1798516212858,
+      "laatst": 1798494612858,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516212858
     },
     "burglandmakelaars.nl": {
       "paginas": {},
@@ -74415,10 +74555,12 @@
     },
     "roelsemakelaardij.nl": {
       "paginas": {},
-      "pauzeTot": 1798480708769,
-      "laatst": 1798459108769,
+      "pauzeTot": 1798516212611,
+      "laatst": 1798494612611,
       "status": "geweigerd",
-      "gevonden": 0
+      "gevonden": 0,
+      "missers": 1,
+      "ontdekNa": 1798516212611
     },
     "ruijgrok.nl": {
       "paginas": {},
@@ -74922,9 +75064,19 @@
     },
     "wbroecke.nl": {
       "paginas": {},
-      "laatst": 1798460286796,
+      "laatst": 1798494635257,
       "status": "geen-aanbod-gevonden",
-      "gevonden": 0
+      "gevonden": 0,
+      "merk": {
+        "p": 1,
+        "h": 0,
+        "k": 0,
+        "js": false,
+        "s": 0,
+        "o": 0
+      },
+      "missers": 1,
+      "ontdekNa": 1798516235257
     },
     "dejongvastgoed.nl": {
       "paginas": {},
@@ -75251,10 +75403,12 @@
     },
     "dassen.nl": {
       "paginas": {},
-      "laatst": 1798460296300,
+      "laatst": 1798494621856,
       "status": "geweigerd",
       "gevonden": 0,
-      "pauzeTot": 1798481896300
+      "pauzeTot": 1798516221856,
+      "missers": 1,
+      "ontdekNa": 1798516221856
     },
     "rsp.nl": {
       "paginas": {
@@ -75469,27 +75623,27 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494412589,
-      "laatst": 1798472812589,
+      "missers": 2,
+      "ontdekNa": 1798581043636,
+      "laatst": 1798494643636,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "Holland2Stay": {
       "paginas": {},
-      "pauzeTot": 1798494384879,
-      "missers": 1,
-      "ontdekNa": 1798494384879,
-      "laatst": 1798472784879,
+      "pauzeTot": 1798516213509,
+      "missers": 2,
+      "ontdekNa": 1798581013509,
+      "laatst": 1798494613509,
       "status": "geweigerd",
       "gevonden": 0
     },
     "REBO Huurwoning": {
       "paginas": {},
       "detail": "UND_ERR_CONNECT_TIMEOUT",
-      "missers": 1,
-      "ontdekNa": 1798494400641,
-      "laatst": 1798472800641,
+      "missers": 2,
+      "ontdekNa": 1798581031316,
+      "laatst": 1798494631316,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -75525,9 +75679,9 @@
     "BeHousing": {
       "paginas": {},
       "detail": "ENOTFOUND",
-      "missers": 1,
-      "ontdekNa": 1798494382517,
-      "laatst": 1798472782517,
+      "missers": 2,
+      "ontdekNa": 1798581010858,
+      "laatst": 1798494610858,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -75589,36 +75743,36 @@
     "HousingXL": {
       "paginas": {},
       "detail": "ECONNREFUSED",
-      "missers": 1,
-      "ontdekNa": 1798494382912,
-      "laatst": 1798472782912,
+      "missers": 2,
+      "ontdekNa": 1798581011719,
+      "laatst": 1798494611719,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
     "HousingNet": {
       "paginas": {},
-      "pauzeTot": 1798494383495,
-      "missers": 1,
-      "ontdekNa": 1798494383495,
-      "laatst": 1798472783495,
+      "pauzeTot": 1798516213215,
+      "missers": 2,
+      "ontdekNa": 1798581013215,
+      "laatst": 1798494613215,
       "status": "geweigerd",
       "gevonden": 0
     },
     "Actys Wonen": {
       "paginas": {},
       "detail": "UND_ERR_CONNECT_TIMEOUT",
-      "missers": 1,
-      "ontdekNa": 1798494400643,
-      "laatst": 1798472800643,
+      "missers": 2,
+      "ontdekNa": 1798581031316,
+      "laatst": 1798494631316,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
     "Ravel Residence": {
       "paginas": {},
       "detail": "DEPTH_ZERO_SELF_SIGNED_CERT",
-      "missers": 1,
-      "ontdekNa": 1798494385980,
-      "laatst": 1798472785980,
+      "missers": 2,
+      "ontdekNa": 1798581015156,
+      "laatst": 1798494615156,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -75704,9 +75858,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494422380,
-      "laatst": 1798472822380,
+      "missers": 2,
+      "ontdekNa": 1798581054113,
+      "laatst": 1798494654113,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -75768,9 +75922,9 @@
     "De Key": {
       "paginas": {},
       "detail": "ENOTFOUND",
-      "missers": 1,
-      "ontdekNa": 1798494382617,
-      "laatst": 1798472782617,
+      "missers": 2,
+      "ontdekNa": 1798581010536,
+      "laatst": 1798494610536,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -75799,9 +75953,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494419811,
-      "laatst": 1798472819811,
+      "missers": 2,
+      "ontdekNa": 1798581051312,
+      "laatst": 1798494651312,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -75815,9 +75969,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494406940,
-      "laatst": 1798472806940,
+      "missers": 2,
+      "ontdekNa": 1798581037404,
+      "laatst": 1798494637404,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -75831,9 +75985,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494404769,
-      "laatst": 1798472804769,
+      "missers": 2,
+      "ontdekNa": 1798581034835,
+      "laatst": 1798494634835,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -75847,9 +76001,9 @@
         "s": 3,
         "o": 1
       },
-      "missers": 1,
-      "ontdekNa": 1798494431261,
-      "laatst": 1798472831261,
+      "missers": 2,
+      "ontdekNa": 1798581062079,
+      "laatst": 1798494662079,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -75971,9 +76125,9 @@
         "s": 0,
         "o": 1
       },
-      "missers": 1,
-      "ontdekNa": 1798494412724,
-      "laatst": 1798472812724,
+      "missers": 2,
+      "ontdekNa": 1798581043430,
+      "laatst": 1798494643430,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -75987,9 +76141,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494419945,
-      "laatst": 1798472819945,
+      "missers": 2,
+      "ontdekNa": 1798581050011,
+      "laatst": 1798494650011,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76003,9 +76157,9 @@
         "s": 21,
         "o": 13
       },
-      "missers": 1,
-      "ontdekNa": 1798494462841,
-      "laatst": 1798472862841,
+      "missers": 2,
+      "ontdekNa": 1798581108124,
+      "laatst": 1798494708124,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76019,9 +76173,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494408980,
-      "laatst": 1798472808980,
+      "missers": 2,
+      "ontdekNa": 1798581039374,
+      "laatst": 1798494639374,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76035,9 +76189,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494426562,
-      "laatst": 1798472826562,
+      "missers": 2,
+      "ontdekNa": 1798581057572,
+      "laatst": 1798494657572,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76051,9 +76205,9 @@
         "s": 78,
         "o": 1
       },
-      "missers": 1,
-      "ontdekNa": 1798494465646,
-      "laatst": 1798472865646,
+      "missers": 2,
+      "ontdekNa": 1798581113047,
+      "laatst": 1798494713047,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76067,9 +76221,9 @@
         "s": 55,
         "o": 6
       },
-      "missers": 1,
-      "ontdekNa": 1798494460787,
-      "laatst": 1798472860787,
+      "missers": 2,
+      "ontdekNa": 1798581098106,
+      "laatst": 1798494698106,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76083,9 +76237,9 @@
         "s": 0,
         "o": 3
       },
-      "missers": 1,
-      "ontdekNa": 1798494428370,
-      "laatst": 1798472828370,
+      "missers": 2,
+      "ontdekNa": 1798581055743,
+      "laatst": 1798494655743,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76099,9 +76253,9 @@
         "s": 39,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494470027,
-      "laatst": 1798472870027,
+      "missers": 2,
+      "ontdekNa": 1798581121462,
+      "laatst": 1798494721462,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76115,9 +76269,9 @@
         "s": 0,
         "o": 2
       },
-      "missers": 1,
-      "ontdekNa": 1798494410507,
-      "laatst": 1798472810507,
+      "missers": 2,
+      "ontdekNa": 1798581039611,
+      "laatst": 1798494639611,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76131,9 +76285,9 @@
         "s": 1,
         "o": 1
       },
-      "missers": 1,
-      "ontdekNa": 1798494413231,
-      "laatst": 1798472813231,
+      "missers": 2,
+      "ontdekNa": 1798581043630,
+      "laatst": 1798494643630,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76147,9 +76301,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494409630,
-      "laatst": 1798472809630,
+      "missers": 2,
+      "ontdekNa": 1798581038771,
+      "laatst": 1798494638771,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76219,9 +76373,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494403088,
-      "laatst": 1798472803088,
+      "missers": 2,
+      "ontdekNa": 1798581031445,
+      "laatst": 1798494631445,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76235,9 +76389,9 @@
         "s": 79,
         "o": 3
       },
-      "missers": 1,
-      "ontdekNa": 1798494465113,
-      "laatst": 1798472865113,
+      "missers": 2,
+      "ontdekNa": 1798581110957,
+      "laatst": 1798494710957,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76251,9 +76405,9 @@
         "s": 35,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494465787,
-      "laatst": 1798472865787,
+      "missers": 2,
+      "ontdekNa": 1798581114377,
+      "laatst": 1798494714377,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76267,9 +76421,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494422504,
-      "laatst": 1798472822504,
+      "missers": 2,
+      "ontdekNa": 1798581051348,
+      "laatst": 1798494651348,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76283,9 +76437,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494427997,
-      "laatst": 1798472827997,
+      "missers": 2,
+      "ontdekNa": 1798581056829,
+      "laatst": 1798494656829,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76299,9 +76453,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494413591,
-      "laatst": 1798472813591,
+      "missers": 2,
+      "ontdekNa": 1798581042095,
+      "laatst": 1798494642095,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76315,9 +76469,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494418814,
-      "laatst": 1798472818814,
+      "missers": 2,
+      "ontdekNa": 1798581046215,
+      "laatst": 1798494646215,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76331,18 +76485,18 @@
         "s": 6,
         "o": 101
       },
-      "missers": 1,
-      "ontdekNa": 1798494440172,
-      "laatst": 1798472840172,
+      "missers": 2,
+      "ontdekNa": 1798581067228,
+      "laatst": 1798494667228,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "Ons Huis": {
       "paginas": {},
       "detail": "UND_ERR_CONNECT_TIMEOUT",
-      "missers": 1,
-      "ontdekNa": 1798494407677,
-      "laatst": 1798472807677,
+      "missers": 2,
+      "ontdekNa": 1798581031315,
+      "laatst": 1798494631315,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -76356,9 +76510,9 @@
         "s": 0,
         "o": 1
       },
-      "missers": 1,
-      "ontdekNa": 1798494432894,
-      "laatst": 1798472832894,
+      "missers": 2,
+      "ontdekNa": 1798581045253,
+      "laatst": 1798494645253,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76372,9 +76526,9 @@
         "s": 1,
         "o": 13
       },
-      "missers": 1,
-      "ontdekNa": 1798494431906,
-      "laatst": 1798472831906,
+      "missers": 2,
+      "ontdekNa": 1798581044248,
+      "laatst": 1798494644248,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76388,9 +76542,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494418087,
-      "laatst": 1798472818087,
+      "missers": 2,
+      "ontdekNa": 1798581027513,
+      "laatst": 1798494627513,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76404,9 +76558,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494458331,
-      "laatst": 1798472858331,
+      "missers": 2,
+      "ontdekNa": 1798581070239,
+      "laatst": 1798494670239,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76420,9 +76574,9 @@
         "s": 32,
         "o": 6
       },
-      "missers": 1,
-      "ontdekNa": 1798494490472,
-      "laatst": 1798472890472,
+      "missers": 2,
+      "ontdekNa": 1798581125923,
+      "laatst": 1798494725923,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76471,10 +76625,10 @@
     },
     "ZOwonen": {
       "paginas": {},
-      "pauzeTot": 1798494410328,
-      "missers": 1,
-      "ontdekNa": 1798494410328,
-      "laatst": 1798472810328,
+      "pauzeTot": 1798516213941,
+      "missers": 2,
+      "ontdekNa": 1798581013941,
+      "laatst": 1798494613941,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -76488,9 +76642,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494434559,
-      "laatst": 1798472834559,
+      "missers": 2,
+      "ontdekNa": 1798581039792,
+      "laatst": 1798494639792,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76564,10 +76718,10 @@
     },
     "Xior": {
       "paginas": {},
-      "pauzeTot": 1798494413434,
-      "missers": 1,
-      "ontdekNa": 1798494413434,
-      "laatst": 1798472813434,
+      "pauzeTot": 1798516214480,
+      "missers": 2,
+      "ontdekNa": 1798581014480,
+      "laatst": 1798494614480,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -76581,9 +76735,9 @@
         "s": 4,
         "o": 12
       },
-      "missers": 1,
-      "ontdekNa": 1798494449949,
-      "laatst": 1798472849949,
+      "missers": 2,
+      "ontdekNa": 1798581052376,
+      "laatst": 1798494652376,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76597,9 +76751,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494432551,
-      "laatst": 1798472832551,
+      "missers": 2,
+      "ontdekNa": 1798581032948,
+      "laatst": 1798494632948,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76613,9 +76767,9 @@
         "s": 0,
         "o": 2
       },
-      "missers": 1,
-      "ontdekNa": 1798494444623,
-      "laatst": 1798472844623,
+      "missers": 2,
+      "ontdekNa": 1798581045445,
+      "laatst": 1798494645445,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76629,9 +76783,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494441467,
-      "laatst": 1798472841467,
+      "missers": 2,
+      "ontdekNa": 1798581040930,
+      "laatst": 1798494640930,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76645,9 +76799,9 @@
         "s": 11,
         "o": 74
       },
-      "missers": 1,
-      "ontdekNa": 1798494475136,
-      "laatst": 1798472875136,
+      "missers": 2,
+      "ontdekNa": 1798581088023,
+      "laatst": 1798494688023,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76785,9 +76939,9 @@
         "s": 5,
         "o": 1
       },
-      "missers": 1,
-      "ontdekNa": 1798494461355,
-      "laatst": 1798472861355,
+      "missers": 2,
+      "ontdekNa": 1798581068256,
+      "laatst": 1798494668256,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76801,9 +76955,9 @@
         "s": 0,
         "o": 1
       },
-      "missers": 1,
-      "ontdekNa": 1798494440867,
-      "laatst": 1798472840867,
+      "missers": 2,
+      "ontdekNa": 1798581034935,
+      "laatst": 1798494634935,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -76883,9 +77037,9 @@
     "Area": {
       "paginas": {},
       "detail": "ENOTFOUND",
-      "missers": 1,
-      "ontdekNa": 1798494422530,
-      "laatst": 1798472822530,
+      "missers": 2,
+      "ontdekNa": 1798581012652,
+      "laatst": 1798494612652,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -76934,9 +77088,9 @@
         "s": 17,
         "o": 6
       },
-      "missers": 1,
-      "ontdekNa": 1798494499990,
-      "laatst": 1798472899990,
+      "missers": 2,
+      "ontdekNa": 1798581119519,
+      "laatst": 1798494719519,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77031,18 +77185,18 @@
     "Wonion": {
       "paginas": {},
       "detail": "UND_ERR_CONNECT_TIMEOUT",
-      "missers": 1,
-      "ontdekNa": 1798494448873,
-      "laatst": 1798472848873,
+      "missers": 2,
+      "ontdekNa": 1798581035310,
+      "laatst": 1798494635310,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
     "SOR": {
       "paginas": {},
       "detail": "ENOTFOUND",
-      "missers": 1,
-      "ontdekNa": 1798494428404,
-      "laatst": 1798472828404,
+      "missers": 2,
+      "ontdekNa": 1798581012675,
+      "laatst": 1798494612675,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -77056,9 +77210,9 @@
         "s": 0,
         "o": 102
       },
-      "missers": 1,
-      "ontdekNa": 1798494495353,
-      "laatst": 1798472895353,
+      "missers": 2,
+      "ontdekNa": 1798581110918,
+      "laatst": 1798494710918,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77079,10 +77233,10 @@
     },
     "365-wonen.nl": {
       "paginas": {},
-      "pauzeTot": 1798494434361,
-      "missers": 1,
-      "ontdekNa": 1798494434361,
-      "laatst": 1798472834361,
+      "pauzeTot": 1798516215763,
+      "missers": 2,
+      "ontdekNa": 1798581015763,
+      "laatst": 1798494615763,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -77096,9 +77250,9 @@
         "s": 0,
         "o": 220
       },
-      "missers": 1,
-      "ontdekNa": 1798494474525,
-      "laatst": 1798472874525,
+      "missers": 2,
+      "ontdekNa": 1798581079878,
+      "laatst": 1798494679878,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77112,9 +77266,9 @@
         "s": 0,
         "o": 296
       },
-      "missers": 1,
-      "ontdekNa": 1798494476667,
-      "laatst": 1798472876667,
+      "missers": 2,
+      "ontdekNa": 1798581083856,
+      "laatst": 1798494683856,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77228,9 +77382,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494459567,
-      "laatst": 1798472859567,
+      "missers": 2,
+      "ontdekNa": 1798581041610,
+      "laatst": 1798494641610,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77242,18 +77396,18 @@
         "k": 70,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494497202,
-      "laatst": 1798472897202,
+      "missers": 2,
+      "ontdekNa": 1798581109400,
+      "laatst": 1798494709400,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "abelen.nl": {
       "paginas": {},
-      "pauzeTot": 1798494437235,
-      "missers": 1,
-      "ontdekNa": 1798494437235,
-      "laatst": 1798472837235,
+      "pauzeTot": 1798516215867,
+      "missers": 2,
+      "ontdekNa": 1798581015867,
+      "laatst": 1798494615867,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -77267,9 +77421,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494476019,
-      "laatst": 1798472876019,
+      "missers": 2,
+      "ontdekNa": 1798581079344,
+      "laatst": 1798494679344,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77283,9 +77437,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494459344,
-      "laatst": 1798472859344,
+      "missers": 2,
+      "ontdekNa": 1798581038301,
+      "laatst": 1798494638301,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77307,9 +77461,9 @@
     "agemaenlubbers.nl": {
       "paginas": {},
       "detail": "UND_ERR_CONNECT_TIMEOUT",
-      "missers": 1,
-      "ontdekNa": 1798494460981,
-      "laatst": 1798472860981,
+      "missers": 2,
+      "ontdekNa": 1798581042796,
+      "laatst": 1798494642796,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -77323,9 +77477,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494471968,
-      "laatst": 1798472871968,
+      "missers": 2,
+      "ontdekNa": 1798581066642,
+      "laatst": 1798494666642,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77339,9 +77493,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494464586,
-      "laatst": 1798472864586,
+      "missers": 2,
+      "ontdekNa": 1798581054591,
+      "laatst": 1798494654591,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77355,9 +77509,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494493544,
-      "laatst": 1798472893544,
+      "missers": 2,
+      "ontdekNa": 1798581095301,
+      "laatst": 1798494695301,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77371,9 +77525,9 @@
         "s": 0,
         "o": 317
       },
-      "missers": 1,
-      "ontdekNa": 1798494515149,
-      "laatst": 1798472915149,
+      "missers": 2,
+      "ontdekNa": 1798581136457,
+      "laatst": 1798494736457,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77387,9 +77541,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494480266,
-      "laatst": 1798472880266,
+      "missers": 2,
+      "ontdekNa": 1798581072474,
+      "laatst": 1798494672474,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77403,9 +77557,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494460451,
-      "laatst": 1798472860451,
+      "missers": 2,
+      "ontdekNa": 1798581028346,
+      "laatst": 1798494628346,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77419,9 +77573,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494474464,
-      "laatst": 1798472874464,
+      "missers": 2,
+      "ontdekNa": 1798581060857,
+      "laatst": 1798494660857,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77522,9 +77676,9 @@
     "amersfoort.interhouse.nl": {
       "paginas": {},
       "detail": "ERR_TLS_CERT_ALTNAME_INVALID",
-      "missers": 1,
-      "ontdekNa": 1798494456472,
-      "laatst": 1798472856472,
+      "missers": 2,
+      "ontdekNa": 1798581016714,
+      "laatst": 1798494616714,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -77538,9 +77692,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494482201,
-      "laatst": 1798472882201,
+      "missers": 2,
+      "ontdekNa": 1798581069614,
+      "laatst": 1798494669614,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77554,9 +77708,9 @@
         "s": 0,
         "o": 418
       },
-      "missers": 1,
-      "ontdekNa": 1798494478091,
-      "laatst": 1798472878091,
+      "missers": 2,
+      "ontdekNa": 1798581060359,
+      "laatst": 1798494660359,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77600,18 +77754,18 @@
         "s": 0,
         "o": 6
       },
-      "missers": 1,
-      "ontdekNa": 1798494471138,
-      "laatst": 1798472871138,
+      "missers": 2,
+      "ontdekNa": 1798581046383,
+      "laatst": 1798494646383,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "anthonise.nl": {
       "paginas": {},
-      "pauzeTot": 1798494461953,
-      "missers": 1,
-      "ontdekNa": 1798494461953,
-      "laatst": 1798472861953,
+      "pauzeTot": 1798516231048,
+      "missers": 2,
+      "ontdekNa": 1798581031048,
+      "laatst": 1798494631048,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -77623,9 +77777,9 @@
         "k": 64,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494521789,
-      "laatst": 1798472921789,
+      "missers": 2,
+      "ontdekNa": 1798581124755,
+      "laatst": 1798494724755,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77639,9 +77793,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494523120,
-      "laatst": 1798472923120,
+      "missers": 2,
+      "ontdekNa": 1798581124589,
+      "laatst": 1798494724589,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77858,9 +78012,9 @@
         "s": 0,
         "o": 7
       },
-      "missers": 1,
-      "ontdekNa": 1798494517876,
-      "laatst": 1798472917876,
+      "missers": 2,
+      "ontdekNa": 1798581108180,
+      "laatst": 1798494708180,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77874,9 +78028,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494489656,
-      "laatst": 1798472889656,
+      "missers": 2,
+      "ontdekNa": 1798581070114,
+      "laatst": 1798494670114,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77890,9 +78044,9 @@
         "s": 0,
         "o": 65
       },
-      "missers": 1,
-      "ontdekNa": 1798494532153,
-      "laatst": 1798472932153,
+      "missers": 2,
+      "ontdekNa": 1798581138248,
+      "laatst": 1798494738248,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -77999,32 +78153,32 @@
       "merk": {
         "p": 2,
         "h": 0,
-        "k": 19,
+        "k": 20,
         "js": false,
         "s": 0,
-        "o": 206
+        "o": 207
       },
-      "missers": 1,
-      "ontdekNa": 1798494500528,
-      "laatst": 1798472900528,
+      "missers": 2,
+      "ontdekNa": 1798581082875,
+      "laatst": 1798494682875,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "baytibayti.ma": {
       "paginas": {},
       "detail": "EAI_AGAIN",
-      "missers": 1,
-      "ontdekNa": 1798494485945,
-      "laatst": 1798472885945,
+      "missers": 2,
+      "ontdekNa": 1798581062288,
+      "laatst": 1798494662288,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
     "bblmakelaars.nl": {
       "paginas": {},
       "detail": "ENOTFOUND",
-      "missers": 1,
-      "ontdekNa": 1798494469203,
-      "laatst": 1798472869203,
+      "missers": 2,
+      "ontdekNa": 1798581033010,
+      "laatst": 1798494633010,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -78038,20 +78192,30 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494491583,
-      "laatst": 1798472891583,
+      "missers": 2,
+      "ontdekNa": 1798581065735,
+      "laatst": 1798494665735,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "bemog.nl": {
       "paginas": {},
-      "detail": "ETIMEDOUT",
-      "missers": 1,
-      "ontdekNa": 1798494470707,
-      "laatst": 1798472870707,
-      "status": "robots-onbereikbaar",
-      "gevonden": 0
+      "laatst": 1798494677737,
+      "status": "ok",
+      "gevonden": 4,
+      "kaart": {
+        "gezien": {
+          "15560cdb": 20815,
+          "cd0a9cb7": 20815,
+          "129db3ae": 20815
+        },
+        "delen": [
+          "https://www.bpd.nl/sitemap.xml"
+        ],
+        "basis": "https://www.bpd.nl/"
+      },
+      "basis": true,
+      "methode": "sitemap"
     },
     "bertvanvulpen.nl": {
       "paginas": {},
@@ -78063,9 +78227,9 @@
         "s": 2,
         "o": 3
       },
-      "missers": 1,
-      "ontdekNa": 1798494502768,
-      "laatst": 1798472902768,
+      "missers": 2,
+      "ontdekNa": 1798581086506,
+      "laatst": 1798494686506,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78079,9 +78243,9 @@
         "s": 0,
         "o": 1
       },
-      "missers": 1,
-      "ontdekNa": 1798494480432,
-      "laatst": 1798472880432,
+      "missers": 2,
+      "ontdekNa": 1798581051336,
+      "laatst": 1798494651336,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78095,9 +78259,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494519886,
-      "laatst": 1798472919886,
+      "missers": 2,
+      "ontdekNa": 1798581119385,
+      "laatst": 1798494719385,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78111,9 +78275,9 @@
         "s": 0,
         "o": 13
       },
-      "missers": 1,
-      "ontdekNa": 1798494529482,
-      "laatst": 1798472929482,
+      "missers": 2,
+      "ontdekNa": 1798581128222,
+      "laatst": 1798494728222,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78135,10 +78299,10 @@
     },
     "bevelandwonen.nl": {
       "paginas": {},
-      "pauzeTot": 1798494492436,
-      "missers": 1,
-      "ontdekNa": 1798494492436,
-      "laatst": 1798472892436,
+      "pauzeTot": 1798516262578,
+      "missers": 2,
+      "ontdekNa": 1798581062578,
+      "laatst": 1798494662578,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -78152,18 +78316,18 @@
         "s": 0,
         "o": 56
       },
-      "missers": 1,
-      "ontdekNa": 1798494546327,
-      "laatst": 1798472946327,
+      "missers": 2,
+      "ontdekNa": 1798581151873,
+      "laatst": 1798494751873,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "biancacombee.nl": {
       "paginas": {},
-      "pauzeTot": 1798494477513,
-      "missers": 1,
-      "ontdekNa": 1798494477513,
-      "laatst": 1798472877513,
+      "pauzeTot": 1798516242205,
+      "missers": 2,
+      "ontdekNa": 1798581042205,
+      "laatst": 1798494642205,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -78177,9 +78341,9 @@
         "s": 0,
         "o": 202
       },
-      "missers": 1,
-      "ontdekNa": 1798494524338,
-      "laatst": 1798472924338,
+      "missers": 2,
+      "ontdekNa": 1798581114924,
+      "laatst": 1798494714924,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78193,9 +78357,9 @@
         "s": 0,
         "o": 78
       },
-      "missers": 1,
-      "ontdekNa": 1798494516115,
-      "laatst": 1798472916115,
+      "missers": 2,
+      "ontdekNa": 1798581096020,
+      "laatst": 1798494696020,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78209,9 +78373,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494513821,
-      "laatst": 1798472913821,
+      "missers": 2,
+      "ontdekNa": 1798581091569,
+      "laatst": 1798494691569,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78225,9 +78389,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494504209,
-      "laatst": 1798472904209,
+      "missers": 2,
+      "ontdekNa": 1798581078160,
+      "laatst": 1798494678160,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78239,9 +78403,9 @@
         "k": 76,
         "js": true
       },
-      "missers": 1,
-      "ontdekNa": 1798494571585,
-      "laatst": 1798472971585,
+      "missers": 2,
+      "ontdekNa": 1798581183840,
+      "laatst": 1798494783840,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78253,9 +78417,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494541266,
-      "laatst": 1798472941266,
+      "missers": 2,
+      "ontdekNa": 1798581135976,
+      "laatst": 1798494735976,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78269,9 +78433,9 @@
         "s": 0,
         "o": 72
       },
-      "missers": 1,
-      "ontdekNa": 1798494541658,
-      "laatst": 1798472941658,
+      "missers": 2,
+      "ontdekNa": 1798581134064,
+      "laatst": 1798494734064,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78285,9 +78449,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494508774,
-      "laatst": 1798472908774,
+      "missers": 2,
+      "ontdekNa": 1798581082966,
+      "laatst": 1798494682966,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78301,18 +78465,18 @@
         "s": 0,
         "o": 125
       },
-      "missers": 1,
-      "ontdekNa": 1798494568104,
-      "laatst": 1798472968104,
+      "missers": 2,
+      "ontdekNa": 1798581166895,
+      "laatst": 1798494766895,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "bnmak.nl": {
       "paginas": {},
       "detail": "ENOTFOUND",
-      "missers": 1,
-      "ontdekNa": 1798494485975,
-      "laatst": 1798472885975,
+      "missers": 2,
+      "ontdekNa": 1798581042859,
+      "laatst": 1798494642859,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -78326,27 +78490,27 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494507813,
-      "laatst": 1798472907813,
+      "missers": 2,
+      "ontdekNa": 1798581073075,
+      "laatst": 1798494673075,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "bnvmakelaars.nl": {
       "paginas": {},
-      "pauzeTot": 1798494492526,
-      "missers": 1,
-      "ontdekNa": 1798494492526,
-      "laatst": 1798472892526,
+      "pauzeTot": 1798516248190,
+      "missers": 2,
+      "ontdekNa": 1798581048190,
+      "laatst": 1798494648190,
       "status": "geweigerd",
       "gevonden": 0
     },
     "bobvandijkmakelaardij.nl": {
       "paginas": {},
       "detail": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
-      "missers": 1,
-      "ontdekNa": 1798494492268,
-      "laatst": 1798472892268,
+      "missers": 2,
+      "ontdekNa": 1798581045684,
+      "laatst": 1798494645684,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -78373,11 +78537,11 @@
         "k": 20,
         "js": false,
         "s": 0,
-        "o": 75
+        "o": 74
       },
-      "missers": 1,
-      "ontdekNa": 1798494543506,
-      "laatst": 1798472943506,
+      "missers": 2,
+      "ontdekNa": 1798581125039,
+      "laatst": 1798494725039,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78406,9 +78570,9 @@
         "s": 0,
         "o": 37
       },
-      "missers": 1,
-      "ontdekNa": 1798494565952,
-      "laatst": 1798472965952,
+      "missers": 2,
+      "ontdekNa": 1798581158189,
+      "laatst": 1798494758189,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78437,9 +78601,9 @@
         "s": 0,
         "o": 65
       },
-      "missers": 1,
-      "ontdekNa": 1798494507838,
-      "laatst": 1798472907838,
+      "missers": 2,
+      "ontdekNa": 1798581069286,
+      "laatst": 1798494669286,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78453,9 +78617,9 @@
         "s": 0,
         "o": 189
       },
-      "missers": 1,
-      "ontdekNa": 1798494520992,
-      "laatst": 1798472920992,
+      "missers": 2,
+      "ontdekNa": 1798581090631,
+      "laatst": 1798494690631,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78469,9 +78633,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494518497,
-      "laatst": 1798472918497,
+      "missers": 2,
+      "ontdekNa": 1798581081867,
+      "laatst": 1798494681867,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78485,9 +78649,9 @@
         "s": 7,
         "o": 18
       },
-      "missers": 1,
-      "ontdekNa": 1798494659493,
-      "laatst": 1798473059493,
+      "missers": 2,
+      "ontdekNa": 1798581324556,
+      "laatst": 1798494924556,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78508,10 +78672,10 @@
     },
     "borgersmith.nl": {
       "paginas": {},
-      "pauzeTot": 1798494503062,
-      "missers": 1,
-      "ontdekNa": 1798494503062,
-      "laatst": 1798472903062,
+      "pauzeTot": 1798516254114,
+      "missers": 2,
+      "ontdekNa": 1798581054114,
+      "laatst": 1798494654114,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -78523,9 +78687,9 @@
         "k": 96,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494594651,
-      "laatst": 1798472994651,
+      "missers": 2,
+      "ontdekNa": 1798581204388,
+      "laatst": 1798494804388,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78549,9 +78713,9 @@
     },
     "boumanmakelaardij.nl": {
       "paginas": {},
-      "missers": 1,
-      "ontdekNa": 1798494506077,
-      "laatst": 1798472906077,
+      "missers": 2,
+      "ontdekNa": 1798581054285,
+      "laatst": 1798494654285,
       "status": "http",
       "gevonden": 0
     },
@@ -78581,9 +78745,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494529940,
-      "laatst": 1798472929940,
+      "missers": 2,
+      "ontdekNa": 1798581094080,
+      "laatst": 1798494694080,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78597,18 +78761,18 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494531030,
-      "laatst": 1798472931030,
+      "missers": 2,
+      "ontdekNa": 1798581095531,
+      "laatst": 1798494695531,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "brabantstadmakelaardij.nl": {
       "paginas": {},
-      "pauzeTot": 1798494510406,
-      "missers": 1,
-      "ontdekNa": 1798494510406,
-      "laatst": 1798472910406,
+      "pauzeTot": 1798516257000,
+      "missers": 2,
+      "ontdekNa": 1798581057000,
+      "laatst": 1798494657000,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -78652,9 +78816,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494526579,
-      "laatst": 1798472926579,
+      "missers": 2,
+      "ontdekNa": 1798581083898,
+      "laatst": 1798494683898,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78668,9 +78832,9 @@
         "s": 0,
         "o": 116
       },
-      "missers": 1,
-      "ontdekNa": 1798494591090,
-      "laatst": 1798472991090,
+      "missers": 2,
+      "ontdekNa": 1798581187606,
+      "laatst": 1798494787606,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78684,9 +78848,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494527248,
-      "laatst": 1798472927248,
+      "missers": 2,
+      "ontdekNa": 1798581085195,
+      "laatst": 1798494685195,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78700,9 +78864,9 @@
         "s": 0,
         "o": 52
       },
-      "missers": 1,
-      "ontdekNa": 1798494561548,
-      "laatst": 1798472961548,
+      "missers": 2,
+      "ontdekNa": 1798581128328,
+      "laatst": 1798494728328,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78716,9 +78880,9 @@
         "s": 0,
         "o": 731
       },
-      "missers": 1,
-      "ontdekNa": 1798494527174,
-      "laatst": 1798472927174,
+      "missers": 2,
+      "ontdekNa": 1798581082708,
+      "laatst": 1798494682708,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78730,9 +78894,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494576562,
-      "laatst": 1798472976562,
+      "missers": 2,
+      "ontdekNa": 1798581158785,
+      "laatst": 1798494758785,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78762,18 +78926,18 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494543659,
-      "laatst": 1798472943659,
+      "missers": 2,
+      "ontdekNa": 1798581108476,
+      "laatst": 1798494708476,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "bureau-kvb.nl": {
       "paginas": {},
-      "pauzeTot": 1798494518784,
-      "missers": 1,
-      "ontdekNa": 1798494518784,
-      "laatst": 1798472918784,
+      "pauzeTot": 1798516263030,
+      "missers": 2,
+      "ontdekNa": 1798581063030,
+      "laatst": 1798494663030,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -78787,9 +78951,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494568775,
-      "laatst": 1798472968775,
+      "missers": 2,
+      "ontdekNa": 1798581136729,
+      "laatst": 1798494736729,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78798,14 +78962,14 @@
       "merk": {
         "p": 2,
         "h": 0,
-        "k": 4,
+        "k": 3,
         "js": false,
         "s": 0,
         "o": 173
       },
-      "missers": 1,
-      "ontdekNa": 1798494576539,
-      "laatst": 1798472976539,
+      "missers": 2,
+      "ontdekNa": 1798581155502,
+      "laatst": 1798494755502,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78819,9 +78983,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494536555,
-      "laatst": 1798472936555,
+      "missers": 2,
+      "ontdekNa": 1798581090335,
+      "laatst": 1798494690335,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78835,27 +78999,27 @@
         "s": 0,
         "o": 199
       },
-      "missers": 1,
-      "ontdekNa": 1798494556705,
-      "laatst": 1798472956705,
+      "missers": 2,
+      "ontdekNa": 1798581118949,
+      "laatst": 1798494718949,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "buuronmakelaardij.nl": {
       "paginas": {},
       "detail": "ENOTFOUND",
-      "missers": 1,
-      "ontdekNa": 1798494519797,
-      "laatst": 1798472919797,
+      "missers": 2,
+      "ontdekNa": 1798581060896,
+      "laatst": 1798494660896,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
     "bvamakelaardij.nl": {
       "paginas": {},
-      "pauzeTot": 1798494522486,
-      "missers": 1,
-      "ontdekNa": 1798494522486,
-      "laatst": 1798472922486,
+      "pauzeTot": 1798516265430,
+      "missers": 2,
+      "ontdekNa": 1798581065430,
+      "laatst": 1798494665430,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -78869,9 +79033,9 @@
         "s": 0,
         "o": 51
       },
-      "missers": 1,
-      "ontdekNa": 1798494607136,
-      "laatst": 1798473007136,
+      "missers": 2,
+      "ontdekNa": 1798581202644,
+      "laatst": 1798494802644,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78933,9 +79097,9 @@
         "s": 0,
         "o": 70
       },
-      "missers": 1,
-      "ontdekNa": 1798494586777,
-      "laatst": 1798472986777,
+      "missers": 2,
+      "ontdekNa": 1798581166853,
+      "laatst": 1798494766853,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -78973,10 +79137,10 @@
     },
     "carpediemmakelaardij.nl": {
       "paginas": {},
-      "pauzeTot": 1798494527101,
-      "missers": 1,
-      "ontdekNa": 1798494527101,
-      "laatst": 1798472927101,
+      "pauzeTot": 1798516269328,
+      "missers": 2,
+      "ontdekNa": 1798581069328,
+      "laatst": 1798494669328,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -78997,10 +79161,10 @@
     },
     "century21numberone.com": {
       "paginas": {},
-      "pauzeTot": 1798494529784,
-      "missers": 1,
-      "ontdekNa": 1798494529784,
-      "laatst": 1798472929784,
+      "pauzeTot": 1798516272138,
+      "missers": 2,
+      "ontdekNa": 1798581072138,
+      "laatst": 1798494672138,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -79014,9 +79178,9 @@
         "s": 0,
         "o": 3
       },
-      "missers": 1,
-      "ontdekNa": 1798494561833,
-      "laatst": 1798472961833,
+      "missers": 2,
+      "ontdekNa": 1798581118689,
+      "laatst": 1798494718689,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79028,9 +79192,9 @@
         "k": 80,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494620701,
-      "laatst": 1798473020701,
+      "missers": 2,
+      "ontdekNa": 1798581217963,
+      "laatst": 1798494817963,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79042,9 +79206,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494590799,
-      "laatst": 1798472990799,
+      "missers": 2,
+      "ontdekNa": 1798581171697,
+      "laatst": 1798494771697,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79056,9 +79220,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494623284,
-      "laatst": 1798473023284,
+      "missers": 2,
+      "ontdekNa": 1798581222017,
+      "laatst": 1798494822017,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79072,18 +79236,18 @@
         "s": 5,
         "o": 8
       },
-      "missers": 1,
-      "ontdekNa": 1798494574703,
-      "laatst": 1798472974703,
+      "missers": 2,
+      "ontdekNa": 1798581141130,
+      "laatst": 1798494741130,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "clingendaelvoorschoten.nl": {
       "paginas": {},
       "detail": "ERR_TLS_CERT_ALTNAME_INVALID",
-      "missers": 1,
-      "ontdekNa": 1798494531039,
-      "laatst": 1798472931039,
+      "missers": 2,
+      "ontdekNa": 1798581071501,
+      "laatst": 1798494671501,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -79097,9 +79261,9 @@
         "s": 0,
         "o": 5
       },
-      "missers": 1,
-      "ontdekNa": 1798494549373,
-      "laatst": 1798472949373,
+      "missers": 2,
+      "ontdekNa": 1798581101737,
+      "laatst": 1798494701737,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79113,9 +79277,9 @@
         "s": 5,
         "o": 123
       },
-      "missers": 1,
-      "ontdekNa": 1798494571343,
-      "laatst": 1798472971343,
+      "missers": 2,
+      "ontdekNa": 1798581129728,
+      "laatst": 1798494729728,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79179,9 +79343,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494543585,
-      "laatst": 1798472943585,
+      "missers": 2,
+      "ontdekNa": 1798581090431,
+      "laatst": 1798494690431,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79193,9 +79357,9 @@
         "k": 10,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494600175,
-      "laatst": 1798473000175,
+      "missers": 2,
+      "ontdekNa": 1798581177600,
+      "laatst": 1798494777600,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79218,9 +79382,9 @@
     "cushmanwakefield.nl": {
       "paginas": {},
       "detail": "CERT_HAS_EXPIRED",
-      "missers": 1,
-      "ontdekNa": 1798494542754,
-      "laatst": 1798472942754,
+      "missers": 2,
+      "ontdekNa": 1798581081061,
+      "laatst": 1798494681061,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -79232,9 +79396,9 @@
         "k": 0,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494633931,
-      "laatst": 1798473033931,
+      "missers": 2,
+      "ontdekNa": 1798581228510,
+      "laatst": 1798494828510,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79248,9 +79412,9 @@
         "s": 0,
         "o": 1
       },
-      "missers": 1,
-      "ontdekNa": 1798494572927,
-      "laatst": 1798472972927,
+      "missers": 2,
+      "ontdekNa": 1798581121782,
+      "laatst": 1798494721782,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79264,9 +79428,9 @@
         "s": 0,
         "o": 45
       },
-      "missers": 1,
-      "ontdekNa": 1798494602962,
-      "laatst": 1798473002962,
+      "missers": 2,
+      "ontdekNa": 1798581176807,
+      "laatst": 1798494776807,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79278,9 +79442,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494637725,
-      "laatst": 1798473037725,
+      "missers": 2,
+      "ontdekNa": 1798581233173,
+      "laatst": 1798494833173,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79294,9 +79458,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494581148,
-      "laatst": 1798472981148,
+      "missers": 2,
+      "ontdekNa": 1798581135519,
+      "laatst": 1798494735519,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79325,9 +79489,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494573981,
-      "laatst": 1798472973981,
+      "missers": 2,
+      "ontdekNa": 1798581120937,
+      "laatst": 1798494720937,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79395,9 +79559,9 @@
         "s": 0,
         "o": 275
       },
-      "missers": 1,
-      "ontdekNa": 1798494560860,
-      "laatst": 1798472960860,
+      "missers": 2,
+      "ontdekNa": 1798581097430,
+      "laatst": 1798494697430,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79503,9 +79667,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494574469,
-      "laatst": 1798472974469,
+      "missers": 2,
+      "ontdekNa": 1798581117967,
+      "laatst": 1798494717967,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79519,9 +79683,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494587173,
-      "laatst": 1798472987173,
+      "missers": 2,
+      "ontdekNa": 1798581133596,
+      "laatst": 1798494733596,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79550,9 +79714,9 @@
         "s": 8,
         "o": 10
       },
-      "missers": 1,
-      "ontdekNa": 1798494601622,
-      "laatst": 1798473001622,
+      "missers": 2,
+      "ontdekNa": 1798581160467,
+      "laatst": 1798494760467,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79566,18 +79730,18 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494573668,
-      "laatst": 1798472973668,
+      "missers": 2,
+      "ontdekNa": 1798581107447,
+      "laatst": 1798494707447,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "dekabath.nl": {
       "paginas": {},
       "detail": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
-      "missers": 1,
-      "ontdekNa": 1798494562665,
-      "laatst": 1798472962665,
+      "missers": 2,
+      "ontdekNa": 1798581085047,
+      "laatst": 1798494685047,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -79591,9 +79755,9 @@
         "s": 0,
         "o": 151
       },
-      "missers": 1,
-      "ontdekNa": 1798494591096,
-      "laatst": 1798472991096,
+      "missers": 2,
+      "ontdekNa": 1798581141005,
+      "laatst": 1798494741005,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79607,9 +79771,9 @@
         "s": 0,
         "o": 536
       },
-      "missers": 1,
-      "ontdekNa": 1798494637902,
-      "laatst": 1798473037902,
+      "missers": 2,
+      "ontdekNa": 1798581213626,
+      "laatst": 1798494813626,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79623,9 +79787,9 @@
         "s": 0,
         "o": 658
       },
-      "missers": 1,
-      "ontdekNa": 1798494623050,
-      "laatst": 1798473023050,
+      "missers": 2,
+      "ontdekNa": 1798581186986,
+      "laatst": 1798494786986,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79654,9 +79818,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494590103,
-      "laatst": 1798472990103,
+      "missers": 2,
+      "ontdekNa": 1798581132251,
+      "laatst": 1798494732251,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79670,9 +79834,9 @@
         "s": 0,
         "o": 75
       },
-      "missers": 1,
-      "ontdekNa": 1798494639410,
-      "laatst": 1798473039410,
+      "missers": 2,
+      "ontdekNa": 1798581213837,
+      "laatst": 1798494813837,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79686,9 +79850,9 @@
         "s": 0,
         "o": 124
       },
-      "missers": 1,
-      "ontdekNa": 1798494628092,
-      "laatst": 1798473028092,
+      "missers": 2,
+      "ontdekNa": 1798581188106,
+      "laatst": 1798494788106,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79717,9 +79881,9 @@
         "s": 7,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494623271,
-      "laatst": 1798473023271,
+      "missers": 2,
+      "ontdekNa": 1798581178890,
+      "laatst": 1798494778890,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79733,9 +79897,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494612124,
-      "laatst": 1798473012124,
+      "missers": 2,
+      "ontdekNa": 1798581155629,
+      "laatst": 1798494755629,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79749,9 +79913,9 @@
         "s": 0,
         "o": 27
       },
-      "missers": 1,
-      "ontdekNa": 1798494634768,
-      "laatst": 1798473034768,
+      "missers": 2,
+      "ontdekNa": 1798581197093,
+      "laatst": 1798494797093,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79765,18 +79929,18 @@
         "s": 0,
         "o": 396
       },
-      "missers": 1,
-      "ontdekNa": 1798494598637,
-      "laatst": 1798472998637,
+      "missers": 2,
+      "ontdekNa": 1798581136178,
+      "laatst": 1798494736178,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "derkmakelaardij.nl": {
       "paginas": {},
-      "pauzeTot": 1798494577268,
-      "missers": 1,
-      "ontdekNa": 1798494577268,
-      "laatst": 1798472977268,
+      "pauzeTot": 1798516300203,
+      "missers": 2,
+      "ontdekNa": 1798581100203,
+      "laatst": 1798494700203,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -79788,9 +79952,9 @@
         "k": 74,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494637169,
-      "laatst": 1798473037169,
+      "missers": 2,
+      "ontdekNa": 1798581200583,
+      "laatst": 1798494800583,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79804,9 +79968,9 @@
         "s": 0,
         "o": 870
       },
-      "missers": 1,
-      "ontdekNa": 1798494613674,
-      "laatst": 1798473013674,
+      "missers": 2,
+      "ontdekNa": 1798581160650,
+      "laatst": 1798494760650,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79820,9 +79984,9 @@
         "s": 0,
         "o": 10
       },
-      "missers": 1,
-      "ontdekNa": 1798494621106,
-      "laatst": 1798473021106,
+      "missers": 2,
+      "ontdekNa": 1798581169096,
+      "laatst": 1798494769096,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79836,9 +80000,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494594979,
-      "laatst": 1798472994979,
+      "missers": 2,
+      "ontdekNa": 1798581129434,
+      "laatst": 1798494729434,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79852,9 +80016,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494619141,
-      "laatst": 1798473019141,
+      "missers": 2,
+      "ontdekNa": 1798581160709,
+      "laatst": 1798494760709,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79868,9 +80032,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494589591,
-      "laatst": 1798472989591,
+      "missers": 2,
+      "ontdekNa": 1798581116435,
+      "laatst": 1798494716435,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79884,18 +80048,18 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494608808,
-      "laatst": 1798473008808,
+      "missers": 2,
+      "ontdekNa": 1798581143006,
+      "laatst": 1798494743006,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "dewekkervoorburg.nl": {
       "paginas": {},
-      "pauzeTot": 1798494589480,
-      "missers": 1,
-      "ontdekNa": 1798494589480,
-      "laatst": 1798472989480,
+      "pauzeTot": 1798516310170,
+      "missers": 2,
+      "ontdekNa": 1798581110171,
+      "laatst": 1798494710171,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -79909,9 +80073,9 @@
         "s": 0,
         "o": 18
       },
-      "missers": 1,
-      "ontdekNa": 1798494631692,
-      "laatst": 1798473031692,
+      "missers": 2,
+      "ontdekNa": 1798581179885,
+      "laatst": 1798494779885,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79925,9 +80089,9 @@
         "s": 0,
         "o": 260
       },
-      "missers": 1,
-      "ontdekNa": 1798494646524,
-      "laatst": 1798473046524,
+      "missers": 2,
+      "ontdekNa": 1798581204283,
+      "laatst": 1798494804283,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79939,9 +80103,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494652026,
-      "laatst": 1798473052026,
+      "missers": 2,
+      "ontdekNa": 1798581217373,
+      "laatst": 1798494817373,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79955,9 +80119,9 @@
         "s": 0,
         "o": 2
       },
-      "missers": 1,
-      "ontdekNa": 1798494607855,
-      "laatst": 1798473007855,
+      "missers": 2,
+      "ontdekNa": 1798581136399,
+      "laatst": 1798494736399,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79971,9 +80135,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494613780,
-      "laatst": 1798473013780,
+      "missers": 2,
+      "ontdekNa": 1798581144873,
+      "laatst": 1798494744873,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -79987,9 +80151,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494617107,
-      "laatst": 1798473017107,
+      "missers": 2,
+      "ontdekNa": 1798581148055,
+      "laatst": 1798494748055,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80018,9 +80182,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494609587,
-      "laatst": 1798473009587,
+      "missers": 2,
+      "ontdekNa": 1798581138031,
+      "laatst": 1798494738031,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80049,9 +80213,9 @@
         "s": 0,
         "o": 11
       },
-      "missers": 1,
-      "ontdekNa": 1798494653385,
-      "laatst": 1798473053385,
+      "missers": 2,
+      "ontdekNa": 1798581209724,
+      "laatst": 1798494809724,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80065,9 +80229,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494630203,
-      "laatst": 1798473030203,
+      "missers": 2,
+      "ontdekNa": 1798581164061,
+      "laatst": 1798494764061,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80081,9 +80245,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494639911,
-      "laatst": 1798473039911,
+      "missers": 2,
+      "ontdekNa": 1798581184176,
+      "laatst": 1798494784176,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80097,9 +80261,9 @@
         "s": 10,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494646784,
-      "laatst": 1798473046784,
+      "missers": 2,
+      "ontdekNa": 1798581196715,
+      "laatst": 1798494796715,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80113,9 +80277,9 @@
         "s": 0,
         "o": 106
       },
-      "missers": 1,
-      "ontdekNa": 1798494655706,
-      "laatst": 1798473055706,
+      "missers": 2,
+      "ontdekNa": 1798581212559,
+      "laatst": 1798494812559,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80127,9 +80291,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494694588,
-      "laatst": 1798473094588,
+      "missers": 2,
+      "ontdekNa": 1798581277357,
+      "laatst": 1798494877357,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80143,9 +80307,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494628093,
-      "laatst": 1798473028093,
+      "missers": 2,
+      "ontdekNa": 1798581154788,
+      "laatst": 1798494754788,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80157,9 +80321,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494697929,
-      "laatst": 1798473097929,
+      "missers": 2,
+      "ontdekNa": 1798581279711,
+      "laatst": 1798494879711,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80188,9 +80352,9 @@
         "s": 0,
         "o": 35
       },
-      "missers": 1,
-      "ontdekNa": 1798494645426,
-      "laatst": 1798473045426,
+      "missers": 2,
+      "ontdekNa": 1798581183421,
+      "laatst": 1798494783421,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80204,9 +80368,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494636841,
-      "laatst": 1798473036841,
+      "missers": 2,
+      "ontdekNa": 1798581163533,
+      "laatst": 1798494763533,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80220,9 +80384,9 @@
         "s": 0,
         "o": 286
       },
-      "missers": 1,
-      "ontdekNa": 1798494704419,
-      "laatst": 1798473104419,
+      "missers": 2,
+      "ontdekNa": 1798581275013,
+      "laatst": 1798494875013,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80234,9 +80398,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494673603,
-      "laatst": 1798473073603,
+      "missers": 2,
+      "ontdekNa": 1798581230140,
+      "laatst": 1798494830140,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80250,9 +80414,9 @@
         "s": 0,
         "o": 14
       },
-      "missers": 1,
-      "ontdekNa": 1798494634267,
-      "laatst": 1798473034267,
+      "missers": 2,
+      "ontdekNa": 1798581158542,
+      "laatst": 1798494758542,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80266,9 +80430,9 @@
         "s": 0,
         "o": 13
       },
-      "missers": 1,
-      "ontdekNa": 1798494679967,
-      "laatst": 1798473079967,
+      "missers": 2,
+      "ontdekNa": 1798581232953,
+      "laatst": 1798494832953,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80282,9 +80446,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494634966,
-      "laatst": 1798473034966,
+      "missers": 2,
+      "ontdekNa": 1798581157437,
+      "laatst": 1798494757437,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80296,27 +80460,37 @@
         "k": 77,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494710554,
-      "laatst": 1798473110554,
+      "missers": 2,
+      "ontdekNa": 1798581292855,
+      "laatst": 1798494892855,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "ekz.nl": {
       "paginas": {},
-      "merk": {
-        "p": 2,
-        "h": 0,
-        "k": 0,
-        "js": false,
-        "s": 0,
-        "o": 0
+      "laatst": 1798494875425,
+      "status": "ok",
+      "gevonden": 2,
+      "kaart": {
+        "gezien": {
+          "c20e23a8": 20815,
+          "6fdcfa6b": 20815,
+          "32215cb3": 20815,
+          "0308e564": 20815,
+          "133d99a0": 20815,
+          "d3f264eb": 20815,
+          "35304cf0": 20815,
+          "d94e1934": 20815,
+          "cbccd3cf": 20815,
+          "d690d5bc": 20815
+        },
+        "delen": [
+          "https://www.ekz.nl/realworks_wonen-sitemap.xml"
+        ],
+        "basis": "https://www.ekz.nl/"
       },
-      "missers": 1,
-      "ontdekNa": 1798494728292,
-      "laatst": 1798473128292,
-      "status": "geen-aanbod-gevonden",
-      "gevonden": 0
+      "basis": true,
+      "methode": "sitemap"
     },
     "elstenco.nl": {
       "paginas": {},
@@ -80328,18 +80502,18 @@
         "s": 0,
         "o": 232
       },
-      "missers": 1,
-      "ontdekNa": 1798494631311,
-      "laatst": 1798473031311,
+      "missers": 2,
+      "ontdekNa": 1798581147607,
+      "laatst": 1798494747607,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "elzenmaas.nl": {
       "paginas": {},
       "detail": "ENOTFOUND",
-      "missers": 1,
-      "ontdekNa": 1798494620748,
-      "laatst": 1798473020748,
+      "missers": 2,
+      "ontdekNa": 1798581125081,
+      "laatst": 1798494725081,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -80353,9 +80527,9 @@
         "s": 0,
         "o": 393
       },
-      "missers": 1,
-      "ontdekNa": 1798494682099,
-      "laatst": 1798473082099,
+      "missers": 2,
+      "ontdekNa": 1798581239586,
+      "laatst": 1798494839586,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80369,18 +80543,18 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494642758,
-      "laatst": 1798473042758,
+      "missers": 2,
+      "ontdekNa": 1798581169396,
+      "laatst": 1798494769396,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "eramakelaardijutrecht.nl": {
       "paginas": {},
       "detail": "CERT_HAS_EXPIRED",
-      "missers": 1,
-      "ontdekNa": 1798494622975,
-      "laatst": 1798473022975,
+      "missers": 2,
+      "ontdekNa": 1798581127231,
+      "laatst": 1798494727231,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -80394,9 +80568,9 @@
         "s": 0,
         "o": 287
       },
-      "missers": 1,
-      "ontdekNa": 1798494663223,
-      "laatst": 1798473063223,
+      "missers": 2,
+      "ontdekNa": 1798581189919,
+      "laatst": 1798494789919,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80410,9 +80584,9 @@
         "s": 0,
         "o": 131
       },
-      "missers": 1,
-      "ontdekNa": 1798494660434,
-      "laatst": 1798473060434,
+      "missers": 2,
+      "ontdekNa": 1798581198258,
+      "laatst": 1798494798258,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80426,9 +80600,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494636047,
-      "laatst": 1798473036047,
+      "missers": 2,
+      "ontdekNa": 1798581149415,
+      "laatst": 1798494749415,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80457,9 +80631,9 @@
         "s": 0,
         "o": 120
       },
-      "missers": 1,
-      "ontdekNa": 1798494699273,
-      "laatst": 1798473099273,
+      "missers": 2,
+      "ontdekNa": 1798581256204,
+      "laatst": 1798494856204,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80493,9 +80667,9 @@
         "s": 0,
         "o": 2
       },
-      "missers": 1,
-      "ontdekNa": 1798494653206,
-      "laatst": 1798473053206,
+      "missers": 2,
+      "ontdekNa": 1798581179282,
+      "laatst": 1798494779282,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80507,9 +80681,9 @@
         "k": 74,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494722717,
-      "laatst": 1798473122717,
+      "missers": 2,
+      "ontdekNa": 1798581298608,
+      "laatst": 1798494898608,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80523,18 +80697,18 @@
         "s": 0,
         "o": 312
       },
-      "missers": 1,
-      "ontdekNa": 1798494704895,
-      "laatst": 1798473104895,
+      "missers": 2,
+      "ontdekNa": 1798581270126,
+      "laatst": 1798494870126,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "fidesvastgoeddiensten.nl": {
       "paginas": {},
       "detail": "ERR_TLS_CERT_ALTNAME_INVALID",
-      "missers": 1,
-      "ontdekNa": 1798494633107,
-      "laatst": 1798473033107,
+      "missers": 2,
+      "ontdekNa": 1798581136996,
+      "laatst": 1798494736996,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -80567,9 +80741,9 @@
         "s": 0,
         "o": 2
       },
-      "missers": 1,
-      "ontdekNa": 1798494658216,
-      "laatst": 1798473058216,
+      "missers": 2,
+      "ontdekNa": 1798581182516,
+      "laatst": 1798494782516,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80581,9 +80755,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494727228,
-      "laatst": 1798473127228,
+      "missers": 2,
+      "ontdekNa": 1798581303216,
+      "laatst": 1798494903216,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80597,9 +80771,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494671302,
-      "laatst": 1798473071302,
+      "missers": 2,
+      "ontdekNa": 1798581199194,
+      "laatst": 1798494799194,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80611,9 +80785,9 @@
         "k": 76,
         "js": true
       },
-      "missers": 1,
-      "ontdekNa": 1798494727143,
-      "laatst": 1798473127143,
+      "missers": 2,
+      "ontdekNa": 1798581302601,
+      "laatst": 1798494902601,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80625,9 +80799,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494728790,
-      "laatst": 1798473128790,
+      "missers": 2,
+      "ontdekNa": 1798581307185,
+      "laatst": 1798494907185,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80641,9 +80815,9 @@
         "s": 0,
         "o": 41
       },
-      "missers": 1,
-      "ontdekNa": 1798494704336,
-      "laatst": 1798473104336,
+      "missers": 2,
+      "ontdekNa": 1798581260483,
+      "laatst": 1798494860483,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80657,9 +80831,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494666432,
-      "laatst": 1798473066432,
+      "missers": 2,
+      "ontdekNa": 1798581196400,
+      "laatst": 1798494796400,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80673,18 +80847,18 @@
         "s": 0,
         "o": 148
       },
-      "missers": 1,
-      "ontdekNa": 1798494739601,
-      "laatst": 1798473139601,
+      "missers": 2,
+      "ontdekNa": 1798581324027,
+      "laatst": 1798494924027,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "fundamentmakelaars.nl": {
       "paginas": {},
-      "pauzeTot": 1798494640467,
-      "missers": 1,
-      "ontdekNa": 1798494640467,
-      "laatst": 1798473040467,
+      "pauzeTot": 1798516347472,
+      "missers": 2,
+      "ontdekNa": 1798581147472,
+      "laatst": 1798494747472,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -80698,9 +80872,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494662739,
-      "laatst": 1798473062739,
+      "missers": 2,
+      "ontdekNa": 1798581186739,
+      "laatst": 1798494786739,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80712,9 +80886,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494700519,
-      "laatst": 1798473100519,
+      "missers": 2,
+      "ontdekNa": 1798581251085,
+      "laatst": 1798494851085,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80728,9 +80902,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494667197,
-      "laatst": 1798473067197,
+      "missers": 2,
+      "ontdekNa": 1798581191951,
+      "laatst": 1798494791951,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80744,9 +80918,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494673475,
-      "laatst": 1798473073475,
+      "missers": 2,
+      "ontdekNa": 1798581200344,
+      "laatst": 1798494800344,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80758,9 +80932,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494733177,
-      "laatst": 1798473133177,
+      "missers": 2,
+      "ontdekNa": 1798581317830,
+      "laatst": 1798494917830,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80774,9 +80948,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494654241,
-      "laatst": 1798473054241,
+      "missers": 2,
+      "ontdekNa": 1798581167728,
+      "laatst": 1798494767728,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80797,10 +80971,10 @@
     },
     "gerrodeboer.nl": {
       "paginas": {},
-      "pauzeTot": 1798494648198,
-      "missers": 1,
-      "ontdekNa": 1798494648198,
-      "laatst": 1798473048198,
+      "pauzeTot": 1798516354552,
+      "missers": 2,
+      "ontdekNa": 1798581154552,
+      "laatst": 1798494754552,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -80905,9 +81079,9 @@
         "s": 0,
         "o": 105
       },
-      "missers": 1,
-      "ontdekNa": 1798494675549,
-      "laatst": 1798473075549,
+      "missers": 2,
+      "ontdekNa": 1798581197807,
+      "laatst": 1798494797807,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80921,9 +81095,9 @@
         "s": 0,
         "o": 2
       },
-      "missers": 1,
-      "ontdekNa": 1798494695644,
-      "laatst": 1798473095644,
+      "missers": 2,
+      "ontdekNa": 1798581231068,
+      "laatst": 1798494831068,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80937,9 +81111,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494671480,
-      "laatst": 1798473071480,
+      "missers": 2,
+      "ontdekNa": 1798581189758,
+      "laatst": 1798494789758,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80953,9 +81127,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494689062,
-      "laatst": 1798473089062,
+      "missers": 2,
+      "ontdekNa": 1798581219695,
+      "laatst": 1798494819695,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -80987,9 +81161,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494680157,
-      "laatst": 1798473080157,
+      "missers": 2,
+      "ontdekNa": 1798581203249,
+      "laatst": 1798494803249,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81003,9 +81177,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494681714,
-      "laatst": 1798473081714,
+      "missers": 2,
+      "ontdekNa": 1798581205712,
+      "laatst": 1798494805712,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81019,9 +81193,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494696142,
-      "laatst": 1798473096142,
+      "missers": 2,
+      "ontdekNa": 1798581227787,
+      "laatst": 1798494827787,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81049,9 +81223,9 @@
         "k": 80,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494748772,
-      "laatst": 1798473148772,
+      "missers": 2,
+      "ontdekNa": 1798581324399,
+      "laatst": 1798494924399,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81065,9 +81239,9 @@
         "s": 0,
         "o": 130
       },
-      "missers": 1,
-      "ontdekNa": 1798494685813,
-      "laatst": 1798473085813,
+      "missers": 2,
+      "ontdekNa": 1798581208821,
+      "laatst": 1798494808821,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81081,9 +81255,9 @@
         "s": 0,
         "o": 2
       },
-      "missers": 1,
-      "ontdekNa": 1798494676883,
-      "laatst": 1798473076883,
+      "missers": 2,
+      "ontdekNa": 1798581186930,
+      "laatst": 1798494786930,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81097,9 +81271,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494664825,
-      "laatst": 1798473064825,
+      "missers": 2,
+      "ontdekNa": 1798581165166,
+      "laatst": 1798494765166,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81141,10 +81315,10 @@
     },
     "hanmakelaardij.nl": {
       "paginas": {},
-      "pauzeTot": 1798494683698,
-      "missers": 1,
-      "ontdekNa": 1798494683698,
-      "laatst": 1798473083698,
+      "pauzeTot": 1798516399040,
+      "missers": 2,
+      "ontdekNa": 1798581199040,
+      "laatst": 1798494799040,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -81171,9 +81345,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494729741,
-      "laatst": 1798473129741,
+      "missers": 2,
+      "ontdekNa": 1798581280653,
+      "laatst": 1798494880653,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81187,9 +81361,9 @@
         "s": 0,
         "o": 43
       },
-      "missers": 1,
-      "ontdekNa": 1798494706464,
-      "laatst": 1798473106464,
+      "missers": 2,
+      "ontdekNa": 1798581232609,
+      "laatst": 1798494832609,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81218,9 +81392,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494697765,
-      "laatst": 1798473097765,
+      "missers": 2,
+      "ontdekNa": 1798581210820,
+      "laatst": 1798494810820,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81342,9 +81516,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494696143,
-      "laatst": 1798473096143,
+      "missers": 2,
+      "ontdekNa": 1798581205867,
+      "laatst": 1798494805867,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81358,18 +81532,18 @@
         "s": 0,
         "o": 347
       },
-      "missers": 1,
-      "ontdekNa": 1798494732085,
-      "laatst": 1798473132085,
+      "missers": 2,
+      "ontdekNa": 1798581276057,
+      "laatst": 1798494876057,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "heleneterra.nl": {
       "paginas": {},
-      "pauzeTot": 1798494682602,
-      "missers": 1,
-      "ontdekNa": 1798494682602,
-      "laatst": 1798473082602,
+      "pauzeTot": 1798516381943,
+      "missers": 2,
+      "ontdekNa": 1798581181943,
+      "laatst": 1798494781943,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -81383,9 +81557,9 @@
         "s": 0,
         "o": 159
       },
-      "missers": 1,
-      "ontdekNa": 1798494704021,
-      "laatst": 1798473104021,
+      "missers": 2,
+      "ontdekNa": 1798581215941,
+      "laatst": 1798494815941,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81399,9 +81573,9 @@
         "s": 0,
         "o": 70
       },
-      "missers": 1,
-      "ontdekNa": 1798494709202,
-      "laatst": 1798473109202,
+      "missers": 2,
+      "ontdekNa": 1798581227486,
+      "laatst": 1798494827486,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81415,9 +81589,9 @@
         "s": 0,
         "o": 104
       },
-      "missers": 1,
-      "ontdekNa": 1798494715035,
-      "laatst": 1798473115035,
+      "missers": 2,
+      "ontdekNa": 1798581234227,
+      "laatst": 1798494834227,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81447,9 +81621,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494703027,
-      "laatst": 1798473103027,
+      "missers": 2,
+      "ontdekNa": 1798581212298,
+      "laatst": 1798494812298,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81461,9 +81635,9 @@
         "k": 78,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494776141,
-      "laatst": 1798473176141,
+      "missers": 2,
+      "ontdekNa": 1798581348152,
+      "laatst": 1798494948152,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81477,18 +81651,18 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494702125,
-      "laatst": 1798473102125,
+      "missers": 2,
+      "ontdekNa": 1798581209763,
+      "laatst": 1798494809763,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "hettema-adema.nl": {
       "paginas": {},
       "detail": "ERR_TLS_CERT_ALTNAME_INVALID",
-      "missers": 1,
-      "ontdekNa": 1798494686264,
-      "laatst": 1798473086264,
+      "missers": 2,
+      "ontdekNa": 1798581186136,
+      "laatst": 1798494786136,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -81502,9 +81676,9 @@
         "s": 0,
         "o": 430
       },
-      "missers": 1,
-      "ontdekNa": 1798494726757,
-      "laatst": 1798473126757,
+      "missers": 2,
+      "ontdekNa": 1798581252913,
+      "laatst": 1798494852913,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81518,9 +81692,9 @@
         "s": 0,
         "o": 18
       },
-      "missers": 1,
-      "ontdekNa": 1798494706635,
-      "laatst": 1798473106635,
+      "missers": 2,
+      "ontdekNa": 1798581225007,
+      "laatst": 1798494825007,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81542,16 +81716,16 @@
     "hipmakelaardij.nl": {
       "paginas": {},
       "merk": {
-        "p": 1,
-        "h": 0,
-        "k": 0,
+        "p": 2,
+        "h": 15,
+        "k": 18,
         "js": false,
         "s": 0,
         "o": 80
       },
-      "missers": 1,
-      "ontdekNa": 1798494789425,
-      "laatst": 1798473189425,
+      "missers": 2,
+      "ontdekNa": 1798581324880,
+      "laatst": 1798494924880,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81563,9 +81737,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494783025,
-      "laatst": 1798473183025,
+      "missers": 2,
+      "ontdekNa": 1798581349727,
+      "laatst": 1798494949727,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81579,18 +81753,18 @@
         "s": 0,
         "o": 150
       },
-      "missers": 1,
-      "ontdekNa": 1798494716226,
-      "laatst": 1798473116227,
+      "missers": 2,
+      "ontdekNa": 1798581226179,
+      "laatst": 1798494826179,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "hmqmakelaardij.nl": {
       "paginas": {},
       "detail": "UND_ERR_CONNECT_TIMEOUT",
-      "missers": 1,
-      "ontdekNa": 1798494715340,
-      "laatst": 1798473115340,
+      "missers": 2,
+      "ontdekNa": 1798581221678,
+      "laatst": 1798494821678,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -81604,9 +81778,9 @@
         "s": 0,
         "o": 2
       },
-      "missers": 1,
-      "ontdekNa": 1798494721762,
-      "laatst": 1798473121762,
+      "missers": 2,
+      "ontdekNa": 1798581231915,
+      "laatst": 1798494831915,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81620,9 +81794,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494730166,
-      "laatst": 1798473130166,
+      "missers": 2,
+      "ontdekNa": 1798581246229,
+      "laatst": 1798494846229,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81654,9 +81828,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494717771,
-      "laatst": 1798473117771,
+      "missers": 2,
+      "ontdekNa": 1798581224113,
+      "laatst": 1798494824113,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81670,9 +81844,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494716831,
-      "laatst": 1798473116831,
+      "missers": 2,
+      "ontdekNa": 1798581221949,
+      "laatst": 1798494821949,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81686,18 +81860,18 @@
         "s": 0,
         "o": 3
       },
-      "missers": 1,
-      "ontdekNa": 1798494732217,
-      "laatst": 1798473132217,
+      "missers": 2,
+      "ontdekNa": 1798581256048,
+      "laatst": 1798494856048,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "home4you.nu": {
       "paginas": {},
       "detail": "ENOTFOUND",
-      "missers": 1,
-      "ontdekNa": 1798494700825,
-      "laatst": 1798473100825,
+      "missers": 2,
+      "ontdekNa": 1798581191218,
+      "laatst": 1798494791218,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -81711,9 +81885,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494727352,
-      "laatst": 1798473127352,
+      "missers": 2,
+      "ontdekNa": 1798581237629,
+      "laatst": 1798494837629,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81727,9 +81901,9 @@
         "s": 1,
         "o": 412
       },
-      "missers": 1,
-      "ontdekNa": 1798494740162,
-      "laatst": 1798473140162,
+      "missers": 2,
+      "ontdekNa": 1798581264501,
+      "laatst": 1798494864501,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81758,9 +81932,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494731537,
-      "laatst": 1798473131537,
+      "missers": 2,
+      "ontdekNa": 1798581251997,
+      "laatst": 1798494851997,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81772,17 +81946,17 @@
         "k": 56,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494796474,
-      "laatst": 1798473196474,
+      "missers": 2,
+      "ontdekNa": 1798581361350,
+      "laatst": 1798494961350,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "hoomz.nl": {
       "paginas": {},
-      "missers": 1,
-      "ontdekNa": 1798494704953,
-      "laatst": 1798473104953,
+      "missers": 2,
+      "ontdekNa": 1798581198367,
+      "laatst": 1798494798367,
       "status": "robots",
       "gevonden": 0
     },
@@ -81796,9 +81970,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494729222,
-      "laatst": 1798473129222,
+      "missers": 2,
+      "ontdekNa": 1798581238651,
+      "laatst": 1798494838651,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81828,9 +82002,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494731279,
-      "laatst": 1798473131279,
+      "missers": 2,
+      "ontdekNa": 1798581246466,
+      "laatst": 1798494846466,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81844,9 +82018,9 @@
         "s": 0,
         "o": 2
       },
-      "missers": 1,
-      "ontdekNa": 1798494729668,
-      "laatst": 1798473129668,
+      "missers": 2,
+      "ontdekNa": 1798581240844,
+      "laatst": 1798494840844,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81860,9 +82034,9 @@
         "s": 0,
         "o": 6
       },
-      "missers": 1,
-      "ontdekNa": 1798494741362,
-      "laatst": 1798473141362,
+      "missers": 2,
+      "ontdekNa": 1798581250372,
+      "laatst": 1798494850372,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81876,9 +82050,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494723465,
-      "laatst": 1798473123465,
+      "missers": 2,
+      "ontdekNa": 1798581224623,
+      "laatst": 1798494824623,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81892,9 +82066,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494745717,
-      "laatst": 1798473145717,
+      "missers": 2,
+      "ontdekNa": 1798581268774,
+      "laatst": 1798494868774,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81906,9 +82080,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494771730,
-      "laatst": 1798473171730,
+      "missers": 2,
+      "ontdekNa": 1798581308991,
+      "laatst": 1798494908991,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81922,9 +82096,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494727457,
-      "laatst": 1798473127457,
+      "missers": 2,
+      "ontdekNa": 1798581228881,
+      "laatst": 1798494828881,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81945,10 +82119,10 @@
     },
     "huninkholtrigter.nl": {
       "paginas": {},
-      "pauzeTot": 1798494718160,
-      "missers": 1,
-      "ontdekNa": 1798494718160,
-      "laatst": 1798473118160,
+      "pauzeTot": 1798516407263,
+      "missers": 2,
+      "ontdekNa": 1798581207263,
+      "laatst": 1798494807263,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -81962,9 +82136,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494734365,
-      "laatst": 1798473134365,
+      "missers": 2,
+      "ontdekNa": 1798581243967,
+      "laatst": 1798494843967,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -81997,9 +82171,9 @@
         "s": 0,
         "o": 111
       },
-      "missers": 1,
-      "ontdekNa": 1798494772049,
-      "laatst": 1798473172049,
+      "missers": 2,
+      "ontdekNa": 1798581305322,
+      "laatst": 1798494905322,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82059,9 +82233,9 @@
         "s": 0,
         "o": 46
       },
-      "missers": 1,
-      "ontdekNa": 1798494787644,
-      "laatst": 1798473187644,
+      "missers": 2,
+      "ontdekNa": 1798581323184,
+      "laatst": 1798494923184,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82102,9 +82276,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494741876,
-      "laatst": 1798473141876,
+      "missers": 2,
+      "ontdekNa": 1798581246531,
+      "laatst": 1798494846531,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82118,9 +82292,9 @@
         "s": 0,
         "o": 73
       },
-      "missers": 1,
-      "ontdekNa": 1798494753778,
-      "laatst": 1798473153778,
+      "missers": 2,
+      "ontdekNa": 1798581262357,
+      "laatst": 1798494862357,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82132,9 +82306,9 @@
         "k": 4,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494788924,
-      "laatst": 1798473188924,
+      "missers": 2,
+      "ontdekNa": 1798581319743,
+      "laatst": 1798494919743,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82148,9 +82322,9 @@
         "s": 0,
         "o": 201
       },
-      "missers": 1,
-      "ontdekNa": 1798494755700,
-      "laatst": 1798473155700,
+      "missers": 2,
+      "ontdekNa": 1798581272593,
+      "laatst": 1798494872593,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82180,9 +82354,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494752730,
-      "laatst": 1798473152730,
+      "missers": 2,
+      "ontdekNa": 1798581257435,
+      "laatst": 1798494857435,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82196,9 +82370,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494755400,
-      "laatst": 1798473155400,
+      "missers": 2,
+      "ontdekNa": 1798581262106,
+      "laatst": 1798494862106,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82212,9 +82386,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494751375,
-      "laatst": 1798473151375,
+      "missers": 2,
+      "ontdekNa": 1798581255179,
+      "laatst": 1798494855179,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82228,9 +82402,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494752761,
-      "laatst": 1798473152761,
+      "missers": 2,
+      "ontdekNa": 1798581255041,
+      "laatst": 1798494855041,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82251,10 +82425,10 @@
     },
     "ivovanderleek.nl": {
       "paginas": {},
-      "pauzeTot": 1798494732289,
-      "missers": 1,
-      "ontdekNa": 1798494732289,
-      "laatst": 1798473132289,
+      "pauzeTot": 1798516426787,
+      "missers": 2,
+      "ontdekNa": 1798581226787,
+      "laatst": 1798494826787,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -82268,9 +82442,9 @@
         "s": 0,
         "o": 260
       },
-      "missers": 1,
-      "ontdekNa": 1798494770474,
-      "laatst": 1798473170474,
+      "missers": 2,
+      "ontdekNa": 1798581287079,
+      "laatst": 1798494887079,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82284,9 +82458,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494754734,
-      "laatst": 1798473154734,
+      "missers": 2,
+      "ontdekNa": 1798581257319,
+      "laatst": 1798494857319,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82300,9 +82474,9 @@
         "s": 0,
         "o": 117
       },
-      "missers": 1,
-      "ontdekNa": 1798494788970,
-      "laatst": 1798473188970,
+      "missers": 2,
+      "ontdekNa": 1798581321244,
+      "laatst": 1798494921244,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82314,9 +82488,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494824561,
-      "laatst": 1798473224561,
+      "missers": 2,
+      "ontdekNa": 1798581374569,
+      "laatst": 1798494974569,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82330,9 +82504,9 @@
         "s": 0,
         "o": 9
       },
-      "missers": 1,
-      "ontdekNa": 1798494789007,
-      "laatst": 1798473189007,
+      "missers": 2,
+      "ontdekNa": 1798581317026,
+      "laatst": 1798494917026,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82346,17 +82520,17 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494755721,
-      "laatst": 1798473155721,
+      "missers": 2,
+      "ontdekNa": 1798581262833,
+      "laatst": 1798494862833,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "je-vastgoed.nl": {
       "paginas": {},
-      "missers": 1,
-      "ontdekNa": 1798494747742,
-      "laatst": 1798473147742,
+      "missers": 2,
+      "ontdekNa": 1798581239200,
+      "laatst": 1798494839200,
       "status": "http",
       "gevonden": 0
     },
@@ -82370,9 +82544,9 @@
         "s": 0,
         "o": 305
       },
-      "missers": 1,
-      "ontdekNa": 1798494775707,
-      "laatst": 1798473175707,
+      "missers": 2,
+      "ontdekNa": 1798581291639,
+      "laatst": 1798494891639,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82384,9 +82558,9 @@
         "k": 68,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494795888,
-      "laatst": 1798473195888,
+      "missers": 2,
+      "ontdekNa": 1798581326696,
+      "laatst": 1798494926696,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82400,27 +82574,27 @@
         "s": 0,
         "o": 344
       },
-      "missers": 1,
-      "ontdekNa": 1798494810934,
-      "laatst": 1798473210934,
+      "missers": 2,
+      "ontdekNa": 1798581358208,
+      "laatst": 1798494958208,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "johngreutermakelaardij.nl": {
       "paginas": {},
-      "pauzeTot": 1798494742385,
-      "missers": 1,
-      "ontdekNa": 1798494742385,
-      "laatst": 1798473142385,
+      "pauzeTot": 1798516431144,
+      "missers": 2,
+      "ontdekNa": 1798581231144,
+      "laatst": 1798494831144,
       "status": "geweigerd",
       "gevonden": 0
     },
     "jonkersvastgoed.com": {
       "paginas": {},
-      "pauzeTot": 1798494743098,
-      "missers": 1,
-      "ontdekNa": 1798494743098,
-      "laatst": 1798473143098,
+      "pauzeTot": 1798516431646,
+      "missers": 2,
+      "ontdekNa": 1798581231646,
+      "laatst": 1798494831646,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -82434,9 +82608,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494760029,
-      "laatst": 1798473160029,
+      "missers": 2,
+      "ontdekNa": 1798581258220,
+      "laatst": 1798494858220,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82465,9 +82639,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494764677,
-      "laatst": 1798473164677,
+      "missers": 2,
+      "ontdekNa": 1798581264390,
+      "laatst": 1798494864390,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82481,9 +82655,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494768680,
-      "laatst": 1798473168680,
+      "missers": 2,
+      "ontdekNa": 1798581270847,
+      "laatst": 1798494870847,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82512,9 +82686,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494768585,
-      "laatst": 1798473168585,
+      "missers": 2,
+      "ontdekNa": 1798581264021,
+      "laatst": 1798494864021,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82544,9 +82718,9 @@
         "k": 118,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494840946,
-      "laatst": 1798473240946,
+      "missers": 2,
+      "ontdekNa": 1798581391180,
+      "laatst": 1798494991180,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82575,9 +82749,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494772353,
-      "laatst": 1798473172353,
+      "missers": 2,
+      "ontdekNa": 1798581272292,
+      "laatst": 1798494872292,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82591,9 +82765,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494778060,
-      "laatst": 1798473178060,
+      "missers": 2,
+      "ontdekNa": 1798581281568,
+      "laatst": 1798494881568,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82607,9 +82781,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494810205,
-      "laatst": 1798473210205,
+      "missers": 2,
+      "ontdekNa": 1798581301053,
+      "laatst": 1798494901053,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82623,9 +82797,9 @@
         "s": 0,
         "o": 298
       },
-      "missers": 1,
-      "ontdekNa": 1798494779775,
-      "laatst": 1798473179775,
+      "missers": 2,
+      "ontdekNa": 1798581282883,
+      "laatst": 1798494882883,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82639,9 +82813,9 @@
         "s": 0,
         "o": 159
       },
-      "missers": 1,
-      "ontdekNa": 1798494814101,
-      "laatst": 1798473214101,
+      "missers": 2,
+      "ontdekNa": 1798581334117,
+      "laatst": 1798494934117,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82655,9 +82829,9 @@
         "s": 0,
         "o": 86
       },
-      "missers": 1,
-      "ontdekNa": 1798494833410,
-      "laatst": 1798473233410,
+      "missers": 2,
+      "ontdekNa": 1798581388504,
+      "laatst": 1798494988504,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82671,9 +82845,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494790021,
-      "laatst": 1798473190021,
+      "missers": 2,
+      "ontdekNa": 1798581297040,
+      "laatst": 1798494897040,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82687,9 +82861,9 @@
         "s": 0,
         "o": 195
       },
-      "missers": 1,
-      "ontdekNa": 1798494769923,
-      "laatst": 1798473169923,
+      "missers": 2,
+      "ontdekNa": 1798581260265,
+      "laatst": 1798494860265,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82732,9 +82906,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494851591,
-      "laatst": 1798473251591,
+      "missers": 2,
+      "ontdekNa": 1798581397750,
+      "laatst": 1798494997750,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82748,9 +82922,9 @@
         "s": 0,
         "o": 394
       },
-      "missers": 1,
-      "ontdekNa": 1798494816941,
-      "laatst": 1798473216941,
+      "missers": 2,
+      "ontdekNa": 1798581341769,
+      "laatst": 1798494941769,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82794,9 +82968,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494798823,
-      "laatst": 1798473198823,
+      "missers": 2,
+      "ontdekNa": 1798581304133,
+      "laatst": 1798494904133,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82810,9 +82984,9 @@
         "s": 0,
         "o": 124
       },
-      "missers": 1,
-      "ontdekNa": 1798494792136,
-      "laatst": 1798473192136,
+      "missers": 2,
+      "ontdekNa": 1798581290187,
+      "laatst": 1798494890187,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82826,9 +83000,9 @@
         "s": 0,
         "o": 162
       },
-      "missers": 1,
-      "ontdekNa": 1798494791404,
-      "laatst": 1798473191404,
+      "missers": 2,
+      "ontdekNa": 1798581289071,
+      "laatst": 1798494889071,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82842,9 +83016,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494783109,
-      "laatst": 1798473183109,
+      "missers": 2,
+      "ontdekNa": 1798581270692,
+      "laatst": 1798494870692,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82856,9 +83030,9 @@
         "k": 74,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494862893,
-      "laatst": 1798473262893,
+      "missers": 2,
+      "ontdekNa": 1798581407155,
+      "laatst": 1798495007155,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82872,9 +83046,9 @@
         "s": 0,
         "o": 276
       },
-      "missers": 1,
-      "ontdekNa": 1798494796181,
-      "laatst": 1798473196181,
+      "missers": 2,
+      "ontdekNa": 1798581291049,
+      "laatst": 1798494891049,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82888,18 +83062,18 @@
         "s": 0,
         "o": 598
       },
-      "missers": 1,
-      "ontdekNa": 1798494797573,
-      "laatst": 1798473197573,
+      "missers": 2,
+      "ontdekNa": 1798581297810,
+      "laatst": 1798494897810,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "kooitje.nl": {
       "paginas": {},
-      "pauzeTot": 1798494773082,
-      "missers": 1,
-      "ontdekNa": 1798494773082,
-      "laatst": 1798473173082,
+      "pauzeTot": 1798516454623,
+      "missers": 2,
+      "ontdekNa": 1798581254623,
+      "laatst": 1798494854623,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -82911,9 +83085,9 @@
         "k": 67,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494833816,
-      "laatst": 1798473233816,
+      "missers": 2,
+      "ontdekNa": 1798581356667,
+      "laatst": 1798494956667,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82927,9 +83101,9 @@
         "s": 0,
         "o": 55
       },
-      "missers": 1,
-      "ontdekNa": 1798494799713,
-      "laatst": 1798473199713,
+      "missers": 2,
+      "ontdekNa": 1798581298365,
+      "laatst": 1798494898365,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82941,18 +83115,18 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494865240,
-      "laatst": 1798473265240,
+      "missers": 2,
+      "ontdekNa": 1798581409054,
+      "laatst": 1798495009054,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "krikkenmakelaardij.nl": {
       "paginas": {},
-      "pauzeTot": 1798494774948,
-      "missers": 1,
-      "ontdekNa": 1798494774948,
-      "laatst": 1798473174948,
+      "pauzeTot": 1798516455596,
+      "missers": 2,
+      "ontdekNa": 1798581255596,
+      "laatst": 1798494855596,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -82966,9 +83140,9 @@
         "s": 0,
         "o": 38
       },
-      "missers": 1,
-      "ontdekNa": 1798494802860,
-      "laatst": 1798473202860,
+      "missers": 2,
+      "ontdekNa": 1798581302232,
+      "laatst": 1798494902232,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82982,9 +83156,9 @@
         "s": 0,
         "o": 248
       },
-      "missers": 1,
-      "ontdekNa": 1798494842292,
-      "laatst": 1798473242292,
+      "missers": 2,
+      "ontdekNa": 1798581362669,
+      "laatst": 1798494962669,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -82998,9 +83172,9 @@
         "s": 0,
         "o": 117
       },
-      "missers": 1,
-      "ontdekNa": 1798494894421,
-      "laatst": 1798473294421,
+      "missers": 2,
+      "ontdekNa": 1798581446816,
+      "laatst": 1798495046816,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83029,9 +83203,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494792940,
-      "laatst": 1798473192940,
+      "missers": 2,
+      "ontdekNa": 1798581279243,
+      "laatst": 1798494879243,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83194,18 +83368,18 @@
         "s": 3,
         "o": 6
       },
-      "missers": 1,
-      "ontdekNa": 1798494808582,
-      "laatst": 1798473208582,
+      "missers": 2,
+      "ontdekNa": 1798581299572,
+      "laatst": 1798494899572,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "lemmens.nl": {
       "paginas": {},
-      "pauzeTot": 1798494789616,
-      "missers": 1,
-      "ontdekNa": 1798494789616,
-      "laatst": 1798473189616,
+      "pauzeTot": 1798516464798,
+      "missers": 2,
+      "ontdekNa": 1798581264798,
+      "laatst": 1798494864798,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -83234,9 +83408,9 @@
         "s": 0,
         "o": 1
       },
-      "missers": 1,
-      "ontdekNa": 1798494816725,
-      "laatst": 1798473216725,
+      "missers": 2,
+      "ontdekNa": 1798581305066,
+      "laatst": 1798494905066,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83263,9 +83437,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494882502,
-      "laatst": 1798473282502,
+      "missers": 2,
+      "ontdekNa": 1798581420100,
+      "laatst": 1798495020100,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83279,18 +83453,18 @@
         "s": 0,
         "o": 9
       },
-      "missers": 1,
-      "ontdekNa": 1798494827874,
-      "laatst": 1798473227874,
+      "missers": 2,
+      "ontdekNa": 1798581328164,
+      "laatst": 1798494928164,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "lingeronroerendgoed.nl": {
       "paginas": {},
       "detail": "ENOTFOUND",
-      "missers": 1,
-      "ontdekNa": 1798494789465,
-      "laatst": 1798473189465,
+      "missers": 2,
+      "ontdekNa": 1798581262161,
+      "laatst": 1798494862161,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -83318,9 +83492,9 @@
         "k": 74,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494852354,
-      "laatst": 1798473252354,
+      "missers": 2,
+      "ontdekNa": 1798581367511,
+      "laatst": 1798494967511,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83334,9 +83508,9 @@
         "s": 9,
         "o": 10
       },
-      "missers": 1,
-      "ontdekNa": 1798494848276,
-      "laatst": 1798473248276,
+      "missers": 2,
+      "ontdekNa": 1798581350702,
+      "laatst": 1798494950702,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83350,9 +83524,9 @@
         "s": 0,
         "o": 239
       },
-      "missers": 1,
-      "ontdekNa": 1798494828530,
-      "laatst": 1798473228530,
+      "missers": 2,
+      "ontdekNa": 1798581329924,
+      "laatst": 1798494929924,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83366,25 +83540,25 @@
         "s": 0,
         "o": 341
       },
-      "missers": 1,
-      "ontdekNa": 1798494868776,
-      "laatst": 1798473268776,
+      "missers": 2,
+      "ontdekNa": 1798581396182,
+      "laatst": 1798494996182,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "makelaar073.nl": {
       "paginas": {},
       "merk": {
-        "p": 4,
+        "p": 5,
         "h": 11,
         "k": 76,
         "js": false,
         "s": 0,
-        "o": 27
+        "o": 26
       },
-      "missers": 1,
-      "ontdekNa": 1798494843803,
-      "laatst": 1798473243803,
+      "missers": 2,
+      "ontdekNa": 1798581352008,
+      "laatst": 1798494952008,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83398,9 +83572,9 @@
         "s": 2,
         "o": 14
       },
-      "missers": 1,
-      "ontdekNa": 1798494832836,
-      "laatst": 1798473232836,
+      "missers": 2,
+      "ontdekNa": 1798581326862,
+      "laatst": 1798494926862,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83429,9 +83603,9 @@
         "s": 0,
         "o": 306
       },
-      "missers": 1,
-      "ontdekNa": 1798494821341,
-      "laatst": 1798473221341,
+      "missers": 2,
+      "ontdekNa": 1798581304498,
+      "laatst": 1798494904498,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83445,9 +83619,9 @@
         "s": 0,
         "o": 32
       },
-      "missers": 1,
-      "ontdekNa": 1798494848670,
-      "laatst": 1798473248670,
+      "missers": 2,
+      "ontdekNa": 1798581353571,
+      "laatst": 1798494953571,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83461,9 +83635,9 @@
         "s": 0,
         "o": 682
       },
-      "missers": 1,
-      "ontdekNa": 1798494921382,
-      "laatst": 1798473321382,
+      "missers": 2,
+      "ontdekNa": 1798581473410,
+      "laatst": 1798495073410,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83477,9 +83651,9 @@
         "s": 0,
         "o": 158
       },
-      "missers": 1,
-      "ontdekNa": 1798494854515,
-      "laatst": 1798473254515,
+      "missers": 2,
+      "ontdekNa": 1798581362782,
+      "laatst": 1798494962782,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83493,18 +83667,18 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494826557,
-      "laatst": 1798473226557,
+      "missers": 2,
+      "ontdekNa": 1798581313695,
+      "laatst": 1798494913695,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "makelaardijreinette.nl": {
       "paginas": {},
-      "pauzeTot": 1798494804236,
-      "missers": 1,
-      "ontdekNa": 1798494804236,
-      "laatst": 1798473204236,
+      "pauzeTot": 1798516475258,
+      "missers": 2,
+      "ontdekNa": 1798581275258,
+      "laatst": 1798494875258,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -83518,9 +83692,9 @@
         "s": 0,
         "o": 6
       },
-      "missers": 1,
-      "ontdekNa": 1798494839377,
-      "laatst": 1798473239377,
+      "missers": 2,
+      "ontdekNa": 1798581334621,
+      "laatst": 1798494934621,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83534,9 +83708,9 @@
         "s": 0,
         "o": 36
       },
-      "missers": 1,
-      "ontdekNa": 1798494824007,
-      "laatst": 1798473224007,
+      "missers": 2,
+      "ontdekNa": 1798581301575,
+      "laatst": 1798494901575,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83613,9 +83787,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494832150,
-      "laatst": 1798473232150,
+      "missers": 2,
+      "ontdekNa": 1798581315822,
+      "laatst": 1798494915822,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83627,9 +83801,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494903711,
-      "laatst": 1798473303711,
+      "missers": 2,
+      "ontdekNa": 1798581436537,
+      "laatst": 1798495036537,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83643,9 +83817,9 @@
         "s": 0,
         "o": 73
       },
-      "missers": 1,
-      "ontdekNa": 1798494866931,
-      "laatst": 1798473266931,
+      "missers": 2,
+      "ontdekNa": 1798581374323,
+      "laatst": 1798494974323,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83659,9 +83833,9 @@
         "s": 0,
         "o": 2
       },
-      "missers": 1,
-      "ontdekNa": 1798494850148,
-      "laatst": 1798473250148,
+      "missers": 2,
+      "ontdekNa": 1798581340274,
+      "laatst": 1798494940274,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83705,9 +83879,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494825202,
-      "laatst": 1798473225202,
+      "missers": 2,
+      "ontdekNa": 1798581291370,
+      "laatst": 1798494891370,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83721,9 +83895,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494852737,
-      "laatst": 1798473252737,
+      "missers": 2,
+      "ontdekNa": 1798581336939,
+      "laatst": 1798494936939,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83737,9 +83911,9 @@
         "s": 0,
         "o": 127
       },
-      "missers": 1,
-      "ontdekNa": 1798494850057,
-      "laatst": 1798473250057,
+      "missers": 2,
+      "ontdekNa": 1798581328302,
+      "laatst": 1798494928302,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83753,18 +83927,18 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494854813,
-      "laatst": 1798473254813,
+      "missers": 2,
+      "ontdekNa": 1798581337379,
+      "laatst": 1798494937379,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "meijsenalink.nl": {
       "paginas": {},
-      "pauzeTot": 1798494827166,
-      "missers": 1,
-      "ontdekNa": 1798494827166,
-      "laatst": 1798473227166,
+      "pauzeTot": 1798516491825,
+      "missers": 2,
+      "ontdekNa": 1798581291825,
+      "laatst": 1798494891825,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -83785,10 +83959,10 @@
     },
     "menninkmakelaars.nl": {
       "paginas": {},
-      "pauzeTot": 1798494829267,
-      "missers": 1,
-      "ontdekNa": 1798494829267,
-      "laatst": 1798473229267,
+      "pauzeTot": 1798516494102,
+      "missers": 2,
+      "ontdekNa": 1798581294102,
+      "laatst": 1798494894102,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -83802,9 +83976,9 @@
         "s": 0,
         "o": 415
       },
-      "missers": 1,
-      "ontdekNa": 1798494896534,
-      "laatst": 1798473296534,
+      "missers": 2,
+      "ontdekNa": 1798581419545,
+      "laatst": 1798495019545,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83818,9 +83992,9 @@
         "s": 0,
         "o": 14
       },
-      "missers": 1,
-      "ontdekNa": 1798494912000,
-      "laatst": 1798473312000,
+      "missers": 2,
+      "ontdekNa": 1798581397097,
+      "laatst": 1798494997097,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83834,9 +84008,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494859648,
-      "laatst": 1798473259648,
+      "missers": 2,
+      "ontdekNa": 1798581339580,
+      "laatst": 1798494939580,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83848,18 +84022,18 @@
         "k": 56,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494891300,
-      "laatst": 1798473291300,
+      "missers": 2,
+      "ontdekNa": 1798581390084,
+      "laatst": 1798494990084,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "mnm-wonen.nl": {
       "paginas": {},
       "detail": "UND_ERR_CONNECT_TIMEOUT",
-      "missers": 1,
-      "ontdekNa": 1798494851791,
-      "laatst": 1798473251791,
+      "missers": 2,
+      "ontdekNa": 1798581325430,
+      "laatst": 1798494925430,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -83888,9 +84062,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494850005,
-      "laatst": 1798473250005,
+      "missers": 2,
+      "ontdekNa": 1798581318345,
+      "laatst": 1798494918345,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83904,9 +84078,9 @@
         "s": 0,
         "o": 34
       },
-      "missers": 1,
-      "ontdekNa": 1798494870776,
-      "laatst": 1798473270776,
+      "missers": 2,
+      "ontdekNa": 1798581354460,
+      "laatst": 1798494954460,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83918,9 +84092,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494927136,
-      "laatst": 1798473327136,
+      "missers": 2,
+      "ontdekNa": 1798581456290,
+      "laatst": 1798495056290,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83934,9 +84108,9 @@
         "s": 0,
         "o": 247
       },
-      "missers": 1,
-      "ontdekNa": 1798494900692,
-      "laatst": 1798473300692,
+      "missers": 2,
+      "ontdekNa": 1798581398570,
+      "laatst": 1798494998570,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83950,9 +84124,9 @@
         "s": 0,
         "o": 175
       },
-      "missers": 1,
-      "ontdekNa": 1798494899568,
-      "laatst": 1798473299568,
+      "missers": 2,
+      "ontdekNa": 1798581392853,
+      "laatst": 1798494992853,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83966,9 +84140,9 @@
         "s": 0,
         "o": 249
       },
-      "missers": 1,
-      "ontdekNa": 1798494891805,
-      "laatst": 1798473291805,
+      "missers": 2,
+      "ontdekNa": 1798581378066,
+      "laatst": 1798494978066,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83980,9 +84154,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494905735,
-      "laatst": 1798473305735,
+      "missers": 2,
+      "ontdekNa": 1798581407631,
+      "laatst": 1798495007631,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -83996,18 +84170,18 @@
         "s": 0,
         "o": 2
       },
-      "missers": 1,
-      "ontdekNa": 1798494872337,
-      "laatst": 1798473272337,
+      "missers": 2,
+      "ontdekNa": 1798581348166,
+      "laatst": 1798494948166,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "moza.nl": {
       "paginas": {},
-      "pauzeTot": 1798494851187,
-      "missers": 1,
-      "ontdekNa": 1798494851187,
-      "laatst": 1798473251187,
+      "pauzeTot": 1798516506100,
+      "missers": 2,
+      "ontdekNa": 1798581306100,
+      "laatst": 1798494906100,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -84021,9 +84195,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494876310,
-      "laatst": 1798473276310,
+      "missers": 2,
+      "ontdekNa": 1798581352250,
+      "laatst": 1798494952250,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84052,9 +84226,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494875805,
-      "laatst": 1798473275805,
+      "missers": 2,
+      "ontdekNa": 1798581344986,
+      "laatst": 1798494944986,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84140,9 +84314,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494884158,
-      "laatst": 1798473284158,
+      "missers": 2,
+      "ontdekNa": 1798581359317,
+      "laatst": 1798494959317,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84156,9 +84330,9 @@
         "s": 0,
         "o": 66
       },
-      "missers": 1,
-      "ontdekNa": 1798494910138,
-      "laatst": 1798473310138,
+      "missers": 2,
+      "ontdekNa": 1798581404759,
+      "laatst": 1798495004759,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84172,9 +84346,9 @@
         "s": 0,
         "o": 144
       },
-      "missers": 1,
-      "ontdekNa": 1798494878831,
-      "laatst": 1798473278831,
+      "missers": 2,
+      "ontdekNa": 1798581352014,
+      "laatst": 1798494952014,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84208,9 +84382,9 @@
         "s": 0,
         "o": 22
       },
-      "missers": 1,
-      "ontdekNa": 1798494924668,
-      "laatst": 1798473324668,
+      "missers": 2,
+      "ontdekNa": 1798581433819,
+      "laatst": 1798495033819,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84224,9 +84398,9 @@
         "s": 8,
         "o": 182
       },
-      "missers": 1,
-      "ontdekNa": 1798494983740,
-      "laatst": 1798473383740,
+      "missers": 2,
+      "ontdekNa": 1798581535236,
+      "laatst": 1798495135236,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84240,9 +84414,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494876250,
-      "laatst": 1798473276250,
+      "missers": 2,
+      "ontdekNa": 1798581345709,
+      "laatst": 1798494945709,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84256,9 +84430,9 @@
         "s": 0,
         "o": 353
       },
-      "missers": 1,
-      "ontdekNa": 1798494941791,
-      "laatst": 1798473341791,
+      "missers": 2,
+      "ontdekNa": 1798581452157,
+      "laatst": 1798495052157,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84287,9 +84461,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494896137,
-      "laatst": 1798473296137,
+      "missers": 2,
+      "ontdekNa": 1798581374194,
+      "laatst": 1798494974194,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84303,9 +84477,9 @@
         "s": 0,
         "o": 94
       },
-      "missers": 1,
-      "ontdekNa": 1798494905896,
-      "laatst": 1798473305896,
+      "missers": 2,
+      "ontdekNa": 1798581391300,
+      "laatst": 1798494991300,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84319,9 +84493,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494885702,
-      "laatst": 1798473285702,
+      "missers": 2,
+      "ontdekNa": 1798581350074,
+      "laatst": 1798494950074,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84333,9 +84507,9 @@
         "k": 79,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494957620,
-      "laatst": 1798473357620,
+      "missers": 2,
+      "ontdekNa": 1798581484421,
+      "laatst": 1798495084421,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84347,9 +84521,9 @@
         "k": 74,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494927253,
-      "laatst": 1798473327253,
+      "missers": 2,
+      "ontdekNa": 1798581425870,
+      "laatst": 1798495025870,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84363,9 +84537,9 @@
         "s": 0,
         "o": 112
       },
-      "missers": 1,
-      "ontdekNa": 1798494965016,
-      "laatst": 1798473365016,
+      "missers": 2,
+      "ontdekNa": 1798581481984,
+      "laatst": 1798495081984,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84379,9 +84553,9 @@
         "s": 21,
         "o": 37
       },
-      "missers": 1,
-      "ontdekNa": 1798494951413,
-      "laatst": 1798473351413,
+      "missers": 2,
+      "ontdekNa": 1798581480925,
+      "laatst": 1798495080925,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84393,9 +84567,9 @@
         "k": 74,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494929607,
-      "laatst": 1798473329607,
+      "missers": 2,
+      "ontdekNa": 1798581427609,
+      "laatst": 1798495027609,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84409,9 +84583,9 @@
         "s": 0,
         "o": 471
       },
-      "missers": 1,
-      "ontdekNa": 1798494913666,
-      "laatst": 1798473313666,
+      "missers": 2,
+      "ontdekNa": 1798581394387,
+      "laatst": 1798494994387,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84425,9 +84599,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494877224,
-      "laatst": 1798473277224,
+      "missers": 2,
+      "ontdekNa": 1798581332207,
+      "laatst": 1798494932207,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84449,9 +84623,9 @@
     "onshuisapeldoorn.nl": {
       "paginas": {},
       "detail": "UND_ERR_CONNECT_TIMEOUT",
-      "missers": 1,
-      "ontdekNa": 1798494893803,
-      "laatst": 1798473293803,
+      "missers": 2,
+      "ontdekNa": 1798581349434,
+      "laatst": 1798494949434,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -84465,27 +84639,27 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494900770,
-      "laatst": 1798473300770,
+      "missers": 2,
+      "ontdekNa": 1798581365348,
+      "laatst": 1798494965348,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "oostasmakelaars.nl": {
       "paginas": {},
-      "pauzeTot": 1798494878405,
-      "missers": 1,
-      "ontdekNa": 1798494878405,
-      "laatst": 1798473278405,
+      "pauzeTot": 1798516527313,
+      "missers": 2,
+      "ontdekNa": 1798581327313,
+      "laatst": 1798494927313,
       "status": "geweigerd",
       "gevonden": 0
     },
     "oosterhavemakelaars.nl": {
       "paginas": {},
-      "pauzeTot": 1798494878858,
-      "missers": 1,
-      "ontdekNa": 1798494878858,
-      "laatst": 1798473278858,
+      "pauzeTot": 1798516528108,
+      "missers": 2,
+      "ontdekNa": 1798581328108,
+      "laatst": 1798494928108,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -84499,9 +84673,9 @@
         "s": 0,
         "o": 302
       },
-      "missers": 1,
-      "ontdekNa": 1798494948887,
-      "laatst": 1798473348887,
+      "missers": 2,
+      "ontdekNa": 1798581460505,
+      "laatst": 1798495060505,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84515,9 +84689,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494906821,
-      "laatst": 1798473306821,
+      "missers": 2,
+      "ontdekNa": 1798581377997,
+      "laatst": 1798494977997,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84531,9 +84705,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494900901,
-      "laatst": 1798473300901,
+      "missers": 2,
+      "ontdekNa": 1798581363305,
+      "laatst": 1798494963305,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84646,9 +84820,9 @@
         "k": 75,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494910586,
-      "laatst": 1798473310586,
+      "missers": 2,
+      "ontdekNa": 1798581381097,
+      "laatst": 1798494981097,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84662,9 +84836,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494900577,
-      "laatst": 1798473300577,
+      "missers": 2,
+      "ontdekNa": 1798581354949,
+      "laatst": 1798494954949,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84678,9 +84852,9 @@
         "s": 0,
         "o": 204
       },
-      "missers": 1,
-      "ontdekNa": 1798494915671,
-      "laatst": 1798473315671,
+      "missers": 2,
+      "ontdekNa": 1798581384593,
+      "laatst": 1798494984593,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84710,9 +84884,9 @@
         "s": 0,
         "o": 714
       },
-      "missers": 1,
-      "ontdekNa": 1798494945556,
-      "laatst": 1798473345556,
+      "missers": 2,
+      "ontdekNa": 1798581442806,
+      "laatst": 1798495042806,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84726,18 +84900,18 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494915431,
-      "laatst": 1798473315431,
+      "missers": 2,
+      "ontdekNa": 1798581374325,
+      "laatst": 1798494974325,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "penningsoz.nl": {
       "paginas": {},
-      "pauzeTot": 1798494896495,
-      "missers": 1,
-      "ontdekNa": 1798494896495,
-      "laatst": 1798473296495,
+      "pauzeTot": 1798516536882,
+      "missers": 2,
+      "ontdekNa": 1798581336882,
+      "laatst": 1798494936882,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -84751,9 +84925,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494923505,
-      "laatst": 1798473323505,
+      "missers": 2,
+      "ontdekNa": 1798581387255,
+      "laatst": 1798494987255,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84765,9 +84939,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494989711,
-      "laatst": 1798473389711,
+      "missers": 2,
+      "ontdekNa": 1798581501206,
+      "laatst": 1798495101206,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84779,9 +84953,9 @@
         "k": 112,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494959175,
-      "laatst": 1798473359175,
+      "missers": 2,
+      "ontdekNa": 1798581454000,
+      "laatst": 1798495054000,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84795,9 +84969,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494921721,
-      "laatst": 1798473321721,
+      "missers": 2,
+      "ontdekNa": 1798581379737,
+      "laatst": 1798494979737,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84811,9 +84985,9 @@
         "s": 0,
         "o": 215
       },
-      "missers": 1,
-      "ontdekNa": 1798494943172,
-      "laatst": 1798473343172,
+      "missers": 2,
+      "ontdekNa": 1798581422050,
+      "laatst": 1798495022050,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84827,9 +85001,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494921309,
-      "laatst": 1798473321309,
+      "missers": 2,
+      "ontdekNa": 1798581376622,
+      "laatst": 1798494976622,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84843,9 +85017,9 @@
         "s": 0,
         "o": 269
       },
-      "missers": 1,
-      "ontdekNa": 1798494957096,
-      "laatst": 1798473357096,
+      "missers": 2,
+      "ontdekNa": 1798581443278,
+      "laatst": 1798495043278,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84859,9 +85033,9 @@
         "s": 1,
         "o": 6
       },
-      "missers": 1,
-      "ontdekNa": 1798494929678,
-      "laatst": 1798473329678,
+      "missers": 2,
+      "ontdekNa": 1798581394363,
+      "laatst": 1798494994363,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84875,9 +85049,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494921954,
-      "laatst": 1798473321954,
+      "missers": 2,
+      "ontdekNa": 1798581377017,
+      "laatst": 1798494977017,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84891,9 +85065,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494919948,
-      "laatst": 1798473319948,
+      "missers": 2,
+      "ontdekNa": 1798581371512,
+      "laatst": 1798494971512,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84907,9 +85081,9 @@
         "s": 0,
         "o": 131
       },
-      "missers": 1,
-      "ontdekNa": 1798494929756,
-      "laatst": 1798473329756,
+      "missers": 2,
+      "ontdekNa": 1798581393203,
+      "laatst": 1798494993203,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84923,9 +85097,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494920038,
-      "laatst": 1798473320038,
+      "missers": 2,
+      "ontdekNa": 1798581366049,
+      "laatst": 1798494966049,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84937,9 +85111,9 @@
         "k": 56,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494999517,
-      "laatst": 1798473399517,
+      "missers": 2,
+      "ontdekNa": 1798581505754,
+      "laatst": 1798495105754,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -84953,9 +85127,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494926501,
-      "laatst": 1798473326501,
+      "missers": 2,
+      "ontdekNa": 1798581382511,
+      "laatst": 1798494982511,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85000,9 +85174,9 @@
         "s": 39,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494991052,
-      "laatst": 1798473391052,
+      "missers": 2,
+      "ontdekNa": 1798581487159,
+      "laatst": 1798495087159,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85016,9 +85190,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494924629,
-      "laatst": 1798473324629,
+      "missers": 2,
+      "ontdekNa": 1798581370264,
+      "laatst": 1798494970264,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85032,18 +85206,18 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798495028129,
-      "laatst": 1798473428129,
+      "missers": 2,
+      "ontdekNa": 1798581546327,
+      "laatst": 1798495146327,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "rebobedrijfsmakelaars.nl": {
       "paginas": {},
       "detail": "UND_ERR_CONNECT_TIMEOUT",
-      "missers": 1,
-      "ontdekNa": 1798494937051,
-      "laatst": 1798473337051,
+      "missers": 2,
+      "ontdekNa": 1798581392504,
+      "laatst": 1798494992504,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -85057,9 +85231,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494941196,
-      "laatst": 1798473341196,
+      "missers": 2,
+      "ontdekNa": 1798581395025,
+      "laatst": 1798494995025,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85073,9 +85247,9 @@
         "s": 0,
         "o": 300
       },
-      "missers": 1,
-      "ontdekNa": 1798494948032,
-      "laatst": 1798473348032,
+      "missers": 2,
+      "ontdekNa": 1798581407229,
+      "laatst": 1798495007229,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85089,9 +85263,9 @@
         "s": 0,
         "o": 63
       },
-      "missers": 1,
-      "ontdekNa": 1798494950075,
-      "laatst": 1798473350075,
+      "missers": 2,
+      "ontdekNa": 1798581412872,
+      "laatst": 1798495012872,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85105,9 +85279,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494938850,
-      "laatst": 1798473338850,
+      "missers": 2,
+      "ontdekNa": 1798581391923,
+      "laatst": 1798494991923,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85121,9 +85295,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494940085,
-      "laatst": 1798473340085,
+      "missers": 2,
+      "ontdekNa": 1798581392701,
+      "laatst": 1798494992701,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85137,9 +85311,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494934386,
-      "laatst": 1798473334386,
+      "missers": 2,
+      "ontdekNa": 1798581384148,
+      "laatst": 1798494984148,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85153,9 +85327,9 @@
         "s": 0,
         "o": 189
       },
-      "missers": 1,
-      "ontdekNa": 1798494948729,
-      "laatst": 1798473348729,
+      "missers": 2,
+      "ontdekNa": 1798581407633,
+      "laatst": 1798495007633,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85169,18 +85343,18 @@
         "s": 0,
         "o": 22
       },
-      "missers": 1,
-      "ontdekNa": 1798495017555,
-      "laatst": 1798473417555,
+      "missers": 2,
+      "ontdekNa": 1798581517479,
+      "laatst": 1798495117479,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "rentree.nu": {
       "paginas": {},
       "detail": "UND_ERR_CONNECT_TIMEOUT",
-      "missers": 1,
-      "ontdekNa": 1798494944600,
-      "laatst": 1798473344600,
+      "missers": 2,
+      "ontdekNa": 1798581397997,
+      "laatst": 1798494997997,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -85194,9 +85368,9 @@
         "s": 0,
         "o": 1
       },
-      "missers": 1,
-      "ontdekNa": 1798494951085,
-      "laatst": 1798473351085,
+      "missers": 2,
+      "ontdekNa": 1798581410558,
+      "laatst": 1798495010558,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85210,9 +85384,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494965619,
-      "laatst": 1798473365619,
+      "missers": 2,
+      "ontdekNa": 1798581434423,
+      "laatst": 1798495034423,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85309,9 +85483,9 @@
         "s": 0,
         "o": 388
       },
-      "missers": 1,
-      "ontdekNa": 1798495003157,
-      "laatst": 1798473403157,
+      "missers": 2,
+      "ontdekNa": 1798581483836,
+      "laatst": 1798495083836,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85325,9 +85499,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494951408,
-      "laatst": 1798473351408,
+      "missers": 2,
+      "ontdekNa": 1798581409402,
+      "laatst": 1798495009402,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85341,18 +85515,18 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494956236,
-      "laatst": 1798473356236,
+      "missers": 2,
+      "ontdekNa": 1798581417137,
+      "laatst": 1798495017137,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "rkvastgoed.com": {
       "paginas": {},
       "detail": "ECONNRESET",
-      "missers": 1,
-      "ontdekNa": 1798494930185,
-      "laatst": 1798473330185,
+      "missers": 2,
+      "ontdekNa": 1798581371634,
+      "laatst": 1798494971634,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -85364,9 +85538,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494992483,
-      "laatst": 1798473392483,
+      "missers": 2,
+      "ontdekNa": 1798581471850,
+      "laatst": 1798495071850,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85395,18 +85569,18 @@
         "s": 0,
         "o": 96
       },
-      "missers": 1,
-      "ontdekNa": 1798495001024,
-      "laatst": 1798473401024,
+      "missers": 2,
+      "ontdekNa": 1798581484157,
+      "laatst": 1798495084157,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "rodekmakelaardij.nl": {
       "paginas": {},
       "detail": "ENOTFOUND",
-      "missers": 1,
-      "ontdekNa": 1798494930451,
-      "laatst": 1798473330451,
+      "missers": 2,
+      "ontdekNa": 1798581371558,
+      "laatst": 1798494971558,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -85418,9 +85592,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798494992932,
-      "laatst": 1798473392932,
+      "missers": 2,
+      "ontdekNa": 1798581471995,
+      "laatst": 1798495071995,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85432,9 +85606,9 @@
         "k": 80,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798495027330,
-      "laatst": 1798473427330,
+      "missers": 2,
+      "ontdekNa": 1798581528525,
+      "laatst": 1798495128525,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85448,9 +85622,9 @@
         "s": 0,
         "o": 44
       },
-      "missers": 1,
-      "ontdekNa": 1798494982481,
-      "laatst": 1798473382481,
+      "missers": 2,
+      "ontdekNa": 1798581445512,
+      "laatst": 1798495045512,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85464,9 +85638,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494962095,
-      "laatst": 1798473362095,
+      "missers": 2,
+      "ontdekNa": 1798581416228,
+      "laatst": 1798495016228,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85480,9 +85654,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494959791,
-      "laatst": 1798473359791,
+      "missers": 2,
+      "ontdekNa": 1798581413474,
+      "laatst": 1798495013474,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85496,9 +85670,9 @@
         "s": 0,
         "o": 128
       },
-      "missers": 1,
-      "ontdekNa": 1798494985942,
-      "laatst": 1798473385942,
+      "missers": 2,
+      "ontdekNa": 1798581457123,
+      "laatst": 1798495057123,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85512,9 +85686,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494981828,
-      "laatst": 1798473381828,
+      "missers": 2,
+      "ontdekNa": 1798581441089,
+      "laatst": 1798495041089,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85528,9 +85702,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494983742,
-      "laatst": 1798473383742,
+      "missers": 2,
+      "ontdekNa": 1798581442702,
+      "laatst": 1798495042702,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85544,18 +85718,18 @@
         "s": 0,
         "o": 57
       },
-      "missers": 1,
-      "ontdekNa": 1798494967560,
-      "laatst": 1798473367560,
+      "missers": 2,
+      "ontdekNa": 1798581418320,
+      "laatst": 1798495018320,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "ruyssenaars.nl": {
       "paginas": {},
-      "pauzeTot": 1798494947348,
-      "missers": 1,
-      "ontdekNa": 1798494947348,
-      "laatst": 1798473347348,
+      "pauzeTot": 1798516580904,
+      "missers": 2,
+      "ontdekNa": 1798581380904,
+      "laatst": 1798494980904,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -85569,9 +85743,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494960784,
-      "laatst": 1798473360784,
+      "missers": 2,
+      "ontdekNa": 1798581407447,
+      "laatst": 1798495007447,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85583,34 +85757,34 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798495040853,
-      "laatst": 1798473440853,
+      "missers": 2,
+      "ontdekNa": 1798581540071,
+      "laatst": 1798495140071,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "sallandsehuizen.nl": {
       "paginas": {},
       "merk": {
-        "p": 5,
+        "p": 9,
         "h": 1,
         "k": 13,
         "js": false,
         "s": 0,
         "o": 10
       },
-      "missers": 1,
-      "ontdekNa": 1798495012955,
-      "laatst": 1798473412955,
+      "missers": 2,
+      "ontdekNa": 1798581478305,
+      "laatst": 1798495078305,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "schonbergerenvanherk.nl": {
       "paginas": {},
       "detail": "ENOTFOUND",
-      "missers": 1,
-      "ontdekNa": 1798494948078,
-      "laatst": 1798473348078,
+      "missers": 2,
+      "ontdekNa": 1798581380959,
+      "laatst": 1798494980959,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -85640,9 +85814,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494972165,
-      "laatst": 1798473372165,
+      "missers": 2,
+      "ontdekNa": 1798581420427,
+      "laatst": 1798495020427,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85656,9 +85830,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494968600,
-      "laatst": 1798473368600,
+      "missers": 2,
+      "ontdekNa": 1798581414548,
+      "laatst": 1798495014548,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85670,9 +85844,9 @@
         "k": 76,
         "js": false
       },
-      "missers": 1,
-      "ontdekNa": 1798495012692,
-      "laatst": 1798473412692,
+      "missers": 2,
+      "ontdekNa": 1798581481148,
+      "laatst": 1798495081148,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85701,9 +85875,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494969101,
-      "laatst": 1798473369101,
+      "missers": 2,
+      "ontdekNa": 1798581412632,
+      "laatst": 1798495012632,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85717,9 +85891,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494977313,
-      "laatst": 1798473377313,
+      "missers": 2,
+      "ontdekNa": 1798581423547,
+      "laatst": 1798495023547,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85733,9 +85907,9 @@
         "s": 0,
         "o": 166
       },
-      "missers": 1,
-      "ontdekNa": 1798494997138,
-      "laatst": 1798473397138,
+      "missers": 2,
+      "ontdekNa": 1798581446186,
+      "laatst": 1798495046186,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85749,9 +85923,9 @@
         "s": 0,
         "o": 82
       },
-      "missers": 1,
-      "ontdekNa": 1798494971342,
-      "laatst": 1798473371342,
+      "missers": 2,
+      "ontdekNa": 1798581410212,
+      "laatst": 1798495010212,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85765,9 +85939,9 @@
         "s": 370,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798495042102,
-      "laatst": 1798473442102,
+      "missers": 2,
+      "ontdekNa": 1798581532716,
+      "laatst": 1798495132716,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85796,9 +85970,9 @@
         "s": 0,
         "o": 59
       },
-      "missers": 1,
-      "ontdekNa": 1798495021801,
-      "laatst": 1798473421801,
+      "missers": 2,
+      "ontdekNa": 1798581488757,
+      "laatst": 1798495088757,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -85873,9 +86047,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494982713,
-      "laatst": 1798473382713,
+      "missers": 2,
+      "ontdekNa": 1798581421885,
+      "laatst": 1798495021885,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86004,9 +86178,9 @@
         "s": 0,
         "o": 13
       },
-      "missers": 1,
-      "ontdekNa": 1798495037393,
-      "laatst": 1798473437393,
+      "missers": 2,
+      "ontdekNa": 1798581513582,
+      "laatst": 1798495113582,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86020,18 +86194,18 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798495010065,
-      "laatst": 1798473410065,
+      "missers": 2,
+      "ontdekNa": 1798581458139,
+      "laatst": 1798495058139,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "stamverhuur.nl": {
       "paginas": {},
-      "pauzeTot": 1798494973961,
-      "missers": 1,
-      "ontdekNa": 1798494973961,
-      "laatst": 1798473373961,
+      "pauzeTot": 1798516600403,
+      "missers": 2,
+      "ontdekNa": 1798581400403,
+      "laatst": 1798495000403,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -86074,9 +86248,9 @@
         "s": 0,
         "o": 165
       },
-      "missers": 1,
-      "ontdekNa": 1798495022908,
-      "laatst": 1798473422908,
+      "missers": 2,
+      "ontdekNa": 1798581473351,
+      "laatst": 1798495073351,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86090,9 +86264,9 @@
         "s": 0,
         "o": 78
       },
-      "missers": 1,
-      "ontdekNa": 1798495023496,
-      "laatst": 1798473423496,
+      "missers": 2,
+      "ontdekNa": 1798581480311,
+      "laatst": 1798495080311,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86122,9 +86296,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798495007103,
-      "laatst": 1798473407103,
+      "missers": 2,
+      "ontdekNa": 1798581441090,
+      "laatst": 1798495041090,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86138,9 +86312,9 @@
         "s": 0,
         "o": 21
       },
-      "missers": 1,
-      "ontdekNa": 1798495003293,
-      "laatst": 1798473403293,
+      "missers": 2,
+      "ontdekNa": 1798581435235,
+      "laatst": 1798495035235,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86169,9 +86343,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798494998254,
-      "laatst": 1798473398254,
+      "missers": 2,
+      "ontdekNa": 1798581425101,
+      "laatst": 1798495025101,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86185,18 +86359,18 @@
         "s": 0,
         "o": 451
       },
-      "missers": 1,
-      "ontdekNa": 1798495033157,
-      "laatst": 1798473433157,
+      "missers": 2,
+      "ontdekNa": 1798581491373,
+      "laatst": 1798495091373,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "telkropmakelaars.nl": {
       "paginas": {},
       "detail": "ECONNREFUSED",
-      "missers": 1,
-      "ontdekNa": 1798494986341,
-      "laatst": 1798473386341,
+      "missers": 2,
+      "ontdekNa": 1798581408002,
+      "laatst": 1798495008002,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -86208,11 +86382,11 @@
         "k": 11,
         "js": false,
         "s": 0,
-        "o": 423
+        "o": 422
       },
-      "missers": 1,
-      "ontdekNa": 1798495012725,
-      "laatst": 1798473412725,
+      "missers": 2,
+      "ontdekNa": 1798581445166,
+      "laatst": 1798495045166,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86224,9 +86398,9 @@
         "k": 0,
         "js": true
       },
-      "missers": 1,
-      "ontdekNa": 1798495019472,
-      "laatst": 1798473419472,
+      "missers": 2,
+      "ontdekNa": 1798581455835,
+      "laatst": 1798495055835,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86240,9 +86414,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798495017603,
-      "laatst": 1798473417603,
+      "missers": 2,
+      "ontdekNa": 1798581449108,
+      "laatst": 1798495049108,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86345,9 +86519,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798495024924,
-      "laatst": 1798473424924,
+      "missers": 2,
+      "ontdekNa": 1798581462908,
+      "laatst": 1798495062908,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86376,9 +86550,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798495023085,
-      "laatst": 1798473423085,
+      "missers": 2,
+      "ontdekNa": 1798581454347,
+      "laatst": 1798495054347,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86392,9 +86566,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798495016031,
-      "laatst": 1798473416031,
+      "missers": 2,
+      "ontdekNa": 1798581435316,
+      "laatst": 1798495035316,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86451,9 +86625,9 @@
         "s": 0,
         "o": 56
       },
-      "missers": 1,
-      "ontdekNa": 1798495029147,
-      "laatst": 1798473429147,
+      "missers": 2,
+      "ontdekNa": 1798581458775,
+      "laatst": 1798495058775,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86467,9 +86641,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798495032268,
-      "laatst": 1798473432268,
+      "missers": 2,
+      "ontdekNa": 1798581466117,
+      "laatst": 1798495066117,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86541,9 +86715,9 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798495034443,
-      "laatst": 1798473434443,
+      "missers": 2,
+      "ontdekNa": 1798581463933,
+      "laatst": 1798495063933,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -86566,18 +86740,18 @@
     "vanderhoekmakelaars.nl": {
       "paginas": {},
       "detail": "ETIMEDOUT",
-      "missers": 1,
-      "ontdekNa": 1798495018264,
-      "laatst": 1798473418264,
+      "missers": 2,
+      "ontdekNa": 1798581424370,
+      "laatst": 1798495024370,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
     "vanderlaarse-makelaardij.nl": {
       "paginas": {},
-      "pauzeTot": 1798495020293,
-      "missers": 1,
-      "ontdekNa": 1798495020293,
-      "laatst": 1798473420293,
+      "pauzeTot": 1798516627916,
+      "missers": 2,
+      "ontdekNa": 1798581427916,
+      "laatst": 1798495027916,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -86607,18 +86781,18 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798495035125,
-      "laatst": 1798473435125,
+      "missers": 2,
+      "ontdekNa": 1798581459637,
+      "laatst": 1798495059637,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
     "vandesteege.nll": {
       "paginas": {},
       "detail": "ENOTFOUND",
-      "missers": 1,
-      "ontdekNa": 1798495019556,
-      "laatst": 1798473419556,
+      "missers": 2,
+      "ontdekNa": 1798581425225,
+      "laatst": 1798495025225,
       "status": "robots-onbereikbaar",
       "gevonden": 0
     },
@@ -86640,10 +86814,10 @@
     },
     "vandewielmakelaardij.nl": {
       "paginas": {},
-      "pauzeTot": 1798495022993,
-      "missers": 1,
-      "ontdekNa": 1798495022993,
-      "laatst": 1798473422993,
+      "pauzeTot": 1798516630628,
+      "missers": 2,
+      "ontdekNa": 1798581430628,
+      "laatst": 1798495030628,
       "status": "geweigerd",
       "gevonden": 0
     },
@@ -86673,9 +86847,9 @@
         "s": 0,
         "o": 107
       },
-      "missers": 1,
-      "ontdekNa": 1798495043646,
-      "laatst": 1798473443646,
+      "missers": 2,
+      "ontdekNa": 1798581485056,
+      "laatst": 1798495085056,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0
     },
@@ -88863,6 +89037,6 @@
       "gevonden": 0
     }
   },
-  "bijgewerkt": "2026-12-28T21:50:00.746Z",
+  "bijgewerkt": "2026-12-28T21:59:06.332Z",
   "versie": 4
 }
