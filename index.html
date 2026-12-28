@@ -270,7 +270,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}
 .gelukt{padding:32px 26px}.gelukt h3{font-size:24px;margin-bottom:8px}.gelukt p{color:var(--muted);margin:0;max-width:30em}
 .bronnen{list-style:none;padding:0;margin:0;columns:4 200px;column-gap:36px;font-size:15px}
 .bronnen li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--line);break-inside:avoid}.bronnen li b{color:var(--muted);font-weight:500}
-#bronnen-meer{margin-top:6px}#bronnen-meer summary{cursor:pointer;font-weight:650;color:var(--brand-text);padding:12px 0;min-height:44px}
+.osm{font-size:14px;color:var(--muted);margin:14px 0 0}.osm a{color:inherit}#bronnen-meer{margin-top:6px}#bronnen-meer summary{cursor:pointer;font-weight:650;color:var(--brand-text);padding:12px 0;min-height:44px}
 .los{margin:22px 0 0;color:var(--muted);font-size:15px;max-width:44em}
 .vragen{max-width:780px;border-top:1px solid var(--line)}
 .vragen details{border-bottom:1px solid var(--line)}
@@ -319,6 +319,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}
   <p class="sub" id="bron-uitleg">We lezen de eigen sites van makelaars en verhuurders. Hieronder zie je welke sites nu woningen opleveren.</p>
   <ul class="bronnen" id="bronnen"></ul>
   <details id="bronnen-meer" hidden><summary id="bronnen-kop">Toon alle sites</summary><ul class="bronnen" id="bronnen-rest"></ul></details>
+  <p class="osm">Welke makelaars er zijn, weten we deels dankzij <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.</p>
   <p class="los">Woninga is onafhankelijk. We werken niet in opdracht van deze kantoren; we lezen alleen wat zij zelf openbaar online zetten, en alleen waar hun site dat toestaat.</p>
 </div></div>
 <div class="blok" style="padding-top:0"><div class="wrap">
@@ -838,7 +839,7 @@ function tekenHome() {
   $("#bronnen-rest").innerHTML = leveren.slice(12).map(li).join("");
   $("#bronnen-meer").hidden = leveren.length <= 12;
   $("#bronnen-kop").textContent = `Toon de andere ${leveren.length - 12} sites`;
-  if (DATA.gescand) $("#bron-uitleg").textContent = `We volgen ${DATA.gescand} sites van makelaars en verhuurders. Op dit moment vinden we bij ${leveren.length} daarvan woningen; die lezen we elk uur. De rest kijken we minder vaak na.`;
+  if (DATA.gescand) $("#bron-uitleg").textContent = `We volgen ${DATA.gescand} sites van makelaars en verhuurders. Op dit moment vinden we bij ${DATA.leveren || leveren.length} daarvan woningen; die lezen we elk uur. De rest kijken we minder vaak na.`;
   else if (VOORBEELD) $("#bron-uitleg").textContent = "Voorbeelddata: zo ziet de lijst eruit op de echte site.";
 
   // Bewijs uit onze eigen cijfers, geen verzonnen reviews.
