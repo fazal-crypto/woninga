@@ -130,7 +130,7 @@ var bronnen_default = [
   b("Koops Makelaardij", "https://www.koopsmakelaardij.nl/"),
   b("Van Huis Uit Makelaars", "https://www.vanhuisuit.nl/"),
   b("Zen Home Rentals", "https://www.zenhomerentals.nl/", { stad: "Amsterdam" }),
-  b("Het Stadshuis", "https://www.hetstadshuis.nl/"),
+  b("Het Stadshuis", "https://www.hetstadshuis.nl/", { stad: "Amsterdam" }),
   b("Huurwoning in Rotterdam", "https://www.huurwoninginrotterdam.nl/", { stad: "Rotterdam" }),
   b("Ben Housing", "https://www.benhousing.nl/", { stad: "Rotterdam" }),
   b("Rotterdamse Verhuurmakelaar", "https://www.rotterdamseverhuurmakelaar.nl/", { stad: "Rotterdam" }),
@@ -285,7 +285,6 @@ var bronnen_default = [
   b("Student Housing The Hague", "https://www.studenthousingthehague.com/"),
   b("Homey Housing", "https://homeyhousing.com/?lang=en"),
   b("Room to Rent", "https://www.room-to-rent.nl/en_GB/"),
-  b("Stayokay Student Stay", "https://stayokay.com/en/student-stay"),
   b("VoorUit", "https://www.vooruitproject.nl/vooruiter-worden"),
   b("Vestide", "https://rooms.vestide.nl/en/"),
   b("Lefier student rooms", "https://www.roommatch.nl/en/"),
@@ -617,7 +616,6 @@ var bronnen_default = [
   b("vanhezewijkenstoffels.nl", "https://www.vanhezewijkenstoffels.nl/"),
   b("vijn-vastgoed.nl", "https://www.vijn-vastgoed.nl/"),
   b("vrijdag-debekker.nl", "https://www.vrijdag-debekker.nl/"),
-  b("woonexpertise.nl", "https://www.woonexpertise.nl/"),
   b("koningwitzier.nl", "https://www.koningwitzier.nl/"),
   b("hartvanbrabantmakelaardij.nl", "https://www.hartvanbrabantmakelaardij.nl/"),
   b("loever.nl", "https://www.loever.nl/"),
@@ -647,7 +645,6 @@ var bronnen_default = [
   b("vanderwimwuthrich.nl", "https://www.vanderwimwuthrich.nl/"),
   b("voogd.nl", "https://www.voogd.nl/"),
   b("willemspark.nl", "https://www.willemspark.nl/"),
-  b("a75.nl", "https://www.a75.nl/"),
   b("ab-makelaardij.nl", "https://www.ab-makelaardij.nl/"),
   b("coenabsil.nl", "https://www.coenabsil.nl/"),
   b("dronkersvastgoed.nl", "https://www.dronkersvastgoed.nl/"),
@@ -676,7 +673,6 @@ var bronnen_default = [
   b("schlichter.nl", "https://www.schlichter.nl/"),
   b("makelaarsteggink.nl", "https://www.makelaarsteggink.nl/"),
   b("timmerhuis-og.com", "https://www.timmerhuis-og.com/"),
-  b("zwijnenbergmakelaars.nl", "https://www.zwijnenbergmakelaars.nl/"),
   b("abram.nl", "https://www.abram.nl/"),
   b("alphamakelaardij.nl", "https://www.alphamakelaardij.nl/"),
   b("ankebodewes.nl", "https://www.ankebodewes.nl/"),
@@ -726,7 +722,6 @@ var bronnen_default = [
   b("prominentvastgoed.nl", "https://www.prominentvastgoed.nl/"),
   b("roelsemakelaardij.nl", "https://www.roelsemakelaardij.nl/"),
   b("ruijgrok.nl", "https://www.ruijgrok.nl/"),
-  b("vanbrandwijk.nl", "https://www.vanbrandwijk.nl/"),
   b("vanee.nl", "https://www.vanee.nl/"),
   b("van-schuppen.nl", "https://www.van-schuppen.nl/"),
   b("makelaardij-witte.nl", "https://www.makelaardij-witte.nl/"),
@@ -868,6 +863,7 @@ function crawlDelay(groepen, userAgent) {
 }
 
 // src/fetcher.mjs
+var oorzaak = (e) => String(e && e.cause && (e.cause.code || e.cause.errors && e.cause.errors[0] && e.cause.errors[0].code) || e && e.name || "fout").slice(0, 60);
 function createFetcher({
   userAgent,
   oudeNamen = [],
@@ -900,9 +896,9 @@ function createFetcher({
       });
       if (res.ok) uitkomst = { groepen: parseRobots(await res.text()) };
       else if (res.status >= 400 && res.status < 500) uitkomst = { groepen: [] };
-      else uitkomst = { onbereikbaar: true };
-    } catch {
-      uitkomst = { onbereikbaar: true };
+      else uitkomst = { onbereikbaar: true, detail: "http-" + res.status };
+    } catch (e) {
+      uitkomst = { onbereikbaar: true, detail: oorzaak(e) };
     }
     laatste.set(origin, now());
     robots.set(origin, uitkomst);
@@ -917,7 +913,7 @@ function createFetcher({
     }
     if (u.protocol !== "https:" && u.protocol !== "http:") return { status: 0, reden: "ongeldige-url" };
     const rb = await robotsVoor(u.origin);
-    if (rb.onbereikbaar) return { status: 0, reden: "robots-onbereikbaar" };
+    if (rb.onbereikbaar) return { status: 0, reden: "robots-onbereikbaar", detail: rb.detail };
     if (![userAgent, ...oudeNamen].every((n) => isAllowed(rb.groepen, n, u.pathname + u.search))) return { status: 0, reden: "robots" };
     const cd = crawlDelay(rb.groepen, userAgent);
     const pauze = Math.max(minWachttijdMs, cd != null ? cd * 1e3 : 0);
@@ -933,9 +929,9 @@ function createFetcher({
     let res;
     try {
       res = await fetchImpl(u.href, { headers, redirect: "follow", signal: AbortSignal.timeout(timeoutMs) });
-    } catch {
+    } catch (e) {
       laatste.set(u.origin, now());
-      return { status: 0, reden: "netwerk" };
+      return { status: 0, reden: "netwerk", detail: oorzaak(e) };
     }
     laatste.set(u.origin, now());
     if (res.status === 304) return { status: 304 };
@@ -1187,6 +1183,133 @@ function extract(html, basisUrl, bron = {}) {
 
 // src/normalize.mjs
 import { createHash } from "node:crypto";
+
+// src/plaatsen.mjs
+var WOONPLAATSEN = "'s-Graveland|'s-Gravendeel|'s-Gravenhage|'s-Gravenmoer|'s-Gravenpolder|'s-Gravenzande|'s-Heer Abtskerke|'s-Heer Arendskerke|'s-Heer Hendrikskinderen|'s-Heerenberg|'s-Heerenbroek|'s-Heerenhoek|'s-Hertogenbosch|'t Goy|'t Haantje|'t Harde|'t Loo Oldebroek|'t Veld|'t Waar|'t Zand|'t Zandt|1e Exlo\xEBrmond|2e Exlo\xEBrmond|2e Valthermond|Aadorp|Aagtekerke|Aalden|Aalsmeer|Aalsmeerderbrug|Aalst|Aalsum|Aalten|Aardenburg|Aarlanderveen|Aarle-Rixtel|Aartswoud|Abbega|Abbegea|Abbekerk|Abbenbroek|Abbenes|Abcoude|Achlum|Achterveld|Achthuizen|Achtmaal|Acquoy|Adorp|Aduard|Aegum|Aerdenhout|Aerdt|Afferden|Agelo|Akersloot|Akkrum|Akmarijp|Albergen|Alblasserdam|Alde Leie|Alde Ouwer|Aldeberkeap|Aldebiltsyl|Aldeboarn|Aldegea|Aldehaske|Aldeholtpea|Aldeholtw\xE2lde|Aldemardum|Aldetrine|Aldhoarne|Aldlemmer|Aldskoat|Aldtsjerk|Aldw\xE2ld|Alem|Alkmaar|Allingawier|Almelo|Almen|Almere|Almkerk|Alphen|Alphen aan den Rijn|Alteveer|Altforst|Ambt delden|Ameide|Amen|America|Amerongen|Amersfoort|Ammerstol|Ammerzoden|Amstelhoek|Amstelveen|Amstenrade|Amsterdam|Amsterdam-Duivendrecht|Andel|Andelst|Anderen|Andijk|Ane|Anerveen|Anevelde|Angeren|Angerlo|Anjum|Ankeveen|Anloo|Anna Paulowna|Annen|Annerveenschekanaal|Ansen|Apeldoorn|Appelscha|Appelskea|Appeltern|Appingedam|Arcen|Arkel|Arnemuiden|Arnhem|Arri\xEBn|Arum|Asch|Asperen|Assen|Assendelft|Asten|Augsbuurt|Augustinusga|Austerlitz|Avenhorn|Axel|Azewijn|Baaiduinen|Baaid\xFAnen|Baak|Baambrugge|Baard|Baarland|Baarle-Nassau|Baarlo|Baarn|Baars|Babberich|Babyloni\xEBnbroek|Bad Nieuweschans|Badhoevedorp|Baerd|Baexem|Baflo|Bakel|Bakhuizen|Bakh\xFAzen|Bakkefean|Bakkeveen|Balgoij|Balinge|Balk|Balkbrug|Balloo|Ballum|Baneheide|Banholt|Bant|Bantega|Bantegea|Barchem|Barendrecht|Barger-Compascuum|Barneveld|Barsingerhorn|Basse|Batenburg|Bathmen|Bavel|Bavel AC|Bears|Bedum|Beegden|Beek|Beek en Donk|Beekbergen|Beemte Broekland|Beers|Beerta|Beerze|Beerzerveld|Beesd|Beesel|Beetgum|Beetgumermolen|Beets|Beetstersweach|Beetsterzwaag|Beilen|Beinsdorp|Belfeld|Bellingwolde|Belt-Schutsloot|Beltrum|Bemelen|Bemmel|Beneden-Leeuwen|Bennebroek|Bennekom|Benneveld|Benningbroek|Benschop|Bentelo|Benthuizen|Bentveld|Berg en Dal|Berg en Terblijt|Bergambacht|Bergeijk|Bergen|Bergen aan Zee|Bergen op Zoom|Bergentheim|Bergharen|Berghem|Bergschenhoek|Bergum|Beringe|Berkel en Rodenrijs|Berkel-Enschot|Berkenwoude|Berkhout|Berlicum|Berlikum|Berltsum|Bern|Best|Beugen|Beuningen|Beusichem|Beutenaken|Beverwijk|Biddinghuizen|Bierum|Biervliet|Biest-Houthakker|Biezenmortel|Biggekerke|Bilthoven|Bingelrade|Birdaard|Bitgum|Bitgummole|Bladel|Blankenham|Blaricum|Blauh\xFBs|Blauwestad|Blauwhuis|Bleiswijk|Blesdijke|Blesdike|Bleskensgraaf ca|Blessum|Blija|Blije|Blijham|Blitterswijck|Bloemendaal|Blokker|Blokzijl|Boalsert|Boarnburgum|Boarnsweach|Boarnwert|Boazum|Bocholtz|Bodegraven|Boekel|Boelenslaan|Boelensloane|Boer|Boerakker|Boesingheliede|Boijl|Boksum|Bolsward|Bontebok|Boornbergum|Boornzwaag|Borculo|Borger|Borgercompagnie|Borgsweer|Born|Borne|Bornerbroek|Bornwird|Borssele|Bosch en Duin|Boschoord|Boskoop|Bosschenhoofd|Botlek|Bourtange|Boven-Leeuwen|Bovenkarspel|Bovensmilde|Boxmeer|Boxtel|Boyl|Bozum|Braamt|Brakel|Brandwijk|Brantgum|Breda|Bredevoort|Breedenbroek|Breezand|Breezanddijk|Breskens|Breukelen|Breukeleveen|Brielle|Briltil|Britsum|Britswerd|Britswert|Broek|Broek in Waterland|Broek op Langedijk|Broekhuizen|Broekhuizenvorst|Broekland|Broeksterwoude|Broeksterw\xE2ld|Bronkhorst|Bronneger|Bronnegerveen|Brouwershaven|Bruchem|Brucht|Bruchterveld|Bruinehaar|Bruinisse|Brummen|Brunssum|Bruntinge|Buchten|Budel|Budel-Dorplein|Budel-Schoot|Bueren|Buggenum|Buinen|Buinerveen|Buitenkaag|Buitenpost|Bunde|Bunne|Bunnik|Bunschoten-Spakenburg|Burchwert|Burdaard|Buren|Burgerbrug|Burgerveen|Burgh-Haamstede|Burgum|Burgwerd|Burum|Bussum|Buurmalsen|B\xFBtenpost|Cadier en Keer|Cadzand|Callantsoog|Capelle aan den IJssel|Castelre|Castenray|Casteren|Castricum|Chaam|Clinge|Coevorden|Colijnsplaat|Collendoorn|Colmschate|Cornjum|Cornwerd|Cothen|Creil|Cromvoirt|Cruquius|Cuijk|Culemborg|Daarle|Daarlerveen|Dalem|Dalen|Dalerpeel|Dalerveen|Dalfsen|Dalmsholte|Damwoude|Damw\xE2ld|Darp|De Bilt|De Blesse|De Bult|De Cocksdorp|De Falom|De Feanhoop|De Fochtel|De Gaastmar|De Glind|De Goorn|De Gordyk|De Groeve|De Harkema|De Haule|De Heen|De Heurne|De Himrik|De Hoef|De Hoeve|De Hommerts|De Houtigehage|De Jouwer|De Kiel|De Klomp|De Knipe|De Kompenije|De Koog|De Krim|De Kwakel|De Langelille|De Lemmer|De Lier|De Lytse Jouwer|De Meern|De Moer|De Mortel|De Pein|De Pol|De Pomp|De Punt|De Rijp|De Rips|De Schiphorst|De Steeg|De Tike|De Trieme|De Tynje|De Valom|De Veenhoop|De Waal|De Weere|De Wilgen|De Wilp|De Wylgen|De Zilk|Dearsum|Dedemsvaart|Dedgum|Dedzjum|Deelen|Deest|Deil|Deinum|Delden|Delfgauw|Delfstrahuizen|Delft|Delfzijl|Delwijnen|Demen|Den Andel|Den Bommel|Den Bosch|Den Burg|Den Dolder|Den Dungen|Den Haag|Den Ham|Den Helder|Den Hoorn|Den Horn|Den Hout|Den Ilp|Den Oever|Den Velde|Denekamp|Deurne|Deurningen|Deursen-Dennenburg|Deurze|Deventer|Didam|Dieden|Diemen|Diepenheim|Diepenveen|Dieren|Diessen|Diever|Dieverbrug|Diffelen|Dijken|Diken|Dinteloord|Dinxperlo|Diphoorn|Dirkshorn|Dirksland|Doanjum|Dodewaard|Doenrade|Doesburg|Doetinchem|Doeveren|Doezum|Dokkum|Doldersum|Domburg|Donderen|Dongen|Dongjum|Doniaga|Donkerbroek|Doorn|Doornenburg|Doornspijk|Doorwerth|Dordrecht|Dorst|Drachten|Drachten-Azeven|Drachtstercompagnie|Dreischor|Drempt|Dreumel|Driebergen-Rijsenburg|Drieborg|Driebruggen|Driehuis|Driehuizen|Driel|Driesum|Driewegen|Driezum|Drijber|Drimmelen|Droegeham|Drogeham|Drogteropslagen|Drongelen|Dronrijp|Dronryp|Dronten|Drouwen|Drouwenermond|Drouwenerveen|Drunen|Druten|Drylts|Duiven|Duivendrecht|Duizel|Dunegea|Dussen|Dwingeloo|Eagmaryp|Eagum|Ealah\xFAzen|Ealsum|Eanjum|Earnew\xE2ld|Easterbierrum|Easterein|Easterlittens|Eastermar|Easternijtsjerk|Eastersee|Easterwierrum|Easterw\xE2lde|Easthim|Eastrum|Echt|Echteld|Echten|Echtenerbrug|Eck en Wiel|Eckelrade|Edam|Ede|Edens|Ederveen|Ee|Eede|Eefde|Eelde|Eelderwolde|Eemdijk|Eemnes|Eemshaven|Een|Een-West|Eenrum|Eenum|Eerbeek|Eernewoude|Eersel|Ees|Eesergroen|Eeserveen|Eesterga|Eestrum|Eesveen|Eethen|Eext|Eexterveen|Eexterveenschekanaal|Eexterzandvoort|Egchel|Egmond aan Zee|Egmond aan den Hoef|Egmond-Binnen|Eibergen|Eijsden|Eindhoven|Einighausen|Ekehaar|Eksmoarre|Elahuizen|Elburg|Eldersloo|Eleveld|Elim|Elkenrade|Ell|Ellecom|Ellemeet|Ellertshaar|Ellewoutsdijk|Elp|Elsendorp|Elshout|Elslo|Elsloo|Elspeet|Elst|Emmeloord|Emmen|Emmer-Compascuum|Empe|Emst|Engelum|Engwierum|Enkhuizen|Ens|Enschede|Enspijk|Enter|Enumatil|Epe|Epen|Eppenhuizen|Epse|Erica|Erichem|Erlecom|Erm|Ermelo|Erp|Esbeek|Esch|Escharen|Espel|Est|Etten|Etten-Leur|Europoort|Eursinge|Everdingen|Evertsoord|Ewijk|Exloo|Exlo\xEBrveen|Exmorra|Eygelshoven|Eys|Ezinge|Farmsum|Feankleaster|Feanw\xE2lden|Feerwerd|Feinsum|Ferwerd|Ferwert|Ferwoude|Ferw\xE2lde|Fijnaart|Finkegea|Finkum|Finsterwolde|Firdgum|Fleringen|Fluitenberg|Flyl\xE2n|Fochteloo|Follega|Follegea|Folsgare|Folsgeare|Formearum|Formerum|Foudgum|Foxhol|Foxwolde|Franeker|Frederiksoord|Friens|Frieschepalen|Frjentsjer|Froombosch|Froubuorren|Fryske Peallen|Furdgum|Gaanderen|Gaast|Gaastmeer|Galder|Gameren|Gapinge|Garderen|Garijp|Garmerwolde|Garminge|Garnwerd|Garrelsweer|Garsthuizen|Garyp|Gassel|Gasselte|Gasselternijveen|Gasselternijveenschemond|Gastel|Gasteren|Gau|Gauw|Geelbroek|Geerdijk|Geersdijk|Geertruidenberg|Geervliet|Gees|Geesbrug|Geesteren|Geeuwenbrug|Geffen|Geijsteren|Geldermalsen|Gelderswoude|Geldrop|Geleen|Gellicum|Gelselaar|Gemert|Gemonde|Genderen|Gendringen|Gendt|Genemuiden|Gennep|Genum|Gerkeskleaster|Gerkesklooster|Gersleat|Gersloot|Geulle|Giekerk|Giesbeek|Giessen|Giessenburg|Gieten|Gieterveen|Giethmen|Giethoorn|Gilze|Ginnum|Glane|Glimmen|Goaijingahuzen|Goai\xEFngaryp|Goai\xEFngea|Godlinze|Goedereede|Goes|Goingarijp|Goirle|Goor|Gorinchem|Gorredijk|Gorssel|Gouda|Gouderak|Goudriaan|Goudswaard|Goutum|Go\xEBnga|Go\xEBngahuizen|Graauw|Grafhorst|Graft|Gramsbergen|Grashoek|Grathem|Grave|Greonterp|Grevenbicht|Griendtsveen|Grijpskerk|Grijpskerke|Groede|Groenekan|Groeningen|Groenlo|Groesbeek|Groessen|Groet|Grolloo|Groningen|Gronsveld|Groot-Ammers|Grootebroek|Grootegast|Grootschermer|Grou|Grouw|Grubbenvorst|Gulpen|Guttecoven|Gytsjerk|Haaften|Haaksbergen|Haalderen|Haaren|Haarle|Haarlem|Haarlemmerliede|Haarlo|Haarsteeg|Haarzuilens|Haastrecht|Haelen|Hagestein|Haghorst|Haler|Halfweg|Hall|Halle|Hallum|Halsteren|Handel|Hank|Hansweert|Hantum|Hantumeruitburen|Hantumer\xFAtbuorren|Hantumhuizen|Hantumhuzen|Hapert|Haps|Harbrinkhoek|Hardegarijp|Hardenberg|Harderwijk|Hardinxveld-Giessendam|Haren|Harfsen|Harich|Haringhuizen|Harkema|Harkstede|Harlingen|Harmelen|Harns|Harreveld|Harskamp|Hartwerd|Hartwert|Haskerdijken|Haskerdiken|Haskerhoarne|Haskerhorne|Hasselt|Hattem|Hattemerbroek|Haule|Haulerwijk|Haulerwyk|Hauwert|Havelte|Havelterberg|Hazerswoude-Dorp|Hazerswoude-Rijndijk|Hedel|Hedikhuizen|Hee|Heech|Heeg|Heel|Heelsum|Heelweg|Heemserveen|Heemskerk|Heemstede|Heenvliet|Heerde|Heerenveen|Heerewaarden|Heerhugowaard|Heerjansdam|Heerle|Heerlen|Heesbeen|Heesch|Heesselt|Heeswijk-Dinther|Heeten|Heeze|Hegebeintum|Hegelsom|Hei- en Boeicop|Heibloem|Heide|Heijen|Heijenrath|Heijningen|Heikant|Heilig Landstichting|Heiligerlee|Heiloo|Heinenoord|Heinkenszand|Heino|Hekelingen|Hekendorp|Helden|Helenaveen|Hellendoorn|Hellevoetsluis|Hellouw|Hellum|Helmond|Helvoirt|Hem|Hemelum|Hemmen|Hempens|Hemrik|Hendrik-Ido-Ambacht|Hengelo|Hengevelde|Hengstdijk|Hennaard|Hensbroek|Herbaijum|Herkenbosch|Herkingen|Hernen|Herpen|Herpt|Herten|Hertme|Herveld|Herwen|Herwijnen|Heteren|Heukelom|Heukelum|Heumen|Heusden|Heveadorp|Heythuysen|Hezingen|Hiaure|Hichtum|Hidaard|Hierden|Hieslum|Hijken|Hijlaard|Hijum|Hilaard|Hillegom|Hilvarenbeek|Hilversum|Himmelum|Himpens|Hindeloopen|Hinnaard|Hippolytushoef|Hitsum|Hitzum|Hjerbeam|Hoarne|Hoarnstersweach|Hobrede|Hoedekenskerke|Hoef en Haag|Hoek|Hoek van Holland|Hoenderloo|Hoensbroek|Hoenzadriel|Hoevelaken|Hoeven|Hoge Hexel|Hogebeintum|Hollandsche Rading|Hollandscheveld|Hollum|Holsloot|Holten|Holthees|Holtheme|Holthone|Holtum|Holwerd|Holwert|Holwierde|Hommerts|Homoet|Honselersdijk|Hoofddorp|Hoofdplaat|Hoog Soeren|Hoog-Keppel|Hoogblokland|Hooge Mierde|Hooge Zwaluwe|Hoogeloon|Hoogenweg|Hoogerheide|Hoogersmilde|Hoogeveen|Hoogezand|Hooghalen|Hoogkarspel|Hoogland|Hooglanderveen|Hoogmade|Hoogvliet|Hoogwoud|Hoorn|Hoornaar|Hoornsterzwaag|Horn|Hornhuizen|Horssen|Horst|Houten|Houtigehage|Houwerzijl|Huijbergen|Huins|Huis ter Heide|Huisduinen|Huisseling|Huissen|Huizen|Huizinge|Hulsberg|Hulsel|Hulshorst|Hulst|Hulten|Hummelo|Hunsel|Hurdegaryp|Hurwenen|Hylpen|Hyum|H\xFAns|IJhorst|IJlst|IJmuiden|IJsselham|IJsselmuiden|IJsselstein|IJzendijke|IJzendoorn|Idaard|Idaerd|Idsegahuizum|Idskenhuizen|Idzega|Idzegea|Ie|Iens|Ilpendam|Indijk|Ingber|Ingelum|Ingen|Ingwierrum|Irnsum|It Hearrenfean|It Heidenskip|Itens|Ittervoort|Jaarsveld|Jabeek|Janderum of Ljanderum|Jannum|Janum|Jellum|Jelsum|Jirnsum|Jiskenhuzen|Jislum|Jisp|Jistergea|Jistrum|Jobbegea|Jonkersland|Jonkersl\xE2n|Jonkersvaart|Joppe|Jorwerd|Jorwert|Joure|Jouswier|Jubbega|Julianadorp|Jutrijp|Jutryp|Kaag|Kaard|Kaart|Kaatsheuvel|Kalenberg|Kallenkote|Kamerik|Kampen|Kamperland|Kamperveen|Kantens|Kapel Avezaath|Kapel-Avezaath|Kapelle|Kapellebrug|Katlijk|Kats|Kattendijke|Katwijk|Katwoude|Kedichem|Keent|Keijenborg|Kekerdom|Kelpen-Oler|Kerk Avezaath|Kerk-Avezaath|Kerkdriel|Kerkenveld|Kerkrade|Kerkwerve|Kerkwijk|Kessel|Kesteren|Ketlik|Kiel-Windeweer|Kilder|Kimswerd|Kimswert|Kinderdijk|Kinnum|Kinum|Klaaswaal|Klarenbeek|Klazienaveen|Klazienaveen-Noord|Kleaster-Lidlum|Klein Zundert|Klijndijk|Klimmen|Kloetinge|Klooster Lidlum|Kloosterburen|Kloosterhaar|Kloosterzande|Klundert|Knegsel|Koaldum|Koarnjum|Koarnwert|Koartehimmen|Koatstertille|Kockengen|Koedijk|Koekange|Koewacht|Kolderwolde|Kolderw\xE2lde|Kolham|Kolhorn|Kollum|Kollumerpomp|Kollumersweach|Kollumerzwaag|Kommerzijl|Koningsbosch|Koningslust|Koog aan de Zaan|Kootstertille|Kootwijk|Kootwijkerbroek|Kornhorn|Kornwerderzand|Kortehemmen|Kortenhoef|Kortgene|Koudekerk aan den Rijn|Koudekerke|Koudum|Koufurderrige|Krabbendijke|Kraggenburg|Kreileroord|Krewerd|Krimpen aan de Lek|Krimpen aan den IJssel|Kring van Dorth|Krommenie|Kronenberg|Kropswolde|Kruiningen|Kruisland|Kudelstaart|Kuinre|Kuitaart|Kwadendamme|Kwadijk|Kwintsheul|K\xFBbaard|K\xFBfurderrige|Laag Zuthem|Laag-Keppel|Laag-Soeren|Lage Mierde|Lage Vuursche|Lage Zwaluwe|Lageland|Lambertschaag|Lamswaarde|Landerum|Landhorst|Landsmeer|Langbroek|Langedijke|Langedike|Langelille|Langelo|Langenboom|Langerak|Langeveen|Langeweg|Langezwaag|Langsweagen|Langwar|Langweer|Laren|Lathum|Lattrop-Breklenkamp|Lauwersoog|Lauwerzijl|Ledeacker|Leek|Leende|Leens|Leerbroek|Leerdam|Leermens|Leersum|Leeuwarden|Legemar|Legemeer|Leiden|Leiderdorp|Leidschendam|Leimuiden|Leimuiderbrug|Lekkerkerk|Lekkum|Lellens|Lelystad|Lemele|Lemelerveld|Lemiers|Lemmer|Lengel|Lent|Leons|Lepelstraat|Lettelbert|Lettele|Leunen|Leur|Leusden|Leuth|Leutingewolde|Leuvenheim|Leveroy|Lewedorp|Lexmond|Lichtaard|Lichtenvoorde|Liempde|Lienden|Lierderholthuis|Lieren|Lierop|Lies|Lieshout|Liessel|Lievelde|Lieveren|Lijnden|Limbricht|Limmen|Linde|Linden|Linne|Linschoten|Lioessens|Lions|Lippenhuizen|Lippenhuzen|Lisse|Lisserbroek|Lith|Lithoijen|Ljouwert|Ljussens|Loai\xEFngea|Lobith|Lochem|Loenen|Loenen aan de Vecht|Loenersloot|Loerbeek|Lollum|Lomm|Longerhou|Longerhouw|Loo|Loon|Loon op Zand|Loosbroek|Loosdrecht|Loozen|Lopik|Lopikerkapel|Loppersum|Losdorp|Losser|Lottum|Lo\xEBnga|Lucaswolde|Luddeweer|Luinjeberd|Lunteren|Lutjebroek|Lutjegast|Lutjewinkel|Lutkewierum|Luttelgeest|Lutten|Luttenberg|Luxwoude|Luyksgestel|Lytsewierrum|L\xFAksw\xE2ld|L\xFAnbert|Maarheeze|Maarn|Maarsbergen|Maarssen|Maartensdijk|Maasbommel|Maasbracht|Maasbree|Maasdam|Maasdijk|Maashees|Maasland|Maassluis|Maastricht|Maastricht Airport|Maasvlakte|Macharen|Made|Makkinga|Makkingea|Makkum|Malden|Mander|Manderveen|Mantgum|Mantinge|Maren-Kessel|Margraten|Maria Hoop|Mariahout|Mariaparochie|Marijenkampen|Mari\xEBnberg|Mari\xEBnheem|Mari\xEBnvelde|Markelo|Marken|Markenbinnen|Marknesse|Marle|Marrum|Marssum|Marsum|Marum|Marwijksoord|Mastenbroek|Matsloot|Maurik|Mechelen|Medemblik|Meeden|Meedhuizen|Meerkerk|Meerlo|Meerssen|Meerstad|Meeuwen|Megchelen|Megen|Meijel|Melderslo|Melick|Meliskerke|Melissant|Menaam|Menaldum|Mensingeweer|Meppel|Meppen|Merkelbeek|Merselo|Meteren|Meterik|Metslawier|Mheer|Middelaar|Middelburg|Middelharnis|Middelie|Middelstum|Middenbeemster|Middenmeer|Midlaren|Midlum|Midsland|Midsl\xE2n|Midwolda|Midwolde|Midwoud|Miedum|Mierlo|Mijdrecht|Mijnsheerenland|Mildaam|Mildam|Milheeze|Mill|Millingen aan de Rijn|Milsbeek|Minnertsga|Minnertsgea|Mirns|Mitselwier|Moarre|Moddergat|Moerdijk|Moergestel|Moerkapelle|Moerstraten|Molenaarsgraaf|Molenend|Molenhoek|Molenschot|Molkwar|Molkwerum|Monnickendam|Monster|Montfoort|Montfort|Mook|Mookhoek|Moordrecht|Moorveld|Morra|Muiden|Muiderberg|Mullum|Munnekebuorren|Munnekeburen|Munnekezijl|Munstergeleen|Muntendam|Muntsjesyl|Murns|Mussel|Musselkanaal|M\xFBnein|Naaldwijk|Naarden|Nagele|Nederasselt|Nederhemert|Nederhorst den Berg|Nederland|Nederweert|Nederweert-Eind|Neede|Neer|Neerijnen|Neeritter|Neerkant|Neerlangel|Neerloon|Nes|Netersel|Netterden|Niawier|Nibbixwoud|Niebert|Niehove|Niekerk|Nietap|Nieuw Annerveen|Nieuw Beerta|Nieuw Namen|Nieuw Scheemda|Nieuw- en Sint Joosland|Nieuw-Amsterdam|Nieuw-Balinge|Nieuw-Beijerland|Nieuw-Buinen|Nieuw-Dordrecht|Nieuw-Heeten|Nieuw-Lekkerland|Nieuw-Roden|Nieuw-Schoonebeek|Nieuw-Vennep|Nieuw-Vossemeer|Nieuw-Weerdinge|Nieuwaal|Nieuwdorp|Nieuwe Niedorp|Nieuwe Pekela|Nieuwe Wetering|Nieuwe-Tonge|Nieuwebrug|Nieuwediep|Nieuwegein|Nieuwehorne|Nieuwendijk|Nieuwer Ter Aa|Nieuwerbrug aan den Rijn|Nieuwerkerk|Nieuwerkerk aan den IJssel|Nieuweroord|Nieuwersluis|Nieuweschoot|Nieuwkoop|Nieuwkuijk|Nieuwland|Nieuwlande|Nieuwlande Coevorden|Nieuwleusen|Nieuwolda|Nieuwpoort|Nieuwstadt|Nieuwveen|Nieuwvliet|Niezijl|Niftrik|Nigtevecht|Nij Altoenae|Nij Beets|Nijbroek|Nijbr\xEAge|Nijeberkeap|Nijeberkoop|Nijega|Nijehaske|Nijeholtpade|Nijeholtpea|Nijeholtwolde|Nijeholtw\xE2lde|Nijelamer|Nijelemmer|Nijemardum|Nijemirdum|Nijensleek|Nijetrijne|Nijetrine|Nijeveen|Nijewier|Nijhoarne|Nijhuizum|Nijhuzum|Nijkerk|Nijkerkerveen|Nijland|Nijlande|Nijl\xE2n|Nijmegen|Nijskoat|Nijverdal|Nispen|Nisse|Nistelrode|Noardburgum|Noardw\xE2lde|Nooitgedacht|Noorbeek|Noord-Scharwoude|Noord-Sleen|Noordbeemster|Noordbergum-dorp|Noordbroek|Noordeinde|Noordeloos|Noorden|Noordgouwe|Noordhoek|Noordhorn|Noordlaren|Noordscheschut|Noordwelle|Noordwijk|Noordwijkerhout|Noordwolde|Nootdorp|Norg|Notter|Nuenen|Nuis|Nuland|Numansdorp|Nunhem|Nunspeet|Nuth|Nutter|Nyegea|Obbicht|Obdam|Ochten|Odijk|Odiliapeel|Odoorn|Oeffelt|Oegstgeest|Oene|Oenkerk|Oentsjerk|Oerterp|Offenwier|Offingawier|Oh\xE9 en Laak|Oijen|Oirlo|Oirsbeek|Oirschot|Oisterwijk|Okkenbroek|Olburgen|Oldeberkoop|Oldebroek|Oldeholtpade|Oldeholtwolde|Oldehove|Oldekerk|Oldelamer|Oldemarkt|Oldenzaal|Oldenzijl|Oldeouwer|Oldetrijne|Olst|Olterterp|Ommel|Ommen|Ommeren|Onderdendam|Onna|Onnen|Onstwedde|Ooij|Ooltgensplaat|Oost West en Middelbeers|Oost-Graftdijk|Oost-Souburg|Oostburg|Oostdijk|Oosteind|Oosterbeek|Oosterbierum|Oosterblokker|Oosterend|Oosterhesselen|Oosterhout|Oosterland|Oosterleek|Oosterlittens|Oostermeer|Oosternieland|Oosternijkerk|Oosterstreek|Oosterwierum|Oosterwijk|Oosterwijtwerd|Oosterwolde|Oosterzee|Oosthem|Oosthuizen|Oostkapelle|Oostknollendam|Oostrum|Oostvoorne|Oostwold|Oostwoud|Oostzaan|Ootmarsum|Opeinde|Opende|Ophemert|Opheusden|Opijnen|Oploo|Opmeer|Oppenhuizen|Opperdoes|Oranje|Oranjewoud|Oranjew\xE2ld|Orvelte|Ospel|Oss|Ossendrecht|Ossenisse|Ossenwaard|Ossenzijl|Oterleek|Otterlo|Ottersum|Ottoland|Oud Ade|Oud Annerveen|Oud Gastel|Oud Ootmarsum|Oud Zuilen|Oud-Alblas|Oud-Beijerland|Oud-Vossemeer|Ouddorp|Oude Bildtzijl|Oude Leije|Oude Meer|Oude Niedorp|Oude Pekela|Oude Wetering|Oude Willem|Oude-Tonge|Oudega|Oudehaske|Oudehorne|Oudelande|Oudemirdum|Oudemolen|Oudenbosch|Oudendijk|Oudenhoorn|Ouderkerk aan de Amstel|Ouderkerk aan den IJssel|Oudeschans|Oudeschild|Oudeschip|Oudeschoot|Oudesluis|Oudewater|Oudezijl|Oudheusden|Oudkarspel|Oudkerk|Oudorp|Oudwoude|Ousterhaule|Ousternijegea|Ouwerkerk|Ouwster-Nijega|Ouwsterhaule|Overasselt|Overberg|Overdinkel|Overlangel|Overloon|Overschild|Overslag|Overveen|Ovezande|Paasloo|Paesens|Pannerden|Panningen|Papekop|Papendrecht|Papenhoven|Papenvoort|Parrega|Parregea|Paterswolde|Peazens|Peest|Peins|Peize|Penjum|Peperga|Pepergea|Pernis Rotterdam|Persingen|Pesse|Petten|Philippine|Piaam|Piershil|Pieterburen|Pietersbierum|Pieterzijl|Pijnacker|Pingjum|Pitersbierrum|Plasmolen|Poederoijen|Poeldijk|Polsbroek|Poortugaal|Poortvliet|Poppenwier|Posterholt|Prinsenbeek|Puiflijk|Punthorst|Purmer|Purmerend|Purmerland|Puth|Putte|Putten|Puttershoek|Raalte|Raamsdonk|Raamsdonksveer|Raard|Radewijk|Radio Kootwijk|Raerd|Randwijk|Ransdaal|Rasquert|Ravenstein|Ravenswaaij|Ravenswoud|Ravensw\xE2ld|Readtsjerk|Reahel|Reah\xFBs|Reduzum|Reek|Reeuwijk|Reijmerstok|Reitsum|Rekken|Renesse|Renkum|Renswoude|Ressen|Retranchement|Reusel|Reutum|Reuver|Rha|Rheden|Rhee|Rheeze|Rheezerveen|Rhenen|Rhenoy|Rhoon|Ridderkerk|Rie|Ried|Riel|Rien|Riethoven|Rietmolen|Riis|Rijen|Rijkevoort|Rijkevoort-De Walsert|Rijnsaterwoude|Rijnsburg|Rijperkerk|Rijpwetering|Rijs|Rijsbergen|Rijsenhout|Rijssen|Rijswijk|Rilland|Rinsumageast|Rinsumageest|Ritthem|Rockanje|Roden|Roderesch|Roderwolde|Roelofarendsveen|Roermond|Rogat|Roggel|Rohel|Rolde|Roodeschool|Roodhuis|Roodkerk|Roordahuizum|Roosendaal|Roosteren|Rosmalen|Rossum|Roswinkel|Rotstergaast|Rotstergast|Rotsterhaule|Rottefalle|Rotterdam|Rotterdam-Albrandswaard|Rottevalle|Rottum|Rouveen|Rozenburg|Rozendaal|Rucphen|Ruigahuizen|Ruinen|Ruinerwold|Rumpt|Rutten|Ruurlo|Ryptsjerk|R\xFBgeh\xFAzen|Saaksum|Saasveld|Saaxumhuizen|Sambeek|Sandfirden|Santpoort-Noord|Santpoort-Zuid|Sappemeer|Sas van Gent|Sassenheim|Sauwerd|Schagen|Schagerbrug|Schaijk|Schalkhaar|Schalkwijk|Schalsum|Schardam|Scharendijke|Scharmer|Scharnegoutum|Scharsterbrug|Scharwoude|Scheemda|Scheerwolde|Schellinkhout|Schelluinen|Schermerhorn|Scherpenisse|Scherpenzeel|Schettens|Scheulder|Schiedam|Schiermonnikoog|Schijf|Schijndel|Schildwolde|Schimmert|Schin op Geul|Schingen|Schinnen|Schinveld|Schipborg|Schiphol|Schiphol-Rijk|Schipluiden|Schokland|Schoondijke|Schoonebeek|Schoonhoven|Schoonloo|Schoonoord|Schoonrewoerd|Schoorl|Schore|Schouwerzijl|Schraard|Schuinesloot|Sebaldeburen|Seerijp|Seeryp|Seisbierrum|Sellingen|Serooskerke|Sevenum|Sexbierum|Sibculo|Sibrandabuorren|Sibrandah\xFBs|Siddeburen|Siebengewald|Siegerswoude|Sigersw\xE2ld|Sijbekarspel|Sijbrandahuis|Silvolde|Simonshaven|Simpelveld|Sinderen|Sint Agatha|Sint Annen|Sint Anthonis|Sint Geertruid|Sint Hubert|Sint Jabik|Sint Jansgea|Sint Jansklooster|Sint Jansteen|Sint Joost|Sint Kruis|Sint Maarten|Sint Maartensbrug|Sint Maartensvlotbrug|Sint Nicolaasga|Sint Nyk|Sint Odili\xEBnberg|Sint Pancras|Sint-Annaland|Sint-Anne|Sint-Maartensdijk|Sint-Michielsgestel|Sint-Oedenrode|Sint-Philipsland|Sintjohannesga|Sirjansland|Sittard|Skalsum|Skarsterbr\xEAge|Skearnegoutum|Skerpenseel|Skettens|Skierm\xFBntseach|Skingen|Skraard|Skuzum|Slagharen|Slappeterp|Sleat|Sleen|Sleeuwijk|Slenaken|Sliedrecht|Slijk-Ewijk|Slijkenburg|Slikenboarch|Slochteren|Slootdorp|Sloten|Sluis|Sluiskil|Smakt|Smalle Ee|Smallebrugge|Smelbr\xEAge|Smelle Ie|Smilde|Snakkerbuorren|Snakkerburen|Sneek|Snelrewaard|Sniksweach|Snikzwaag|Snits|Soerendonk|Soest|Soesterberg|Someren|Sommelsdijk|Son en Breugel|Sondel|Sonnega|Sonnegea|Spaarndam|Spaarndam gem. Haarlem|Spanbroek|Spanga|Spankeren|Spannum|Spaubeek|Spier|Spierdijk|Spijk|Spijkenisse|Spijkerboor|Sprang-Capelle|Sprundel|Spui|St. Willebrord|St.-Annaparochie|St.-Jacobiparochie|Stad aan 't Haringvliet|Stadskanaal|Stampersgat|Standdaarbuiten|Staphorst|Starnmeer|Startenhuizen|Starum|Stavenisse|Stavoren|Stedum|Steenbergen|Steendam|Steenderen|Steenenkamer|Steensel|Steenwijk|Steenwijkerwold|Stegeren|Steggerda|Stein|Stellendam|Sterksel|Stevensbeek|Stevensweert|Steyl|Stieltjeskanaal|Stiens|Stitswerd|Stokkum|Stolwijk|Stompetoren|Stoutenburg|Stoutenburg Noord|Stramproy|Streefkerk|Strijbeek|Strijen|Strijensas|Strobos|Stroe|Stroobos|Stuifzand|Stynsgea|Suameer|Suawoude|Sumar|Surch|Surhuisterveen|Surhuizum|Surhuzum|Surh\xFAsterfean|Susteren|Suw\xE2ld|Swalmen|Sweagerbosk|Sweikhuizen|Sweins|Swichum|Swifterbant|Swolgen|S\xE2nfurd|S\xE2nhuzen|Taarlo|Tearns|Teeffelen|Teerns|Tegelen|Ten Boer|Ten Post|Ter Aar|Ter Aard|Ter Apel|Ter Apelkanaal|Ter Heijde|Ter Idzard|Terband|Terbant|Terborg|Terheijden|Terherne|Terhole|Terhorne|Teridzert|Terkaple|Termunten|Termunterzijl|Ternaard|Terneuzen|Teroele|Terschuur|Tersoal|Terwispel|Terwolde|Teteringen|Teuge|Thesinge|Tholen|Thorn|Tiel|Tiendeveen|Tienhoven|Tienhoven aan de Lek|Tienray|Tietjerk|Tijnje|Tilburg|Tilligte|Tinallinge|Tinte|Tirns|Tjalhuizum|Tjalleberd|Tjerkgaast|Tjerkwerd|Tjuchem|Tolbert|Toldijk|Tolkamer|Tollebeek|Tonden|Toornwerd|Toppenhuzen|Tricht|Triemen|Tripscompagnie|Tsjalbert|Tsjalhuzum|Tsjerkgaast|Tsjerkwert|Tsjom|Tsjummearum|Tubbergen|Tuil|Tuitjenhorn|Tuk|Tull en 't Waal|Turns|Twellingea|Twello|Twijzel|Twijzelerheide|Twisk|Twizel|Twizelerheide|Tynaarlo|Tytsjerk|Tzum|Tzummarum|Ubach over Worms|Ubbena|Ubbergen|Uddel|Uden|Udenhout|Uffelte|Ugchelen|Uitdam|Uitgeest|Uithoorn|Uithuizen|Uithuizermeeden|Uitwellingerga|Uitwijk|Ulestraten|Ulft|Ulicoten|Ulrum|Ulvenhout|Ulvenhout AC|Ureterp|Urk|Urmond|Ursem|Usquert|Utrecht|Vaals|Vaassen|Valburg|Valkenburg|Valkenswaard|Valthe|Valthermond|Varik|Varsselder|Varsseveld|Vasse|Veelerveen|Veen|Veendam|Veenendaal|Veenhuizen|Veeningen|Veenklooster|Veenoord|Veenwouden|Veere|Veessen|Vegelinsoard|Vegelinsoord|Veghel|Velddriel|Velden|Veldhoven|Velp|Velsen-Noord|Velsen-Zuid|Velserbroek|Ven-Zelderheide|Venebrugge|Venhorst|Venhuizen|Venlo|Venray|Vessem|Vethuizen|Veulen|Vianen|Vierakker|Vierhouten|Vierhuizen|Vierlingsbeek|Vierpolders|Vijfhuizen|Vijlen|Vilsteren|Vinkega|Vinkel|Vinkenbuurt|Vinkeveen|Visvliet|Vlaardingen|Vlagtwedde|Vledder|Vledderveen|Vleuten|Vlieland|Vlierden|Vlijmen|Vlissingen|Vlist|Vlodrop|Voerendaal|Vogelenzang|Vogelwaarde|Volendam|Volkel|Vollenhove|Vondelingenplaat Rotterdam|Voorburg|Voorhout|Voorschoten|Voorst|Voorthuizen|Vorchten|Vorden|Vorstenbosch|Vortum-Mullem|Vragender|Vredenheim|Vredepeel|Vreeland|Vries|Vriescheloo|Vriezenveen|Vroomshoop|Vrouwenakker|Vrouwenparochie|Vrouwenpolder|Vught|Vuren|Waaksens|Waal|Waalre|Waalwijk|Waarde|Waardenburg|Waarder|Waardhuizen|Waarland|Waaxens|Wachtum|Waddinxveen|Wadenoijen|Wagenberg|Wagenborgen|Wageningen|Walem|Walsoorden|Wamel|Wanneperveen|Wanroij|Wanssum|Wanswerd|Wapenveld|Wapse|Wapserveen|Warder|Warffum|Warfhuizen|Warfstermolen|Warfsterm\xFBne|Warga|Warkum|Warmenhuizen|Warmond|Warns|Warnsveld|Warstiens|Warten|Wartena|Waskemar|Waskemeer|Waspik|Wassenaar|Wateren|Watergang|Waterhuizen|Wateringen|Waterlandkerkje|Waverveen|Wedde|Weerselo|Weert|Weesp|Wehe-den Hoorn|Wehl|Weidum|Weiteveen|Wekerom|Well|Wellerlooi|Welsrijp|Welsum|Wemeldinge|Wenum Wiesel|Wergea|Werkendam|Werkhoven|Wernhout|Wervershoof|Wesepe|Wessem|West-Graftdijk|West-Terschelling|Westbeemster|Westbroek|Westdorp|Westdorpe|Westendorp|Westerbeek|Westerbork|Westerbroek|Westerein|Westeremden|Westergeast|Westergeest|Westerhaar-Vriezenveensewijk|Westerhoven|Westerland|Westerlee|Westernieland|Westervelde|Westervoort|Westerwijtwerd|Westhem|Westhim|Westhoek|Westkapelle|Westknollendam|Westmaas|Westwoud|Westzaan|Wetering|Weteringbrug|Wetsens|Wetsinge|Wetzens|Weurt|Wezep|Wezup|Wezuperbrug|Wichmond|Wier|Wierden|Wieringerwaard|Wieringerwerf|Wierum|Wieuwerd|Wijchen|Wijckel|Wijdenes|Wijdewormer|Wijhe|Wijk aan Zee|Wijk bij Duurstede|Wijk en Aalburg|Wijlre|Wijnaldum|Wijnandsrade|Wijnbergen|Wijngaarden|Wijnjewoude|Wijns|Wijster|Wijtgaard|Wikel|Wilbertoord|Wildervank|Wilhelminadorp|Wilhelminaoord|Willemsoord|Willemstad|Wilnis|Wilp|Wilsum|Winaem|Winde|Windraak|Winkel|Winneweer|Winschoten|Winssen|Winsum|Wintelre|Winterswijk|Winterswijk Brinkheurne|Winterswijk Corle|Winterswijk Henxel|Winterswijk Huppel|Winterswijk Kotten|Winterswijk Meddo|Winterswijk Miste|Winterswijk Ratum|Winterswijk Woold|Wirdum|Wissenkerke|Witharen|Witmarsum|Witte Paarden|Wittelte|Wittem|Witteveen|Wiuwert|Wjelsryp|Woensdrecht|Woerden|Woerdense Verlaat|Wognum|Woldendorp|Wolfheze|Wolphaartsdijk|Wolsum|Woltersum|Wolvega|Wolvegea|Wommels|Wons|Workum|Wormer|Wormerveer|Woubrugge|Woudbloem|Woudenberg|Woudrichem|Woudsend|Wouterswoude|Wouw|Wouwse Plantage|Wurdum|Wynjew\xE2ld|Wyns|Wytgaard|Wytmarsum|W\xE2ldsein|W\xE2ltersw\xE2ld|W\xE2nswert|W\xFBns|Ychten|Ychtenbr\xEAge|Yde|Yerseke|Yndyk|Ypecolsga|Ypekolsgea|Ysbrechtum|Ysselsteyn|Zaamslag|Zaandam|Zaandijk|Zalk|Zaltbommel|Zandberg|Zandeweer|Zandhuizen|Zandpol|Zandvoort|Zeddam|Zeegse|Zeeland|Zeerijp|Zeewolde|Zegge|Zegveld|Zeijen|Zeijerveen|Zeijerveld|Zeist|Zelhem|Zenderen|Zennewijnen|Zetten|Zevenaar|Zevenbergen|Zevenbergschen Hoek|Zevenhoven|Zevenhuizen|Zierikzee|Zieuwent|Zijderveld|Zijdewind|Zijldijk|Zoelen|Zoelmond|Zoetermeer|Zoeterwoude|Zonnemaire|Zonnewijnen|Zorgvlied|Zoutelande|Zoutkamp|Zuid-Beijerland|Zuid-Scharwoude|Zuidbroek|Zuiddorpe|Zuidermeer|Zuiderwoude|Zuidhorn|Zuidlaarderveen|Zuidland|Zuidlaren|Zuidoostbeemster|Zuidschermer|Zuidveen|Zuidveld|Zuidvelde|Zuidwolde|Zuidzande|Zuilichem|Zuna|Zundert|Zurich|Zutphen|Zuurdijk|Zwaag|Zwaagdijk-Oost|Zwaagdijk-West|Zwaagwesteinde|Zwaanshoek|Zwagerbosch|Zwammerdam|Zwanenburg|Zwartebroek|Zwartemeer|Zwartewaal|Zwartsluis|Zweeloo|Zweins|Zwiggelte|Zwijndrecht|Zwinderen|Zwolle|de Lutte|de Wijk|de Woude".split("|");
+
+// src/filter.mjs
+var ZAKELIJK_WOORD = /^(bog|bedrijfs[a-z]*|bedrijven[a-z]*|zakelijk[a-z]*|commerci[a-zë]*|commercial|kantoor(ruimten?|pand(en)?|units?|gebouw)?|kantoren|winkel(ruimten?|pand(en)?|units?)|winkels|horeca[a-z]*|praktijkruimten?|loods(en)?|opslag[a-z]*|garagebox(en)?|parkeer(plaats|plaatsen|plek|plekken|garage|ruimte)|parking|business|offices?|retail|storage|werkplaats)$/;
+var ZAKELIJK_TEKST = /\b(bedrijfs(ruimte|pand|hal|unit|object|verzamelgebouw)[a-z]*|kantoor(ruimte|pand|unit)[a-z]*|winkel(ruimte|pand|unit)[a-z]*|horeca(ruimte|pand)[a-z]*|praktijkruimte[a-z]*|garagebox(en)?|opslag(box|unit)[a-z]*|parkeerplaats te huur|office space|retail space|commercial space)\b|\b(excl\.?|exclusief|ex\.?|excluding|plus|\+)\s*(btw|vat)\b/i;
+var WOON_TEKST = /\b(appartement(en)?|apartments?|woning|huurwoning|woonhuis|woonruimte|studio|kamers?|slaapkamers?|bedrooms?|rooms?|maisonnette|penthouse|villa|bovenwoning|benedenwoning|eengezinswoning)\b/i;
+var JAARPRIJS = /€\s*\d[\d.,]*(?:\s*,?-)?\s*(?:-\s*)?(?:\/\s?(?:jr|jaar|year)\b|per (?:jaar|year|annum)|p\.\s?j\.)/i;
+var KOOP_TEKST = /(?<![a-z])k\.\s?k\.(?![a-z])|\b(kosten koper|vrij op naam|vraagprijs|koopprijs|koopsom|te koop|for sale|bruto maandlast(en)?|maandlasten)\b|(?<![a-z])v\.\s?o\.\s?n\.(?![a-z])/i;
+var HUUR_TEKST = /\b(huur|huurprijs|kale huur|per maand|p\/m|rent|per month|pcm)\b|p\.\s?m\.|\/\s?(mnd|maand|month)\b/i;
+var KOOP_STUK = /^(koop|kopen|te-koop|koopwoning(en)?|koop-?aanbod|koopobjecten|for-sale|sale|buy|verkocht|verkoop)$/;
+var PAGINA_STUK = /^(products?|producten|shop|webshop|winkelwagen|winkelmand|cart|checkout|hypothe(ek|ken|ekadvies|ekrente)|kosten|tarie(f|ven)|prijzen|prijslijst|pricing|acties?|actie-.*|aanbiedingen?|terms(-.*)?|voorwaarden|algemene-voorwaarden|privacy(-.*)?|forgot-password|wachtwoord-vergeten|login|inloggen|register|registreren|aanbod-zoeken|uitgebreid-zoeken.*|hostel|hostels|hotels?|verzekering(en)?|faq|veelgestelde-vragen|blogs?|nieuws|news|wp-content|portfolio_category|category|categorie|tag|agenda|cursus(sen)?|training(en)?|vacatures?|team|medewerkers|over-ons|contact|diensten|verkoopmakelaar|aankoopmakelaar|verhuurmakelaar|makelaars|startersdeal|taxaties?|investeren|verhuren|mijn-woning-verhuren|aankoop|verkopen|huurders|verhuurders)$/;
+var OVERZICHT = /^(rooms?-overview|overview|overzicht|woningaanbod|aanbod|huuraanbod|huurwoningen|huurwoning|te-huur|woningen|properties|listings|rentals|for-rent|kamers|objecten)$/;
+var STRAAT = /(straat|straatje|weg|laan|plein|kade|gracht|dijk|singel|plantsoen|steeg|dreef|hof|park|pad|baan|markt|boulevard|allee|wal|ring|burg|haven|donk|heuvel|erf)\b/i;
+var BESTAND = /\.(jpe?g|png|webp|gif|svg|pdf|zip|docx?|xlsx?)$/i;
+function padStukken(url) {
+  try {
+    return decodeURIComponent(new URL(url).pathname).toLowerCase().split("/").filter(Boolean);
+  } catch {
+    return [];
+  }
+}
+function zakelijkPad(url) {
+  return padStukken(url).some((s) => s.split(/[^a-zë]+/).some((w) => ZAKELIJK_WOORD.test(w)));
+}
+function koopPad(url) {
+  const st = padStukken(url);
+  return st.some((s) => KOOP_STUK.test(s)) && !st.some((s) => /^(huur|huren|te-huur|rent|for-rent)$/.test(s));
+}
+function geenWoning({ url = "", titel = "", tekst = "", huur = null, m2 = null }) {
+  const st = padStukken(url);
+  if (!st.length && !/[?&][a-z_]*id=/i.test(url)) return "geen-pagina";
+  const laatste = st[st.length - 1] || "";
+  if (BESTAND.test(laatste)) return "bestand";
+  if (st.some((s) => PAGINA_STUK.test(s))) return "gewone-pagina";
+  if (OVERZICHT.test(laatste) && !/\d{2,}/.test(String(url).split("?")[1] || "")) return "overzicht";
+  const kop = String(titel || "").toLowerCase();
+  if (st.length === 1 && !/\d/.test(laatste + kop) && !STRAAT.test(laatste.replace(/[-_]/g, " ")) && !STRAAT.test(kop)) return "gewone-pagina";
+  if (zakelijkPad(url)) return "zakelijk";
+  if (kop.split(/[^a-zë]+/).some((w) => ZAKELIJK_WOORD.test(w)) && !WOON_TEKST.test(kop)) return "zakelijk";
+  if (koopPad(url) || /^(te koop|for sale|verkocht)\b/.test(kop)) return "koop";
+  if (/(^|[-_])te[-_]koop([-_]|$)/.test(laatste) && !/huur|rent/.test(st.join("/"))) return "koop";
+  if (/^student prices\b/.test(kop)) return "gewone-pagina";
+  const t = String(tekst || "");
+  if (t) {
+    if (JAARPRIJS.test(t)) return "zakelijk";
+    if (ZAKELIJK_TEKST.test(t) && !WOON_TEKST.test(titel + " " + t.replace(new RegExp(ZAKELIJK_TEKST.source, "gi"), " "))) return "zakelijk";
+    if (KOOP_TEKST.test(t) && !HUUR_TEKST.test(t)) return "koop";
+  }
+  if (m2 >= 250 && huur && huur / m2 < 7.5 && !/\b(slaapkamers?|bedrooms?|villa|woonhuis|boerderij)\b/i.test(titel + " " + t)) return "zakelijk";
+  return "";
+}
+var LEEG = /^(beschikbaar|available|te huur|for rent|huur|excl\.?|incl\.?|nieuw|new|in centrum|bij ov.*|in bosrijke omgeving|k\.?\s?k\.?.*|bekijk.*|lees meer|meer info.*|details|klik hier|e \d+|\d+|€.*|-|—)?$/i;
+var KLEIN = /* @__PURE__ */ new Set(["van", "de", "den", "der", "het", "'t", "aan", "op", "in", "te", "ten", "ter", "en", "bij", "over", "tot", "the", "of"]);
+var ID_STUK = /^([0-9a-f]{12,}|\d+|[a-z]{1,3}-?\d{3,}[a-z0-9]*|[0-9a-f-]{30,}|object|detail|details|tijdelijk-huren|woonruimte|huren|huur|appartement|woonhuis|kamer|studio)$/i;
+var plat = (s) => String(s || "").toLowerCase().replace(/[^\p{L}\d]/gu, "");
+var reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+var ANDERE_NAAM = { "Den Haag": ["'s-Gravenhage", "s-Gravenhage", "s Gravenhage", "The Hague"], "Den Bosch": ["'s-Hertogenbosch", "s-Hertogenbosch", "s Hertogenbosch"] };
+function zonderStad(t, stad) {
+  if (!stad) return t;
+  for (const naam of [stad, ...ANDERE_NAAM[stad] || []]) {
+    const n = reEsc(naam).replace(/[ -]/g, "[ -]").replace(/^'/, "['\u2019]?");
+    const eind = t.replace(new RegExp("[\\s,\u2013\u2014|(-]+" + n + "\\)?$", "i"), "");
+    if (eind !== t && /\p{L}{3}/u.test(eind)) t = eind;
+    const begin = t.replace(new RegExp("^" + n + "[\\s,\u2013\u2014:|-]+(?=\\S)", "i"), "");
+    if (begin !== t && (STRAAT.test(begin) || /\p{L}{3}.*(\d|\bong\b)/u.test(begin))) t = begin;
+    const midden = t.match(new RegExp("^(.*?\\S)[\\s,\u2013\u2014-]+" + n + "(?![\\p{L}\\d]).*$", "iu"));
+    if (midden && (STRAAT.test(midden[1]) || /\p{L}{3}.*\s\d+\s?[a-z]?$/iu.test(midden[1]))) t = midden[1];
+  }
+  t = t.replace(/(?:\s*[–—-]\s+[^–—]*?\b|[\s,–—-]+)(?:(?:studenten)?kamer|appartement|apartment|room|studio|woning|huis)\s+(?:in|te)$/i, "").replace(/\s0$/, "");
+  return t.replace(/[\s,–—|-]+$/, "").trim();
+}
+function titelUitLink(url, stad = "") {
+  const st = padStukken(url).map((s) => s.replace(/\.(html?|php|aspx?)$/, ""));
+  for (let i = st.length - 1; i >= 0; i--) {
+    let s = st[i].replace(/[-_]h?[0-9a-f]{8}-[0-9a-f]{4}-.*$/, "").replace(/[-_]?ref[-_]\d+$/, "").replace(/[-_][0-9a-f]{16,}$/, "").replace(/[-_](?:[a-z]{0,2}\d{4,}|n\d{5,})$/, "");
+    if (ID_STUK.test(s) || (s.match(/\p{L}/gu) || []).length < 4 || OVERZICHT.test(s)) continue;
+    const pc = s.match(/^(.+?)[-_]\d{4}[a-z]{2}(?:[-_](.+))?$/);
+    if (pc) s = plat(pc[1]) === plat(stad) && pc[2] ? pc[2] : pc[1];
+    s = s.replace(/^(woning-)?(te-huur|for-rent|huurwoning)[-_]/, "").replace(/[-_]+/g, " ").replace(/,/g, "").trim();
+    s = s.split(" ").map((w, j) => j && KLEIN.has(w) ? w : w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
+    return zonderStad(s, stad);
+  }
+  return "";
+}
+function alleenAdres(t) {
+  if (t.length <= 40) return t;
+  const d = t.split(" ");
+  let i = d.length - 1;
+  while (i >= 0 && !(STRAAT.test(d[i]) && (i === d.length - 1 || /^\d/.test(d[i + 1])))) i--;
+  if (i < 0) return t;
+  let b2 = i;
+  while (b2 > 0 && (KLEIN.has(d[b2 - 1].toLowerCase()) && !/^(in|aan|op|en|bij|the|of|over|tot)$/i.test(d[b2 - 1]) || /^(straat|weg|laan|plein|kade|gracht|dijk|singel|hof|park|markt)$/i.test(d[b2]))) b2--;
+  return d.slice(b2, i + 3).filter((x, j) => j <= i - b2 + 1 || /^(\d|[A-Za-z]$)/.test(x)).join(" ");
+}
+function netteTitel(titel, stad = "", url = "") {
+  let t = String(titel || "").replace(/&amp;/g, "&").replace(/\s+/g, " ").replace(/\s+,/g, ",").trim();
+  t = t.replace(/^\((?:excl|incl)[^)]*\)\s*/i, "").replace(/^(?:(?:te huur|for rent|nieuw|new)\b\s*[:|–-]?\s*)+/i, "");
+  t = t.replace(/^(?:vanaf|per|from|available from)\s+(?:direct|\d{1,2}[-/ ][a-z0-9]+[-/ ]\d{2,4})\s*/i, "");
+  t = t.replace(/^\d{4}\s?[A-Z]{2}\b[\s,]*/, "");
+  const pc = t.search(/[\s,(]*\b\d{4}\s?[A-Z]{2}\b/);
+  if (pc >= 4) t = t.slice(0, pc);
+  t = t.replace(/[\s,–—-]+(?:nederland|the netherlands|netherlands|holland)$/i, "");
+  t = t.replace(/(?:[\s,–—-]+(?:\/\s?mnd|p\/m|p\.?\s?m\.?|per maand|excl\.?|incl\.?))+$/i, "");
+  t = t.replace(/\s+(?:apartment|house|room|studio|appartement|woning|huis)\s+(?:for rent|te huur)$/i, "").replace(/\s+(?:for rent|te huur)$/i, "");
+  t = t.replace(/^(?:eengezinswoning|tussenwoning|hoekwoning|appartement|bovenwoning|benedenwoning|maisonnette|herenhuis)\s+(?=\S{3}.*\d)/i, "");
+  const w = t.split(" "), kaal = w.map((x) => x.toLowerCase().replace(/[^\p{L}\d]/gu, ""));
+  for (let k = 2; k <= w.length - 2; k++) {
+    if (kaal[k] && kaal[k].length > 1 && kaal[k] === kaal[0] && kaal[k + 1] === kaal[1]) {
+      t = w.slice(0, k).join(" ");
+      break;
+    }
+  }
+  t = zonderStad(t, stad);
+  t = alleenAdres(t);
+  if (url) {
+    const uitLink = titelUitLink(url, stad);
+    const alleenStad = stad && plat(t) === plat(stad);
+    if (uitLink && uitLink.length >= 3 && (LEEG.test(t) || alleenStad && plat(uitLink) !== plat(t) || !STRAAT.test(t) && STRAAT.test(uitLink))) t = alleenAdres(uitLink);
+  }
+  if (t.length > 7 && t === t.toUpperCase() && /\p{L}{4}/u.test(t)) t = t.toLowerCase().replace(/(^|[\s-])(\p{L})/gu, (_, a, b2) => a + b2.toUpperCase());
+  t = t.replace(/^[\s,–—|-]+|[\s,–—|-]+$/g, "").slice(0, 90).trim();
+  return t.charAt(0).toUpperCase() + t.slice(1);
+}
+
+// src/normalize.mjs
 var PLAATSEN = ["Nieuwerkerk aan den IJssel", "Ouderkerk aan de Amstel", "Capelle aan den IJssel", "Krimpen aan den IJssel", "Alphen aan den Rijn", "Berkel en Rodenrijs", "Koog aan de Zaan", "Roelofarendsveen", "Geertruidenberg", "Kootwijkerbroek", "Nieuw-Amsterdam", "'s-Gravenzande", "Bergen op Zoom", "Berkel-Enschot", "Hellevoetsluis", "Oud-Beijerland", "Raamsdonksveer", "Sint-Oedenrode", "Son en Breugel", "'s-Heerenberg", "Anna Paulowna", "Bergschenhoek", "Biddinghuizen", "Heerhugowaard", "Honselersdijk", "Lichtenvoorde", "Almere-Haven", "Badhoevedorp", "Bovenkarspel", "Duivendrecht", "Hilvarenbeek", "IJsselmuiden", "Klazienaveen", "Leidschendam", "Middelharnis", "Monnickendam", "Musselkanaal", "Nieuw-Vennep", "Scherpenzeel", "Valkenswaard", "Barendrecht", "Berg en Dal", "Bloemendaal", "Dedemsvaart", "Eelderwolde", "Grootebroek", "Haaksbergen", "Hoogerheide", "Hoogkarspel", "IJsselstein", "Julianadorp", "Kaatsheuvel", "Kraggenburg", "Kudelstaart", "Nieuwleusen", "Papendrecht", "Paterswolde", "Prinsenbeek", "Schoonebeek", "Spijkenisse", "Stadskanaal", "Steenbergen", "Swifterbant", "Vlaardingen", "Voorschoten", "Voorthuizen", "Vriezenveen", "Waddinxveen", "Westervoort", "Winterswijk", "Zevenbergen", "Zevenhuizen", "Zwijndrecht", "Amersfoort", "Amstelhoek", "Amstelveen", "Appingedam", "Assendelft", "Beekbergen", "Bodegraven", "Bunschoten", "Den Helder", "Diepenheim", "Doetinchem", "Driebergen", "Etten-Leur", "Gendringen", "Genemuiden", "Glanerbrug", "Hardenberg", "Harderwijk", "Heerenveen", "Hengevelde", "Hoenderloo", "Hoevelaken", "Kwintsheul", "Leeuwarden", "Leiderdorp", "Maastricht", "Middelburg", "Middelstum", "Muiderberg", "Nieuwegein", "Nistelrode", "Oegstgeest", "Oisterwijk", "Oosterbeek", "Oosterhout", "Poortugaal", "Ravenstein", "Ridderkerk", "Roosendaal", "Sassenheim", "Sliedrecht", "Spakenburg", "Steenderen", "Teteringen", "Valkenburg", "Varsseveld", "Veenendaal", "Vlissingen", "Vollenhove", "Wageningen", "Wateringen", "Wildervank", "Winschoten", "Wormerveer", "Woudenberg", "Zaltbommel", "Zoetermeer", "Zwanenburg", "Zwartsluis", "Amsterdam", "Apeldoorn", "Barneveld", "Beuningen", "Beverwijk", "Bilthoven", "Bleiswijk", "Breukelen", "Castricum", "Coevorden", "Culemborg", "Den Bosch", "Dordrecht", "Eindhoven", "Emmeloord", "Enkhuizen", "Giethoorn", "Gorinchem", "Groesbeek", "Groningen", "Halsteren", "Harlingen", "Heemskerk", "Heemstede", "Hilversum", "Hoofddorp", "Hoogeveen", "Hoogezand", "Hoogvliet", "Krommenie", "Landgraaf", "Landsmeer", "Maarheeze", "Maassluis", "Marknesse", "Medemblik", "Mijdrecht", "Naaldwijk", "Nieuwkoop", "Nijverdal", "Noordwijk", "Oldenzaal", "Panningen", "Pijnacker", "Purmerend", "Rotterdam", "Rozenburg", "Schijndel", "Staphorst", "Steenwijk", "Terneuzen", "Tubbergen", "Ulvenhout", "Veldhoven", "Vinkeveen", "Warnsveld", "Wassenaar", "Zandvoort", "Zierikzee", "Zuidbroek", "Zuidlaren", "Aalsmeer", "Bennekom", "Bernheze", "Breezand", "Brunssum", "Delfzijl", "Den Haag", "Denekamp", "Deventer", "Drachten", "Eibergen", "Enschede", "Franeker", "Garderen", "Harskamp", "Hillegom", "IJmuiden", "Kerkrade", "Lelystad", "Lunteren", "Maarssen", "Maasland", "Meerssen", "Nijmegen", "Nootdorp", "Nunspeet", "Oirschot", "Oostzaan", "Reeuwijk", "Rijswijk", "Rockanje", "Roermond", "Rosmalen", "Schiedam", "Ter Apel", "Tynaarlo", "Udenhout", "Ugchelen", "Uitgeest", "Uithoorn", "Volendam", "Voorburg", "Voorhout", "Waalwijk", "Wintelre", "Zaandijk", "Zeewolde", "Zevenaar", "Zuidhorn", "Abcoude", "Alkmaar", "Bathmen", "Berghem", "Blokker", "Borculo", "Boskoop", "Boxmeer", "Brielle", "Brummen", "Dalfsen", "De Bilt", "De Lier", "Dronten", "Eerbeek", "Elspeet", "Geldrop", "Gorssel", "Groenlo", "Haarlem", "Halfweg", "Heelsum", "Heerlen", "Helmond", "Hengelo", "Hierden", "Huissen", "Katwijk", "Leerdam", "Leusden", "Markelo", "Naarden", "Nijkerk", "Otterlo", "Rijssen", "Rucphen", "Schagen", "Sittard", "Someren", "Tegelen", "Tilburg", "Utrecht", "Vaassen", "Veendam", "Wierden", "Wijchen", "Woerden", "Wolvega", "Zaandam", "Zundert", "Zutphen", "Aalten", "Aduard", "Almelo", "Almere", "Arnhem", "Beilen", "Bemmel", "Bladel", "Borger", "Boxtel", "Bunnik", "Burgum", "Bussum", "Delden", "Deurne", "Diemen", "Dieren", "Dokkum", "Dongen", "Drunen", "Druten", "Duiven", "Eersel", "Elburg", "Ermelo", "Geleen", "Gennep", "Gieten", "Goirle", "Hattem", "Heerde", "Heesch", "Heiloo", "Holten", "Houten", "Huizen", "Kampen", "Leiden", "Lemmer", "Limmen", "Lochem", "Losser", "Malden", "Meppel", "Mierlo", "Nuenen", "Raalte", "Renkum", "Reusel", "Rheden", "Rhenen", "Ruurlo", "Tholen", "Twello", "Veghel", "Velsen", "Venray", "Vianen", "Vorden", "Waalre", "Winsum", "Wormer", "Zelhem", "Zwolle", "Assen", "Asten", "Baarn", "Bedum", "Breda", "Budel", "Cuijk", "Delft", "Didam", "Doorn", "Eelde", "Emmen", "Gilze", "Gouda", "Haren", "Heeze", "Heino", "Hoorn", "Hulst", "Joure", "Lisse", "Neede", "Ommen", "Peize", "Rhoon", "Rijen", "Roden", "Sneek", "Soest", "Vaals", "Venlo", "Vught", "Weert", "Weesp", "Wezep", "Wijhe", "Zeist", "Zwaag", "Edam", "Goes", "Norg", "Olst", "Tiel", "Uden", "Ulft", "Velp", "Wehl", "Wouw", "Ede", "Oss", "Urk"];
 var ANDERS = { "'s-gravenhage": "Den Haag", "s-gravenhage": "Den Haag", "s gravenhage": "Den Haag", "the hague": "Den Haag", "'s-hertogenbosch": "Den Bosch", "s-hertogenbosch": "Den Bosch", "s hertogenbosch": "Den Bosch" };
 var sleutel = (s) => String(s || "").toLowerCase().replace(/[’`]/g, "'").replace(/\s+/g, " ").trim();
@@ -1202,7 +1325,42 @@ function plaatsenIn(tekst) {
   }
   return uit2;
 }
-var netjes = (s) => s.split(/([ -])/).map((d) => /^(aan|op|en|den|de|het|ter|van|bij)$/i.test(d) ? d.toLowerCase() : d.charAt(0).toUpperCase() + d.slice(1).toLowerCase()).join("");
+var platte = (s) => sleutel(s).replace(/^'(?=[st][ -])/, "").replace(/-/g, " ");
+var ALLES = /* @__PURE__ */ new Map();
+for (const p of WOONPLAATSEN) ALLES.set(platte(p), p);
+for (const [k, p] of OPNAAM) ALLES.set(platte(k), p);
+var GEWOON_WOORD = /* @__PURE__ */ new Set(["een", "ee", "ie", "est", "enter", "nederland", "nes", "erm", "ens", "spui", "waal", "veen", "loon", "loo", "broek", "winkel", "boer", "balk", "hee", "hem", "stad", "buren"]);
+var kenPlaats = (s, min = 3) => {
+  const k = platte(s);
+  return k.length >= min && !GEWOON_WOORD.has(k) ? ALLES.get(k) || "" : "";
+};
+var STRAATWOORD = /(straat|weg|laan|plein|kade|gracht|dijk|singel|hof|park|pad|steeg|dreef|ring|markt|baan|plantsoen|haven|erf|burg|wal|heuvel)$/;
+function plaatsInSlug(st) {
+  const w = st.replace(/\.html?$/, "").split(/[-_]+/).filter(Boolean);
+  while (w.length > 2 && (/^\d{4,}$/.test(w[w.length - 1]) || /^(?=.*\d)[0-9a-f]{8,}$/.test(w[w.length - 1]))) w.pop();
+  for (let n = Math.min(5, w.length - 1); n >= 1; n--) {
+    const voor = w[w.length - n - 1];
+    const naam = kenPlaats(w.slice(-n).join(" "));
+    const adres = /\d/.test(voor) || STRAATWOORD.test(voor) || /^[a-z]$/.test(voor) && /\d/.test(w[w.length - n - 2] || "");
+    if (naam && (adres || naam.length >= 6)) return naam;
+  }
+  for (let n = Math.min(5, w.length - 2); n >= 1; n--) {
+    if (!/^[a-z]{2}/.test(w[n]) || !w.slice(n).some((x) => STRAATWOORD.test(x) || /\d/.test(x))) continue;
+    const naam = kenPlaats(w.slice(0, n).join(" "), n === 1 ? 4 : 3);
+    if (naam && !STRAATWOORD.test(w[n - 1])) return naam;
+  }
+  return "";
+}
+function plaatsInTitel(titel) {
+  const t = String(titel || "").replace(/[\s,]+(nederland|netherlands)$/i, "").trim();
+  if (kenPlaats(t, 4)) return kenPlaats(t, 4);
+  const delen = t.split(/\s*[,–|]\s*|\s+-\s+/).filter(Boolean);
+  for (let i = delen.length - 1; i >= 1; i--) {
+    const naam = kenPlaats(delen[i]);
+    if (naam) return naam;
+  }
+  return plaatsInSlug(t.toLowerCase().replace(/['’]/g, "").replace(/[^\p{L}\d]+/gu, "-").replace(/^-|-$/g, ""));
+}
 function bepaalStad({ titel = "", tekst = "", url = "", bronStad = "" } = {}) {
   let pad = "";
   try {
@@ -1210,13 +1368,16 @@ function bepaalStad({ titel = "", tekst = "", url = "", bronStad = "" } = {}) {
   } catch {
   }
   const stukken = pad.split("/").filter(Boolean);
-  for (const st of stukken) {
-    const naam = OPNAAM.get(sleutel(st)) || OPNAAM.get(sleutel(st.replace(/-/g, " ")));
-    if (naam) return naam;
-  }
+  const los = stukken.map((st) => OPNAAM.get(sleutel(st)) || OPNAAM.get(sleutel(st.replace(/-/g, " "))) || kenPlaats(st, 4)).filter(Boolean);
+  if (los.length) return los.length > 1 && /^(Groningen|Utrecht)$/.test(los[0]) ? los[1] : los[0];
   const alles = titel + " " + tekst;
   const pc = alles.match(/\b\d{4}\s?[A-Z]{2}\b[\s,]+((?:[A-Z'][\p{L}'’-]+)(?:\s(?:aan|op|en|den|de|het|ter|bij)\s[\p{L}'’-]+|\s[A-Z][\p{L}'’-]+){0,3})/u);
   if (pc) {
+    const w = pc[1].split(/\s+/);
+    for (let n = Math.min(5, w.length); n >= 1; n--) {
+      const naam = kenPlaats(w.slice(0, n).join(" "), 2);
+      if (naam) return naam;
+    }
     const bekend = plaatsenIn(pc[1])[0];
     if (bekend) return bekend;
     const eerste = pc[1].split(/\s(?=Appartement|Woning|Huis|Studio|Kamer|Te\b|Huur|Nieuw|Beschikbaar)/)[0].trim();
@@ -1225,14 +1386,24 @@ function bepaalStad({ titel = "", tekst = "", url = "", bronStad = "" } = {}) {
   const inTitel = plaatsenIn(titel);
   if (inTitel.length) return inTitel[inTitel.length - 1];
   for (const st of stukken) {
-    const m = st.match(/^([a-z'-]+?)-\d{4}[a-z]{2}-/);
-    if (m) return OPNAAM.get(sleutel(m[1])) || OPNAAM.get(sleutel(m[1].replace(/-/g, " "))) || netjes(m[1].replace(/-/g, " "));
+    const m = st.match(/^([a-z'-]+?)-\d{4}[a-z]{2}-(.*)$/);
+    const naam = m && (kenPlaats(m[1]) || kenPlaats(m[2].replace(/-\d+$/, "")));
+    if (naam) return naam;
   }
   const inPad = plaatsenIn(stukken.join(" / ").replace(/-/g, " "));
   if (inPad.length) return inPad[0];
+  const klein = plaatsInTitel(titel) || stukken.map(plaatsInSlug).filter(Boolean).pop();
+  if (klein) return klein;
   const inTekst = plaatsenIn(tekst);
   if (inTekst.length) return inTekst[0];
-  return bronStad || "";
+  if (bronStad) return bronStad;
+  let host = "";
+  try {
+    host = new URL(url).hostname.toLowerCase();
+  } catch {
+  }
+  for (const [k, p] of OPNAAM) if (/^[a-z]{6,}$/.test(k) && host.includes(k)) return p;
+  return "";
 }
 function parsePrijs(tekst) {
   let eerste = null;
@@ -1271,13 +1442,19 @@ function parseKamers(tekst) {
   const s = t.match(/(\d{1,2})\s*(?:slaapkamers?|bedrooms?)\b/i);
   return s ? Number(s[1]) + 1 : null;
 }
-function bepaalType(tekst) {
-  const t = String(tekst || "").toLowerCase();
+function typeUit(t) {
   if (/\bstudio\b/.test(t)) return "Studio";
   if (/\b(kamer te huur|studentenkamer|room for rent)\b/.test(t) || /^kamer\b/.test(t) || /(?<![\d-]\s?)\bkamer\b(?!\s?-?appartement)/.test(t)) return "Kamer";
-  if (/\b(appartement|apartment|flat|bovenwoning|benedenwoning|maisonnette|penthouse)\b/.test(t) || /\d\s*-?\s*kamerappartement/.test(t)) return "Appartement";
-  if (/\b(woonhuis|eengezinswoning|tussenwoning|hoekwoning|villa|house|huis)\b/.test(t)) return "Huis";
-  return "Appartement";
+  if (/\b(appartement(en)?|apartments?|flat|bovenwoning|benedenwoning|maisonnette|penthouse|portiekwoning|galerijflat|loft)\b/.test(t) || /\d\s*-?\s*kamerappartement/.test(t)) return "Appartement";
+  if (/\b(woonhuis|eengezinswoning|tussenwoning|hoekwoning|hoekhuis|rijtjeshuis|twee-onder-een-kap|herenhuis|vrijstaand[a-z]*|geschakeld[a-z]*|villa|house|huis|bungalow|boerderij)\b/.test(t)) return "Huis";
+  return "";
+}
+function bepaalType(kop, tekst = "") {
+  const uitKop = typeUit(String(kop || "").toLowerCase());
+  if (uitKop) return uitKop;
+  const t = String(tekst || "").toLowerCase();
+  if (/\b(studentenkamer|kamer te huur|room for rent)\b/.test(t)) return "Kamer";
+  return typeUit(t.replace(/\bkamer\b/g, " ")) || "Woning";
 }
 function bepaalOplevering(tekst) {
   const t = String(tekst || "").toLowerCase();
@@ -1309,13 +1486,9 @@ function normaliseer(ruw, bron) {
   const alles = [ruw.titel, ruw.tekst].filter(Boolean).join(" ");
   const huur = ruw.huur != null ? Math.round(Number(ruw.huur)) : parsePrijs(ruw.prijsTekst || alles);
   if (!huur || huur < 150 || huur > 15e3) return null;
-  let pad = "";
-  try {
-    pad = decodeURIComponent(new URL(url).pathname).toLowerCase();
-  } catch {
-    return null;
-  }
-  if (/\/(diensten|investeren|verhuren|mijn-woning-verhuren|aankoop|verkoop|verkopen|contact|over-ons|nieuws|blog|vacatures|bedrijfsaanbod|bedrijfsruimte|huurders)(\/|$)/.test(pad)) return null;
+  const pad = "/" + padStukken(url).join("/");
+  const m2 = ruw.m2 != null ? Math.round(Number(ruw.m2)) || null : parseOppervlak(ruw.oppervlakTekst || alles);
+  if (geenWoning({ url, titel: ruw.titel, tekst: ruw.tekst, huur, m2 })) return null;
   let titel = schoon(nettoTitel(ruw.titel) || ruw.titel, 120);
   if (!titel || /^(bekijk|lees meer|meer info|meer informatie|details|klik hier)\b/i.test(titel)) {
     const slug = (pad.split("/").filter(Boolean).pop() || "").replace(/[-_]+/g, " ").replace(/\b[0-9a-f]{16,}\b/g, "").trim();
@@ -1324,29 +1497,39 @@ function normaliseer(ruw, bron) {
   if (!titel || /^(ons|onze|hulp nodig|bereken|waarom|over ons|welkom)\b/i.test(titel)) return null;
   if (/\b(verhuurd|verkocht|onder optie|bezichtiging vol|rented|under option)\b/i.test(alles)) return null;
   const postcode = (alles.match(/\b(\d{4})\s?([A-Z]{2})\b/) || [])[0] || ruw.postcode || "";
+  const opgegeven = schoon(ruw.stad, 60);
+  const stad = opgegeven && (kenPlaats(opgegeven, 2) || opgegeven) || bepaalStad({ titel: ruw.titel || "", tekst: ruw.tekst || "", url, bronStad: bron.stad || "" });
   return {
     id: idVoor(url),
     url,
-    titel,
-    stad: schoon(ruw.stad, 60) || bepaalStad({ titel: ruw.titel || "", tekst: ruw.tekst || "", url, bronStad: bron.stad || "" }),
+    titel: netteTitel(titel, stad, url) || titel,
+    stad,
     wijk: schoon(ruw.wijk, 60),
     postcode: schoon(postcode, 7),
     huur,
-    m2: ruw.m2 != null ? Math.round(Number(ruw.m2)) || null : parseOppervlak(ruw.oppervlakTekst || alles),
+    m2,
     kamers: ruw.kamers != null ? Math.round(Number(ruw.kamers)) || null : parseKamers(ruw.kamersTekst || alles),
-    type: bepaalType((ruw.titel || titel) + " " + url),
+    type: bepaalType((ruw.titel || titel) + " " + url, ruw.tekst),
     oplevering: bepaalOplevering(alles),
     bron: bron.naam
   };
+}
+function herzie(w, bron = {}) {
+  if (!w || !w.url || geenWoning({ url: w.url, titel: w.titel, huur: w.huur, m2: w.m2 })) return null;
+  const stad = w.stad && kenPlaats(w.stad, 2) || bepaalStad({ titel: w.titel, url: w.url, bronStad: w.stad || bron.stad || "" }) || w.stad || "";
+  return { ...w, stad, titel: netteTitel(w.titel, stad, w.url) || w.titel };
 }
 
 // src/run.mjs
 var legeStaat = () => ({ woningen: {}, bronnen: {}, bijgewerkt: null });
 var UUR = 36e5;
+var VERSIE = 3;
+var VASTE_PADEN = ["/woningaanbod/huur", "/aanbod/woningaanbod/huur"];
+var verkeerd = (url) => zakelijkPad(url) || koopPad(url);
 var HREF_STERK = /(huuraanbod|huurwoning|woningaanbod|te-huur|tehuur|for-rent|rentals?\b|huur-aanbod|aanbod\/huur|huren)/i;
 var HREF_ZWAK = /(aanbod|woningen|huur|properties|listings|objecten|zoeken|search)/i;
 var TEKST_GOED = /(huuraanbod|huurwoningen|woningaanbod|te huur|aanbod|woningen|for rent|rentals|ik zoek|huren|find a home|properties)/i;
-var NIET = /(verhuren|verhuur-uw|uw-woning|aanmelden|inschrijven|contact|over-ons|about|nieuws|news|blog|koop|kopen|verkoop|taxatie|vacature|login|inloggen|privacy|voorwaarden|faq|beheer|hypothe|\.(pdf|jpg|png|zip)$|^mailto:|^tel:)/i;
+var NIET = /(verhuren|verhuur-uw|uw-woning|aanmelden|inschrijven|contact|over-ons|about|nieuws|news|blog|koop|kopen|verkoop|taxatie|vacature|bedrijfs|bedrijven|zakelijk|commerci|kantoor|garagebox|parkeer|login|inloggen|privacy|voorwaarden|faq|beheer|hypothe|\.(pdf|jpg|png|zip)$|^mailto:|^tel:)/i;
 function aanbodLinks(html, basis) {
   const $ = cheerio2.load(html);
   const host = new URL(basis).host;
@@ -1361,7 +1544,7 @@ function aanbodLinks(html, basis) {
     } catch {
       return;
     }
-    if (u.host !== host || u.pathname.split("/").filter(Boolean).length > 3) return;
+    if (u.host !== host || u.pathname.split("/").filter(Boolean).length > 3 || verkeerd(u.href)) return;
     const pad = u.pathname + u.search;
     let s = 0;
     if (HREF_STERK.test(pad)) s += 3;
@@ -1387,6 +1570,34 @@ async function runScrape({ bronnen, opslag: opslag2, fetcher: fetcher2, budgetMs
   const nieuw = [];
   const verslag = [];
   const volgorde = new Map(bronnen.map((b2, i) => [b2.naam, i]));
+  const actief = new Map(bronnen.filter((b2) => b2.actief).map((b2) => [b2.naam, b2]));
+  const voor = {}, na = {};
+  let geschrapt = 0;
+  for (const [id, w] of Object.entries(staat2.woningen)) {
+    voor[w.bron] = (voor[w.bron] || 0) + 1;
+    const vandaan = (staat2.bronnen[w.bron] || {}).gevondenUrl;
+    const beter = !actief.has(w.bron) || vandaan && verkeerd(vandaan) ? null : herzie(w, actief.get(w.bron));
+    if (beter) {
+      staat2.woningen[id] = beter;
+      na[w.bron] = (na[w.bron] || 0) + 1;
+    } else {
+      delete staat2.woningen[id];
+      geschrapt++;
+    }
+  }
+  for (const [naam, info] of Object.entries(staat2.bronnen)) {
+    if (info.gevondenUrl && verkeerd(info.gevondenUrl) || voor[naam] && !na[naam]) {
+      delete info.gevondenUrl;
+      delete info.basis;
+      info.paginas = {};
+    }
+    if (staat2.versie !== VERSIE) {
+      info.paginas = {};
+      delete info.ontdekNa;
+      delete info.missers;
+    }
+  }
+  staat2.versie = VERSIE;
   function slaOp(bron, info, ruw, teller) {
     for (const r of ruw) {
       const w = normaliseer(r, bron);
@@ -1424,6 +1635,12 @@ async function runScrape({ bronnen, opslag: opslag2, fetcher: fetcher2, budgetMs
       const r = await fetcher2.get(u.href);
       if (r.status === 200) res = r;
     }
+    if (res.reden === "robots-onbereikbaar" && /CERT|TLS|SSL|SIGNATURE|EPROTO|ECONNREFUSED/i.test(res.detail || "")) {
+      const r = await fetcher2.get(bron.start.replace(/^https:/, "http:"));
+      if (r.status === 200) res = r;
+    }
+    if (res.detail) info.detail = res.detail;
+    else delete info.detail;
     if (res.status !== 200) {
       if (res.reden === "geweigerd") geweigerd(info, res);
       return res.reden || "fout";
@@ -1431,15 +1648,39 @@ async function runScrape({ bronnen, opslag: opslag2, fetcher: fetcher2, budgetMs
     const basis = res.url || bron.start;
     let beste = { url: basis, uit: extract(res.html, basis, bron) };
     let besteAantal = telBruikbaar(beste.uit.ruw, bron);
-    for (const link of aanbodLinks(res.html, basis)) {
+    const gehad = /* @__PURE__ */ new Set([canonieleUrl(basis)]);
+    const verder = [];
+    let nee = null;
+    async function probeer(link) {
+      const sleutel2 = canonieleUrl(link);
+      if (nee || gehad.has(sleutel2) || verkeerd(link)) return;
+      gehad.add(sleutel2);
       const r = await fetcher2.get(link);
-      if (r.status !== 200) continue;
-      const uit2 = extract(r.html, r.url || link, bron);
+      if (r.reden === "geweigerd") {
+        nee = r;
+        return;
+      }
+      if (r.status !== 200) return;
+      const waar = r.url || link;
+      if (verkeerd(waar)) return;
+      gehad.add(canonieleUrl(waar));
+      const uit2 = extract(r.html, waar, bron);
       const n = telBruikbaar(uit2.ruw, bron);
       if (n > besteAantal) {
-        beste = { url: r.url || link, uit: uit2 };
+        beste = { url: waar, uit: uit2 };
         besteAantal = n;
       }
+      if (!n) verder.push(...aanbodLinks(r.html, waar).filter((l) => HREF_STERK.test(new URL(l).pathname)));
+    }
+    const eerste = aanbodLinks(res.html, basis);
+    for (const link of eerste) await probeer(link);
+    if (besteAantal < 1) for (const link of [...new Set(verder)].filter((l) => !gehad.has(l)).slice(0, 2)) await probeer(link);
+    if (besteAantal < 1 && !eerste.some((l) => HREF_STERK.test(new URL(l).pathname))) for (const pad of VASTE_PADEN) {
+      if (besteAantal < 1) await probeer(new URL(pad, basis).href);
+    }
+    if (nee && besteAantal < 1) {
+      geweigerd(info, nee);
+      return "geweigerd";
     }
     if (besteAantal < 1) {
       await meldNul(bron, basis, res.html, { methode: "ontdekken", kaarten: 0, geprobeerd: aanbodLinks(res.html, basis) });
@@ -1482,10 +1723,10 @@ async function runScrape({ bronnen, opslag: opslag2, fetcher: fetcher2, budgetMs
         pagina.lastModified = res.lastModified || null;
         const { methode, ruw } = extract(res.html, res.url || url, bron);
         teller.methode = methode;
-        const voor = teller.gevonden;
+        const voor2 = teller.gevonden;
         slaOp(bron, info, ruw, teller);
         if (status2 === "ok" && !ruw.length) status2 = "niets-herkend";
-        if (teller.gevonden === voor) await meldNul(bron, url, res.html, { methode, kaarten: ruw.length, voorbeeld: ruw.slice(0, 5) });
+        if (teller.gevonden === voor2) await meldNul(bron, url, res.html, { methode, kaarten: ruw.length, voorbeeld: ruw.slice(0, 5) });
       }
       if (status2 === "ok" || status2 === "niets-herkend") info.nulRondes = teller.gevonden ? 0 : (info.nulRondes || 0) + 1;
     }
@@ -1493,6 +1734,7 @@ async function runScrape({ bronnen, opslag: opslag2, fetcher: fetcher2, budgetMs
     if (raak) {
       delete info.missers;
       delete info.ontdekNa;
+      delete info.detail;
     } else if (!info.gevondenUrl && !(Array.isArray(bron.urls) && bron.urls.length)) {
       info.missers = (info.missers || 0) + 1;
       info.ontdekNa = now() + [6, 24, 72, 168][Math.min(info.missers, 4) - 1] * UUR;
@@ -1502,7 +1744,7 @@ async function runScrape({ bronnen, opslag: opslag2, fetcher: fetcher2, budgetMs
     info.status = status2;
     if (status2 !== "ongewijzigd") info.gevonden = teller.gevonden;
     if (teller.methode) info.methode = teller.methode;
-    verslag.push({ bron: bron.naam, status: status2, methode: teller.methode, gevonden: teller.gevonden, nieuw: teller.nieuw });
+    verslag.push({ bron: bron.naam, status: status2, detail: raak ? "" : info.detail || "", methode: teller.methode, gevonden: teller.gevonden, nieuw: teller.nieuw });
   }
   const rij = bronnen.filter((b2) => b2.actief && b2.naam && (Array.isArray(b2.urls) && b2.urls.length || b2.start));
   const levert = (b2) => (staat2.bronnen[b2.naam] || {}).basis ? 0 : 1;
@@ -1534,7 +1776,7 @@ async function runScrape({ bronnen, opslag: opslag2, fetcher: fetcher2, budgetMs
   }
   staat2.bijgewerkt = new Date(now()).toISOString();
   await opslag2.bewaar(staat2);
-  return { nieuw, verslag, totaal: Object.keys(staat2.woningen).length, duurMs: now() - start };
+  return { nieuw, verslag, geschrapt, totaal: Object.keys(staat2.woningen).length, duurMs: now() - start };
 }
 
 // src/opslag.mjs
@@ -1573,5 +1815,11 @@ var lijst = bronnen_default.map((b2) => ({ naam: b2.naam, aantal: perBron[b2.naa
 var leesbaar = bronnen_default.filter((b2) => ["ok", "ongewijzigd", "geen-aanbod-gevonden", "niets-herkend"].includes((staat.bronnen[b2.naam] || {}).status)).length;
 mkdirSync("data", { recursive: true });
 writeFileSync("data/woningen.json", JSON.stringify({ bijgewerkt: new Date(nu).toISOString(), gescand: leesbaar, leveren: lijst.filter((b2) => b2.aantal > 0).length, bronnen: lijst, woningen }));
-console.log(`${uit.nieuw.length} nieuw, ${woningen.length} woningen online, ${lijst.filter((b2) => b2.aantal > 0).length}/${bronnen_default.length} bronnen leveren, ${Math.round(uit.duurMs / 1e3)} s`);
-for (const v of uit.verslag) if (v.status !== "ok") console.log(`  ${v.bron}: ${v.status}`);
+console.log(`${uit.nieuw.length} nieuw, ${woningen.length} woningen online, ${lijst.filter((b2) => b2.aantal > 0).length}/${bronnen_default.length} bronnen leveren, ${uit.geschrapt} geschrapt, ${Math.round(uit.duurMs / 1e3)} s`);
+var tel = {};
+for (const v of uit.verslag) {
+  const k = v.status + (v.detail ? " " + v.detail : "");
+  tel[k] = (tel[k] || 0) + 1;
+}
+console.log(Object.entries(tel).sort((a, b2) => b2[1] - a[1]).map(([k, n]) => `${n}x ${k}`).join(", "));
+for (const v of uit.verslag) if (v.status !== "ok") console.log(`  ${v.bron}: ${v.status}${v.detail ? " (" + v.detail + ")" : ""}`);
