@@ -1,4 +1,4 @@
-name: Vooraan scraper
+name: Woninga scraper
 on:
   schedule:
     - cron: "17 * * * *"
@@ -6,15 +6,15 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: vooraan
+  group: woninga
   cancel-in-progress: false
 env:
-  SITE_URL: "https://fazal-crypto.github.io/vooraan-site/"
+  SITE_URL: "https://fazal-crypto.github.io/woninga/"
   API_URL: "https://script.google.com/macros/s/AKfycbzW_pye-CJ7fm-sV0hN7WM7Cov12S0U9zdBakhmmFF8azSZtcGjK0FahUB4ivFx2IXV/exec"
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -24,8 +24,8 @@ jobs:
       - run: node scrape.mjs
       - name: Bewaar de stand
         run: |
-          git config user.name "vooraan-bot"
-          git config user.email "vooraan-bot@users.noreply.github.com"
+          git config user.name "woninga-bot"
+          git config user.email "woninga-bot@users.noreply.github.com"
           git add data/staat.json data/woningen.json
           git diff --cached --quiet || git commit -m "Stand bijgewerkt"
           git push
