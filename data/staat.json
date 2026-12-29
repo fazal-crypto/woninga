@@ -9602,7 +9602,7 @@
       "wijk": "",
       "postcode": "",
       "huur": 1994,
-      "m2": 14,
+      "m2": null,
       "kamers": 1,
       "type": "Appartement",
       "oplevering": "",
@@ -46289,7 +46289,7 @@
     "54aa24758a5d2da5": {
       "id": "54aa24758a5d2da5",
       "url": "http://www.housingandmore.nl/?objects&id=114",
-      "titel": "Woonruimte in Maastricht",
+      "titel": "Studio in Maastricht",
       "stad": "Maastricht",
       "wijk": "",
       "postcode": "",
@@ -60901,7 +60901,7 @@
     "a02ab4b5d0669a44": {
       "id": "a02ab4b5d0669a44",
       "url": "https://vpsleegstandbeheer.nl/pand/woonruimte-lisserbroek/",
-      "titel": "Woonruimte in Lisserbroek",
+      "titel": "Huis in Lisserbroek",
       "stad": "Lisserbroek",
       "wijk": "",
       "postcode": "",
@@ -103477,6 +103477,28 @@
       "laatstGezien": "2026-12-29T20:01:44.445Z",
       "nagekeken": true,
       "melden": false
+    },
+    "c8f1a351699ca524": {
+      "id": "c8f1a351699ca524",
+      "url": "https://annadegraaff.nl/huur/10942385/",
+      "titel": "Brugstraat 5",
+      "stad": "",
+      "wijk": "",
+      "postcode": "",
+      "huur": 1400,
+      "m2": 76,
+      "kamers": 3,
+      "type": "Appartement",
+      "oplevering": "",
+      "bron": "annadegraaff.nl",
+      "eerstGezien": "2026-12-29T20:03:08.085Z",
+      "laatstGezien": "2026-12-29T20:03:08.085Z",
+      "melden": true,
+      "bewijs": "ja",
+      "stadGezocht": true,
+      "nagekeken": true,
+      "keur": 3,
+      "gekeken": 1798574590755
     }
   },
   "bronnen": {
@@ -108485,11 +108507,28 @@
     },
     "Expat Residence": {
       "paginas": {},
-      "laatst": 1798566873476,
-      "status": "ok",
+      "laatst": 1798574754800,
+      "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
-      "host": "expatresidence.nl"
+      "host": "expatresidence.nl",
+      "kans": {
+        "url": "https://www.expatresidence.nl/huurder",
+        "gezien": 1798574754800
+      },
+      "merk": {
+        "p": 7,
+        "h": 1,
+        "k": 0,
+        "js": false,
+        "s": 2,
+        "o": 284,
+        "b": "_next",
+        "v": "€1234,- | span.eazlee_onlangs_toe<div.eazlee_onlangs_toe<div.eazlee_onlangs_toe<div.eazlee_onlangs_toe<a.eazlee_onlangs_toe<div.eazlee_onlangs_toe | #",
+        "u": "https://www.expatresidence.nl/huurmakelaar-den-haag"
+      },
+      "missers": 1,
+      "ontdekNa": 1798596354800
     },
     "Kimmel & Co": {
       "paginas": {
@@ -110792,7 +110831,7 @@
     },
     "Xpat Housing Solutions": {
       "paginas": {},
-      "laatst": 1798547204962,
+      "laatst": 1798574753084,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "host": "xpathousingsolutions.nl",
@@ -110810,8 +110849,8 @@
         "o": 0,
         "b": "wp-content"
       },
-      "missers": 1,
-      "ontdekNa": 1798568804962
+      "missers": 2,
+      "ontdekNa": 1798661153084
     },
     "Duinzigt Wonen": {
       "paginas": {},
@@ -113432,14 +113471,14 @@
     "vanderbrugge.nl": {
       "paginas": {},
       "nulRondes": 0,
-      "laatst": 1798547232654,
+      "laatst": 1798574784846,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "automatisch",
       "host": "vanderbrugge.nl",
       "kans": {
         "url": "https://www.vanderbrugge.nl/woningaanbod/aanbod/type-huur/",
-        "gezien": 1798547232654
+        "gezien": 1798574784846
       },
       "merk": {
         "p": 6,
@@ -113452,8 +113491,8 @@
         "v": "€ 959,- per maand | span.price<div.cityAndPrice<div.text<a.realEstateCard<div.realEstateCardWrap<div.listMasonry | /woningaanbod/aanbod/kijkglas-0-ong-leerdam-1160/",
         "u": "https://www.vanderbrugge.nl/woningaanbod/aanbod/type-huur/"
       },
-      "missers": 1,
-      "ontdekNa": 1798568832654
+      "missers": 2,
+      "ontdekNa": 1798661184846
     },
     "vanvliet.net": {
       "paginas": {},
@@ -113691,7 +113730,7 @@
       "host": "era.nl",
       "kans": {
         "url": "https://www.era.nl/woningaanbod/huur",
-        "gezien": 1798532639128
+        "gezien": 1798574732181
       },
       "merk": {
         "p": 8,
@@ -120743,12 +120782,29 @@
     },
     "Intermaris": {
       "paginas": {},
-      "laatst": 1798570969247,
-      "status": "ok",
+      "laatst": 1798574821082,
+      "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
       "host": "intermaris.nl",
-      "sinds": 1798542608021
+      "sinds": 1798542608021,
+      "kans": {
+        "url": "https://www.intermaris.nl/ik-huur/",
+        "gezien": 1798574821082
+      },
+      "merk": {
+        "p": 7,
+        "h": 3,
+        "k": 0,
+        "js": false,
+        "s": 34,
+        "o": 69,
+        "b": "/portal/",
+        "v": "U bepaalt zelf hoeveel huur u vraagt. Dit moet een | p<div.c-answer-content<div.c-answer<div.toggle-content<article.clearfix<section.o-module | https://www.intermaris.nl/account/postcode/7d1893d5-2fed-4c1a-a071-08d",
+        "u": "https://www.intermaris.nl/ik-huur/huren/kamers-met-aandacht/"
+      },
+      "missers": 1,
+      "ontdekNa": 1798596421082
     },
     "Woonwaard": {
       "paginas": {},
@@ -133911,7 +133967,7 @@
       "host": "050wonen.nl",
       "kans": {
         "url": "https://www.050wonen.nl/woningaanbod/huur",
-        "gezien": 1798532653827
+        "gezien": 1798574579817
       },
       "merk": {
         "p": 4,
@@ -133966,7 +134022,7 @@
       "host": "058vastgoed.nl",
       "kans": {
         "url": "https://www.058vastgoed.nl/huurders",
-        "gezien": 1798532665110
+        "gezien": 1798574582689
       },
       "merk": {
         "p": 6,
@@ -134078,7 +134134,7 @@
       "host": "11beheer.nl",
       "kans": {
         "url": "https://www.11beheer.nl/HUURPRIJZEN/",
-        "gezien": 1798532687667
+        "gezien": 1798574588493
       },
       "merk": {
         "p": 4,
@@ -134190,7 +134246,7 @@
       "host": "123makelaardij.nl",
       "kans": {
         "url": "https://123makelaardij.nl/verhuur/",
-        "gezien": 1798532654036
+        "gezien": 1798574579150
       },
       "merk": {
         "p": 6,
@@ -134229,7 +134285,7 @@
       "host": "123vastgoed.nl",
       "kans": {
         "url": "https://www.123vastgoed.nl/es_label/verhuurd/",
-        "gezien": 1798532740474
+        "gezien": 1798574586174
       },
       "merk": {
         "p": 2,
@@ -134251,7 +134307,7 @@
       "host": "123vastgoedbeheer.nl",
       "kans": {
         "url": "https://www.123vastgoedbeheer.nl/huurhuizen-verduurzamen-kost-ruim-100-miljard-euro/",
-        "gezien": 1798532676230
+        "gezien": 1798574584079
       },
       "merk": {
         "p": 2,
@@ -134273,7 +134329,7 @@
       "host": "123vastgoedexpertise.nl",
       "kans": {
         "url": "https://www.123vastgoedexpertise.nl/diensten/huurprijsherziening-en-advies/",
-        "gezien": 1798532681405
+        "gezien": 1798574582022
       },
       "merk": {
         "p": 2,
@@ -134629,7 +134685,7 @@
       "host": "3bwonen.nl",
       "kans": {
         "url": "https://www.3bwonen.nl/ik-zoek/ik-zoek-een-huurwoning/reageren-op-een-huurwoning/",
-        "gezien": 1798532729113
+        "gezien": 1798574581615
       },
       "merk": {
         "p": 9,
@@ -134696,7 +134752,7 @@
       "host": "3dhomes.app",
       "kans": {
         "url": "https://3dhomes.app/woningaanbod/huur",
-        "gezien": 1798532670254
+        "gezien": 1798574579220
       },
       "merk": {
         "p": 6,
@@ -134755,7 +134811,7 @@
       "host": "3evastgoed.nl",
       "kans": {
         "url": "https://3evastgoed.nl/category/te-huur/",
-        "gezien": 1798532667417
+        "gezien": 1798574579519
       },
       "merk": {
         "p": 4,
@@ -134795,7 +134851,7 @@
       "host": "3wmakelaars.nl",
       "kans": {
         "url": "https://www.3wmakelaars.nl/index/woningaanbod/huur",
-        "gezien": 1798532669852
+        "gezien": 1798574580238
       },
       "merk": {
         "p": 2,
@@ -134851,7 +134907,7 @@
       "host": "4nulvastgoed.nl",
       "kans": {
         "url": "https://www.4nulvastgoed.nl/verhuur-rotterdam/",
-        "gezien": 1798532696533
+        "gezien": 1798574586362
       },
       "merk": {
         "p": 2,
@@ -134873,7 +134929,7 @@
       "host": "4renting.nl",
       "kans": {
         "url": "https://www.4renting.nl/huur/",
-        "gezien": 1798532678128
+        "gezien": 1798574580388
       },
       "merk": {
         "p": 3,
@@ -135055,7 +135111,7 @@
       "host": "a1-property.nl",
       "kans": {
         "url": "http://www.a1-property.nl/huurprijsherziening/",
-        "gezien": 1798532688717
+        "gezien": 1798574582700
       },
       "merk": {
         "p": 2,
@@ -135276,7 +135332,7 @@
       "host": "aaeconsultants.nl",
       "kans": {
         "url": "https://www.aaeconsultants.nl/woningaanbod/huur",
-        "gezien": 1798532676331
+        "gezien": 1798574579882
       },
       "merk": {
         "p": 6,
@@ -135367,7 +135423,7 @@
       "host": "vorm.nl",
       "kans": {
         "url": "https://vorm.nl/woningaanbod/huur",
-        "gezien": 1798532687631
+        "gezien": 1798574580803
       },
       "merk": {
         "p": 7,
@@ -135535,7 +135591,7 @@
       "host": "aanhuismakelaar.nl",
       "kans": {
         "url": "http://www.aanhuismakelaar.nl/woningaanbod/huur",
-        "gezien": 1798532690124
+        "gezien": 1798574580373
       },
       "merk": {
         "p": 6,
@@ -135938,7 +135994,7 @@
       "host": "aankoopzaken.nl",
       "kans": {
         "url": "https://aankoopzaken.nl/woningaanbod/huur",
-        "gezien": 1798532700592
+        "gezien": 1798574580504
       },
       "merk": {
         "p": 6,
@@ -136033,7 +136089,7 @@
       "host": "aarlesche-erven.nl",
       "kans": {
         "url": "https://aarlesche-erven.nl/huur",
-        "gezien": 1798532692593
+        "gezien": 1798574583684
       },
       "merk": {
         "p": 3,
@@ -136081,7 +136137,7 @@
       "host": "aarnoutsemakelaardij.nl",
       "kans": {
         "url": "https://www.aarnoutsemakelaardij.nl/aanbod/woningaanbod/huur/",
-        "gezien": 1798532771998
+        "gezien": 1798574615491
       },
       "merk": {
         "p": 3,
@@ -136173,7 +136229,7 @@
       "host": "ab-flexverhuurenvastgoed.nl",
       "kans": {
         "url": "https://www.ab-flexverhuurenvastgoed.nl/huur-en-verhuur",
-        "gezien": 1798532703226
+        "gezien": 1798574580934
       },
       "merk": {
         "p": 2,
@@ -136494,7 +136550,7 @@
       "host": "absoluutmakelaardij.nl",
       "kans": {
         "url": "https://www.absoluutmakelaardij.nl/woningaanbod/huur?iscustom=true",
-        "gezien": 1798532710624
+        "gezien": 1798574581279
       },
       "merk": {
         "p": 3,
@@ -136533,7 +136589,7 @@
       "host": "abwonen.nl",
       "kans": {
         "url": "https://abwonen.nl/aanbod/huur/",
-        "gezien": 1798532719581
+        "gezien": 1798574584848
       },
       "merk": {
         "p": 5,
@@ -136591,7 +136647,7 @@
       "host": "accolademakelaars.nl",
       "kans": {
         "url": "https://www.accolademakelaars.nl/huurwoningen",
-        "gezien": 1798532698495
+        "gezien": 1798574580746
       },
       "merk": {
         "p": 2,
@@ -136615,7 +136671,7 @@
       "host": "accoladewonen.nl",
       "kans": {
         "url": "http://www.accoladewonen.nl/woningaanbod/huur",
-        "gezien": 1798532715248
+        "gezien": 1798574580854
       },
       "merk": {
         "p": 6,
@@ -136645,7 +136701,7 @@
       "host": "accresco.nl",
       "kans": {
         "url": "https://www.accresco.nl/voor-huurders/",
-        "gezien": 1798532718713
+        "gezien": 1798574582156
       },
       "merk": {
         "p": 3,
@@ -136762,7 +136818,7 @@
       "host": "driessenmakelaardij.nl",
       "kans": {
         "url": "https://driessenmakelaardij.nl/huuraanbod/",
-        "gezien": 1798532755214
+        "gezien": 1798574586049
       },
       "merk": {
         "p": 3,
@@ -137032,7 +137088,7 @@
       "host": "adficom.nl",
       "kans": {
         "url": "https://adficom.nl/dienst/puntentelling-huurwoning/",
-        "gezien": 1798532729767
+        "gezien": 1798574582205
       },
       "merk": {
         "p": 8,
@@ -137074,7 +137130,7 @@
       "host": "adhamers.com",
       "kans": {
         "url": "https://www.adhamers.com/aanbod/woningaanbod/huur/",
-        "gezien": 1798532792619
+        "gezien": 1798574616426
       },
       "merk": {
         "p": 3,
@@ -137237,7 +137293,7 @@
       "host": "adprof.nl",
       "kans": {
         "url": "https://www.adprof.nl/woningaanbod/huur",
-        "gezien": 1798532725049
+        "gezien": 1798574581458
       },
       "merk": {
         "p": 6,
@@ -137309,7 +137365,7 @@
       "host": "adriaanshelmond.nl",
       "kans": {
         "url": "https://adriaanshelmond.nl/op-zoek-naar-een-huurwoning/",
-        "gezien": 1798532746762
+        "gezien": 1798574584048
       },
       "merk": {
         "p": 7,
@@ -137527,7 +137583,7 @@
       "host": "aerdenhoutenomstreken.nl",
       "kans": {
         "url": "https://www.aerdenhoutenomstreken.nl/nl/woningaanbod/te-huur?salesRentals=rentals",
-        "gezien": 1798532741307
+        "gezien": 1798574582780
       },
       "merk": {
         "p": 8,
@@ -137780,7 +137836,7 @@
       "host": "agriplaza.eu",
       "kans": {
         "url": "https://agriplaza.eu/woningaanbod/huur",
-        "gezien": 1798532745879
+        "gezien": 1798574582451
       },
       "merk": {
         "p": 5,
@@ -137801,7 +137857,7 @@
       "host": "mooiwonenmakelaars.nl",
       "kans": {
         "url": "https://mooiwonenmakelaars.nl/woningaanbod/huur",
-        "gezien": 1798532737220
+        "gezien": 1798574581843
       },
       "merk": {
         "p": 4,
@@ -137841,7 +137897,7 @@
       "host": "agrofundus.nl",
       "kans": {
         "url": "https://www.agrofundus.nl/woningaanbod/huur",
-        "gezien": 1798532748368
+        "gezien": 1798574584462
       },
       "merk": {
         "p": 4,
@@ -137998,7 +138054,7 @@
       "host": "ahuys.com",
       "kans": {
         "url": "https://ahuys.com/te-huur-joubertstraat-25-vlaardingen/",
-        "gezien": 1798532773949
+        "gezien": 1798574590767
       },
       "merk": {
         "p": 7,
@@ -138022,7 +138078,7 @@
       "host": "ahuys.com",
       "kans": {
         "url": "https://ahuys.com/te-huur-joubertstraat-25-vlaardingen/",
-        "gezien": 1798532779793
+        "gezien": 1798574590760
       },
       "merk": {
         "p": 7,
@@ -138233,7 +138289,7 @@
       "host": "ajrealestate.nl",
       "kans": {
         "url": "https://ajrealestate.nl/for-rent/",
-        "gezien": 1798532776499
+        "gezien": 1798574589118
       },
       "merk": {
         "p": 2,
@@ -138272,7 +138328,7 @@
       "host": "akerhuis.nl",
       "kans": {
         "url": "https://www.akerhuis.nl/diensten/verhuur/",
-        "gezien": 1798532813680
+        "gezien": 1798574617729
       },
       "merk": {
         "p": 3,
@@ -138363,7 +138419,7 @@
       "host": "albaconcepts.nl",
       "kans": {
         "url": "https://albaconcepts.nl/project/sociale-huurwoningen/",
-        "gezien": 1798532739841
+        "gezien": 1798574583273
       },
       "merk": {
         "p": 2,
@@ -138394,7 +138450,7 @@
       "host": "albayrak.nl",
       "kans": {
         "url": "https://www.albayrak.nl/woningaanbod/huur",
-        "gezien": 1798532744625
+        "gezien": 1798574586261
       },
       "merk": {
         "p": 6,
@@ -138414,11 +138470,22 @@
     "alberdarealestate.com": {
       "paginas": {},
       "host": "alberdarealestate.com",
-      "laatst": 1798570970761,
-      "status": "ok",
+      "laatst": 1798574753673,
+      "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
-      "sinds": 1798532744812
+      "sinds": 1798532744812,
+      "merk": {
+        "p": 3,
+        "h": 0,
+        "k": 0,
+        "js": false,
+        "s": 1,
+        "o": 1,
+        "b": "wp-content"
+      },
+      "missers": 1,
+      "ontdekNa": 1798920353673
     },
     "albers.nl": {
       "paginas": {},
@@ -138608,7 +138675,7 @@
       "host": "alexahousing.nl",
       "kans": {
         "url": "https://alexahousing.nl/woningaanbod/huur",
-        "gezien": 1798532770422
+        "gezien": 1798574586922
       },
       "merk": {
         "p": 9,
@@ -138659,7 +138726,7 @@
       "host": "alexdenbraver.nl",
       "kans": {
         "url": "https://www.alexdenbraver.nl/woningaanbod/huur",
-        "gezien": 1798532753954
+        "gezien": 1798574586085
       },
       "merk": {
         "p": 6,
@@ -138680,7 +138747,7 @@
       "host": "alexmakelaardij.nl",
       "kans": {
         "url": "https://alexmakelaardij.nl/huur/aanbod/",
-        "gezien": 1798532757928
+        "gezien": 1798574586701
       },
       "merk": {
         "p": 4,
@@ -138702,7 +138769,7 @@
       "host": "alexvastgoed.com",
       "kans": {
         "url": "https://www.alexvastgoed.com/woningaanbod/huur",
-        "gezien": 1798532750093
+        "gezien": 1798574584375
       },
       "merk": {
         "p": 6,
@@ -138740,7 +138807,7 @@
       "host": "alfredhomes.nl",
       "kans": {
         "url": "https://alfredhomes.nl/aanbod/villa-fiorentina-los-flamingos",
-        "gezien": 1798532747775
+        "gezien": 1798574582807
       },
       "merk": {
         "p": 3,
@@ -138772,7 +138839,7 @@
       "host": "algemeenadviesbureausteemers.nl",
       "kans": {
         "url": "https://www.algemeenadviesbureausteemers.nl/te-huur",
-        "gezien": 1798532735488
+        "gezien": 1798574582242
       },
       "merk": {
         "p": 2,
@@ -139034,7 +139101,7 @@
       "host": "allington.nl",
       "kans": {
         "url": "https://www.allington.nl/status/te-huur/",
-        "gezien": 1798532765753
+        "gezien": 1798574586091
       },
       "merk": {
         "p": 5,
@@ -139083,7 +139150,7 @@
       "host": "allinrentals.nl",
       "kans": {
         "url": "https://allinrentals.nl/waarom-all-in-rentals",
-        "gezien": 1798532746912
+        "gezien": 1798574583005
       },
       "merk": {
         "p": 2,
@@ -139268,7 +139335,7 @@
       "host": "almatijhuis.nl",
       "kans": {
         "url": "https://almatijhuis.nl/huurwoningen/",
-        "gezien": 1798532753981
+        "gezien": 1798574584444
       },
       "merk": {
         "p": 4,
@@ -139335,7 +139402,7 @@
       "host": "funda.nl",
       "kans": {
         "url": "https://www.funda.nl/woningaanbod/huur",
-        "gezien": 1798532762457
+        "gezien": 1798574584313
       },
       "merk": {
         "p": 6,
@@ -139384,7 +139451,7 @@
       "host": "alphenbusinesscenter.nl",
       "kans": {
         "url": "https://alphenbusinesscenter.nl/huurders/",
-        "gezien": 1798533027688
+        "gezien": 1798574608816
       },
       "merk": {
         "p": 3,
@@ -139406,7 +139473,7 @@
       "host": "alpine-realestate.nl",
       "kans": {
         "url": "https://www.alpine-realestate.nl/aanbod/huur",
-        "gezien": 1798532855786
+        "gezien": 1798574598852
       },
       "merk": {
         "p": 8,
@@ -139429,7 +139496,7 @@
       "host": "alpinesecondhomes.com",
       "kans": {
         "url": "https://www.alpinesecondhomes.com/woningaanbod/huur",
-        "gezien": 1798532767984
+        "gezien": 1798574586545
       },
       "merk": {
         "p": 3,
@@ -139494,7 +139561,7 @@
       "host": "alvast.nl",
       "kans": {
         "url": "https://alvast.nl/diensten/tijdelijke-verhuur-vastgoedeigenaren/",
-        "gezien": 1798532771908
+        "gezien": 1798574586980
       },
       "merk": {
         "p": 3,
@@ -139570,7 +139637,7 @@
       "host": "alyuva.com",
       "kans": {
         "url": "https://www.alyuva.com/huurwoningen/",
-        "gezien": 1798532769037
+        "gezien": 1798574588587
       },
       "merk": {
         "p": 4,
@@ -139930,7 +139997,7 @@
       "host": "aminifar.com",
       "kans": {
         "url": "https://aminifar.com/woningaanbod/huur",
-        "gezien": 1798532770817
+        "gezien": 1798574585959
       },
       "merk": {
         "p": 6,
@@ -140075,7 +140142,7 @@
       "host": "amstelhofproperties.nl",
       "kans": {
         "url": "https://amstelhofproperties.nl/huuropzegging.html",
-        "gezien": 1798532763056
+        "gezien": 1798574584783
       },
       "merk": {
         "p": 3,
@@ -140187,7 +140254,7 @@
       "host": "amstelstaete.nl",
       "kans": {
         "url": "https://www.amstelstaete.nl/woningaanbod/huur",
-        "gezien": 1798532780022
+        "gezien": 1798574588097
       },
       "merk": {
         "p": 6,
@@ -140540,7 +140607,7 @@
       "host": "amstervastgoed.nl",
       "kans": {
         "url": "https://amstervastgoed.nl/diensten/verhuur",
-        "gezien": 1798532832492
+        "gezien": 1798574589909
       },
       "merk": {
         "p": 5,
@@ -140643,7 +140710,7 @@
       "host": "andersvastgoed.eu",
       "kans": {
         "url": "https://www.andersvastgoed.eu/aanbod/woningaanbod/huur/",
-        "gezien": 1798532855282
+        "gezien": 1798574619382
       },
       "merk": {
         "p": 3,
@@ -140885,7 +140952,7 @@
       "host": "ankesmeetsmakelaardij.nl",
       "kans": {
         "url": "https://www.ankesmeetsmakelaardij.nl/woningaanbod/huur?iscustom=true&orderby=9",
-        "gezien": 1798532788597
+        "gezien": 1798574587922
       },
       "merk": {
         "p": 3,
@@ -140914,24 +140981,14 @@
     "annadegraaff.nl": {
       "paginas": {},
       "host": "annadegraaff.nl",
-      "kans": {
-        "url": "https://annadegraaff.nl/huur/",
-        "gezien": 1798532792780
-      },
-      "merk": {
-        "p": 4,
-        "h": 0,
-        "k": 24,
-        "js": false,
-        "s": 0,
-        "o": 66,
-        "b": "_next"
-      },
-      "missers": 1,
-      "ontdekNa": 1798878392780,
-      "laatst": 1798532792780,
-      "status": "geen-aanbod-gevonden",
-      "gevonden": 0
+      "laatst": 1798574590755,
+      "status": "ok",
+      "gevonden": 1,
+      "gevondenUrl": "https://annadegraaff.nl/huur/",
+      "nulRondes": 0,
+      "basis": true,
+      "sinds": 1,
+      "methode": "automatisch"
     },
     "annasmakelaardij.nl": {
       "paginas": {},
@@ -141020,7 +141077,7 @@
       "host": "annenvastgoed.nl",
       "kans": {
         "url": "https://www.annenvastgoed.nl/te-huur",
-        "gezien": 1798532787409
+        "gezien": 1798574588555
       },
       "merk": {
         "p": 3,
@@ -141163,7 +141220,7 @@
       "host": "ansbogers.nl",
       "kans": {
         "url": "http://ansbogers.nl/woningaanbod/huur",
-        "gezien": 1798532794815
+        "gezien": 1798574587946
       },
       "merk": {
         "p": 6,
@@ -141184,7 +141241,7 @@
       "host": "ansdewijnwoningen.nl",
       "kans": {
         "url": "https://www.ansdewijnwoningen.nl/diensten/verhuur/",
-        "gezien": 1798532866656
+        "gezien": 1798574620080
       },
       "merk": {
         "p": 3,
@@ -141443,7 +141500,7 @@
       "host": "apcvastgoed.nl",
       "kans": {
         "url": "https://www.apcvastgoed.nl/woningaanbod/huur",
-        "gezien": 1798532797975
+        "gezien": 1798574588109
       },
       "merk": {
         "p": 6,
@@ -141553,7 +141610,7 @@
       "host": "apollomakelaardij.nl",
       "kans": {
         "url": "https://www.apollomakelaardij.nl/woningaanbod/huur",
-        "gezien": 1798532802121
+        "gezien": 1798574588610
       },
       "merk": {
         "p": 5,
@@ -141765,7 +141822,7 @@
       "host": "appartementhuren.nl",
       "kans": {
         "url": "https://www.appartementhuren.nl/goedkope-huurwoningen/",
-        "gezien": 1798532810850
+        "gezien": 1798574591892
       },
       "merk": {
         "p": 6,
@@ -141805,7 +141862,7 @@
       "host": "appletreemakelaardij.nl",
       "kans": {
         "url": "https://www.appletreemakelaardij.nl/verhuurmakelaar-oud-beijerland/",
-        "gezien": 1798532807215
+        "gezien": 1798574588797
       },
       "merk": {
         "p": 3,
@@ -141880,7 +141937,7 @@
       "host": "aquariusverhuur.nl",
       "kans": {
         "url": "https://www.aquariusverhuur.nl/verhuurder",
-        "gezien": 1798532803606
+        "gezien": 1798574588059
       },
       "merk": {
         "p": 3,
@@ -141922,7 +141979,7 @@
       "host": "aquina.com",
       "kans": {
         "url": "https://www.aquina.com/aanbod/woningaanbod/huur/",
-        "gezien": 1798532879744
+        "gezien": 1798574622151
       },
       "merk": {
         "p": 3,
@@ -141979,7 +142036,7 @@
       "host": "arbeidershuisvesting.nl",
       "kans": {
         "url": "https://www.arbeidershuisvesting.nl/huurwoning-aanbod/",
-        "gezien": 1798532805853
+        "gezien": 1798574588729
       },
       "merk": {
         "p": 6,
@@ -142141,7 +142198,7 @@
       "host": "arcam.nl",
       "kans": {
         "url": "https://arcam.nl/bezoek/verhuur/",
-        "gezien": 1798532842044
+        "gezien": 1798574593880
       },
       "merk": {
         "p": 2,
@@ -142190,7 +142247,7 @@
       "host": "archia.nl",
       "kans": {
         "url": "https://archia.nl/portfolio-items/zonnepanelen-op-sociale-huurwoningen-de-alliantie/",
-        "gezien": 1798532806959
+        "gezien": 1798574590496
       },
       "merk": {
         "p": 2,
@@ -142370,7 +142427,7 @@
       "host": "areca-projecten.nl",
       "kans": {
         "url": "https://www.areca-projecten.nl/huizen-te-huur-overijssel/",
-        "gezien": 1798532808603
+        "gezien": 1798574591518
       },
       "merk": {
         "p": 2,
@@ -142454,7 +142511,7 @@
       "host": "ares-groep.nl",
       "kans": {
         "url": "https://ares-groep.nl/direct-home-rentals/",
-        "gezien": 1798532800452
+        "gezien": 1798574587738
       },
       "merk": {
         "p": 2,
@@ -142493,7 +142550,7 @@
       "host": "areyoubeinghoused.nl",
       "kans": {
         "url": "https://www.areyoubeinghoused.nl/rentals/",
-        "gezien": 1798532930869
+        "gezien": 1798574602207
       },
       "merk": {
         "p": 7,
@@ -142524,7 +142581,7 @@
       "host": "arhouse.nl",
       "kans": {
         "url": "https://www.arhouse.nl/huurwoning-hellevoetsluis",
-        "gezien": 1798532804916
+        "gezien": 1798574588009
       },
       "merk": {
         "p": 2,
@@ -142677,7 +142734,7 @@
       "host": "armt.nl",
       "kans": {
         "url": "https://armt.nl/woningaanbod/huur",
-        "gezien": 1798532823264
+        "gezien": 1798574588909
       },
       "merk": {
         "p": 6,
@@ -142734,7 +142791,7 @@
       "host": "arnouddejongmakelaardij.nl",
       "kans": {
         "url": "https://arnouddejongmakelaardij.nl/aanbod/woningen/huur",
-        "gezien": 1798532829833
+        "gezien": 1798574589801
       },
       "merk": {
         "p": 3,
@@ -142845,7 +142902,7 @@
       "host": "arthurarmstrong.nl",
       "kans": {
         "url": "https://arthurarmstrong.nl/woningaanbod/huur",
-        "gezien": 1798532832231
+        "gezien": 1798574589929
       },
       "merk": {
         "p": 6,
@@ -143024,7 +143081,7 @@
       "host": "aspektmakelaars.nl",
       "kans": {
         "url": "https://www.aspektmakelaars.nl/dienst/verhuur/",
-        "gezien": 1798532866317
+        "gezien": 1798574592871
       },
       "merk": {
         "p": 3,
@@ -143046,7 +143103,7 @@
       "host": "asre.nl",
       "kans": {
         "url": "https://asre.nl/opleiding/huurrecht-bij-vastgoed/",
-        "gezien": 1798532870423
+        "gezien": 1798574592302
       },
       "merk": {
         "p": 5,
@@ -143087,7 +143144,7 @@
       "host": "asrvastgoedprojecten.nl",
       "kans": {
         "url": "http://www.asrvastgoedprojecten.nl/woningaanbod/huur",
-        "gezien": 1798532832852
+        "gezien": 1798574589593
       },
       "merk": {
         "p": 6,
@@ -143223,7 +143280,7 @@
       "host": "ateliermade.nl",
       "kans": {
         "url": "https://www.ateliermade.nl/woningaanbod/huur",
-        "gezien": 1798532833917
+        "gezien": 1798574589982
       },
       "merk": {
         "p": 6,
@@ -143266,7 +143323,7 @@
       "host": "athome-makelaardij.nl",
       "kans": {
         "url": "https://www.athome-makelaardij.nl/woningaanbod/huur",
-        "gezien": 1798532833392
+        "gezien": 1798574590246
       },
       "merk": {
         "p": 4,
@@ -143415,7 +143472,7 @@
       "host": "atrealestate.nl",
       "kans": {
         "url": "https://atrealestate.nl/vastgoed-verhuur/",
-        "gezien": 1798532849957
+        "gezien": 1798574590601
       },
       "merk": {
         "p": 3,
@@ -143500,7 +143557,7 @@
       "host": "atsma.nl",
       "kans": {
         "url": "https://atsma.nl/te-huur/",
-        "gezien": 1798532840500
+        "gezien": 1798574590806
       },
       "merk": {
         "p": 5,
@@ -143549,7 +143606,7 @@
       "host": "atthepark.nl",
       "kans": {
         "url": "https://www.atthepark.nl/woningaanbod/huur",
-        "gezien": 1798532839299
+        "gezien": 1798574590244
       },
       "merk": {
         "p": 6,
@@ -143665,7 +143722,7 @@
       "host": "aureum.nl",
       "kans": {
         "url": "https://aureum.nl/private-huurmarkt-in-kleinere-steden-staat-steeds-verder-onder-druk/",
-        "gezien": 1798532867286
+        "gezien": 1798574591749
       },
       "merk": {
         "p": 4,
@@ -143882,7 +143939,7 @@
       "host": "avlrealestate.nl",
       "kans": {
         "url": "https://www.avlrealestate.nl/aanbod/woningaanbod/huur",
-        "gezien": 1798532853173
+        "gezien": 1798574590062
       },
       "merk": {
         "p": 2,
@@ -143942,7 +143999,7 @@
       "host": "avtmakelaars.nl",
       "kans": {
         "url": "https://www.avtmakelaars.nl/verhuur/",
-        "gezien": 1798532867460
+        "gezien": 1798574592061
       },
       "merk": {
         "p": 3,
@@ -143964,7 +144021,7 @@
       "host": "avvvastgoed.nl",
       "kans": {
         "url": "https://avvvastgoed.nl/verhuur/",
-        "gezien": 1798532898858
+        "gezien": 1798574594697
       },
       "merk": {
         "p": 7,
@@ -143994,7 +144051,7 @@
       "host": "avvvastgoed.nl",
       "kans": {
         "url": "https://avvvastgoed.nl/verhuur/",
-        "gezien": 1798532895979
+        "gezien": 1798574594478
       },
       "merk": {
         "p": 7,
@@ -144034,7 +144091,7 @@
       "host": "aw-horecamakelaars.nl",
       "kans": {
         "url": "https://www.aw-horecamakelaars.nl/status/te-koop-of-te-huur/",
-        "gezien": 1798532860158
+        "gezien": 1798574592419
       },
       "merk": {
         "p": 7,
@@ -144196,7 +144253,7 @@
       "host": "azurliving.com",
       "kans": {
         "url": "https://www.azurliving.com/nl/spanje-ibiza-cala-llonga-sfeervolle-en-interessant-geprijsde-villa-met-verhuurlicentie-prive-zwembad-en-zeezicht-dichtbij-het-strand",
-        "gezien": 1798532872485
+        "gezien": 1798574592474
       },
       "merk": {
         "p": 5,
@@ -144235,7 +144292,7 @@
       "host": "b-concrete.nl",
       "kans": {
         "url": "https://www.b-concrete.nl/te-huur/",
-        "gezien": 1798532859099
+        "gezien": 1798574591976
       },
       "merk": {
         "p": 2,
@@ -144418,7 +144475,7 @@
       "host": "baarslagmakelaardij.nl",
       "kans": {
         "url": "https://www.baarslagmakelaardij.nl/nl/woningaanbod/huur",
-        "gezien": 1798532870200
+        "gezien": 1798574592563
       },
       "merk": {
         "p": 5,
@@ -144495,7 +144552,7 @@
       "host": "bablomarbella.com",
       "kans": {
         "url": "https://bablomarbella.com/huurwoningen",
-        "gezien": 1798532874731
+        "gezien": 1798574594224
       },
       "merk": {
         "p": 6,
@@ -144559,7 +144616,7 @@
       "host": "backer-eggen.nl",
       "kans": {
         "url": "https://backer-eggen.nl/stoelverhuur/",
-        "gezien": 1798532896596
+        "gezien": 1798574598175
       },
       "merk": {
         "p": 2,
@@ -144677,7 +144734,7 @@
       "host": "bagrovastgoed.nl",
       "kans": {
         "url": "https://bagrovastgoed.nl/huurwoningen/",
-        "gezien": 1798532913566
+        "gezien": 1798574595763
       },
       "merk": {
         "p": 8,
@@ -144710,7 +144767,7 @@
       "host": "bakendorpvastgoedbeheer.nl",
       "kans": {
         "url": "https://bakendorpvastgoedbeheer.nl/te-huur/",
-        "gezien": 1798532872709
+        "gezien": 1798574592266
       },
       "merk": {
         "p": 4,
@@ -144776,7 +144833,7 @@
       "host": "bakker-bakker.nl",
       "kans": {
         "url": "https://www.bakker-bakker.nl/aanbod/huurwoningen",
-        "gezien": 1798532895632
+        "gezien": 1798574594203
       },
       "merk": {
         "p": 3,
@@ -144798,7 +144855,7 @@
       "host": "bakkerhuuradvies.nl",
       "kans": {
         "url": "http://www.bakkerhuuradvies.nl/woningaanbod/huur",
-        "gezien": 1798532876072
+        "gezien": 1798574592865
       },
       "merk": {
         "p": 6,
@@ -144859,7 +144916,7 @@
       "host": "bakkervastgoeddordrecht.nl",
       "kans": {
         "url": "https://www.bakkervastgoeddordrecht.nl/aanbod/woningaanbod/huur",
-        "gezien": 1798532875734
+        "gezien": 1798574592122
       },
       "merk": {
         "p": 4,
@@ -145059,7 +145116,7 @@
       "host": "balmmakelaardij.nl",
       "kans": {
         "url": "http://www.balmmakelaardij.nl/huur",
-        "gezien": 1798532872545
+        "gezien": 1798574592341
       },
       "merk": {
         "p": 3,
@@ -145228,7 +145285,7 @@
       "host": "barbarameursmakelaardij.nl",
       "kans": {
         "url": "https://www.barbarameursmakelaardij.nl/aanbod/woningaanbod/huur/",
-        "gezien": 1798532949609
+        "gezien": 1798574624866
       },
       "merk": {
         "p": 3,
@@ -145443,7 +145500,7 @@
       "host": "basenernstmakelaars.nl",
       "kans": {
         "url": "https://www.basenernstmakelaars.nl/verhuur/",
-        "gezien": 1798532873714
+        "gezien": 1798574592455
       },
       "merk": {
         "p": 3,
@@ -145492,7 +145549,7 @@
       "host": "basretail.nl",
       "kans": {
         "url": "https://www.basretail.nl/aan-en-verhuur",
-        "gezien": 1798532887925
+        "gezien": 1798574593718
       },
       "merk": {
         "p": 5,
@@ -145593,7 +145650,7 @@
       "host": "baston.nl",
       "kans": {
         "url": "https://www.baston.nl/ik-huur",
-        "gezien": 1798532893359
+        "gezien": 1798574594289
       },
       "merk": {
         "p": 4,
@@ -145784,7 +145841,7 @@
       "host": "bbindezorg.nl",
       "kans": {
         "url": "https://bbindezorg.nl/huurwoningen",
-        "gezien": 1798532891510
+        "gezien": 1798574593327
       },
       "merk": {
         "p": 4,
@@ -145879,7 +145936,7 @@
       "host": "bcmontfoort.nl",
       "kans": {
         "url": "https://www.bcmontfoort.nl/huurders.php",
-        "gezien": 1798532989815
+        "gezien": 1798574606011
       },
       "merk": {
         "p": 3,
@@ -145956,7 +146013,7 @@
       "host": "bddgroup.nl",
       "kans": {
         "url": "https://www.bddgroup.nl/huurders/",
-        "gezien": 1798532892320
+        "gezien": 1798574593508
       },
       "merk": {
         "p": 2,
@@ -146144,7 +146201,7 @@
       "host": "beauvastgoed.nl",
       "kans": {
         "url": "https://www.beauvastgoed.nl/ik-ben-huurder/",
-        "gezien": 1798532905513
+        "gezien": 1798574595908
       },
       "merk": {
         "p": 7,
@@ -146201,7 +146258,7 @@
       "host": "beckerrealestate.nl",
       "kans": {
         "url": "https://beckerrealestate.nl/aanhuur-en-heronderhandeling/",
-        "gezien": 1798532912533
+        "gezien": 1798574594917
       },
       "merk": {
         "p": 5,
@@ -146286,7 +146343,7 @@
       "host": "bedrijfshuuradviescentrum.nl",
       "kans": {
         "url": "https://www.bedrijfshuuradviescentrum.nl/huurherzieningen/",
-        "gezien": 1798532906990
+        "gezien": 1798574594768
       },
       "merk": {
         "p": 5,
@@ -146307,7 +146364,7 @@
       "host": "bedrijfslocatie.nl",
       "kans": {
         "url": "https://www.bedrijfslocatie.nl/aanhuur/",
-        "gezien": 1798532920434
+        "gezien": 1798574598993
       },
       "merk": {
         "p": 4,
@@ -146652,7 +146709,7 @@
       "host": "bedrijvencentrumvanlinge.nl",
       "kans": {
         "url": "https://www.bedrijvencentrumvanlinge.nl/te-huur",
-        "gezien": 1798532903252
+        "gezien": 1798574594634
       },
       "merk": {
         "p": 4,
@@ -146726,7 +146783,7 @@
       "host": "bedrijvenparkmb.nl",
       "kans": {
         "url": "https://bedrijvenparkmb.nl/status/verhuurd/",
-        "gezien": 1798532996893
+        "gezien": 1798574606979
       },
       "merk": {
         "p": 4,
@@ -147213,7 +147270,7 @@
       "host": "beleefwonen.nl",
       "kans": {
         "url": "https://beleefwonen.nl/aanbod/woningaanbod/huur/",
-        "gezien": 1798532958558
+        "gezien": 1798574597347
       },
       "merk": {
         "p": 3,
@@ -147423,7 +147480,7 @@
       "host": "beneluxwonen.nl",
       "kans": {
         "url": "http://beneluxwonen.nl/ik-huur/",
-        "gezien": 1798532931434
+        "gezien": 1798574598201
       },
       "merk": {
         "p": 3,
@@ -147445,7 +147502,7 @@
       "host": "beninkmakelaardij.nl",
       "kans": {
         "url": "https://www.beninkmakelaardij.nl/huurwoningen",
-        "gezien": 1798532912836
+        "gezien": 1798574594904
       },
       "merk": {
         "p": 4,
@@ -147635,7 +147692,7 @@
       "host": "bentumvastgoed.nl",
       "kans": {
         "url": "https://www.bentumvastgoed.nl/huur-en-verhuur/",
-        "gezien": 1798532933734
+        "gezien": 1798574595752
       },
       "merk": {
         "p": 3,
@@ -147728,7 +147785,7 @@
       "host": "berendsenverhuurbemiddeling.nl",
       "kans": {
         "url": "https://www.berendsenverhuurbemiddeling.nl/verhuur-rental/",
-        "gezien": 1798532923061
+        "gezien": 1798574597534
       },
       "merk": {
         "p": 2,
@@ -147749,7 +147806,7 @@
       "host": "berendsnaafs.nl",
       "kans": {
         "url": "https://www.berendsnaafs.nl/aanbod/woningaanbod/huur/",
-        "gezien": 1798533000724
+        "gezien": 1798574628604
       },
       "merk": {
         "p": 3,
@@ -147787,7 +147844,7 @@
       "host": "berfloborgh.nl",
       "kans": {
         "url": "http://www.berfloborgh.nl/woningaanbod/huur",
-        "gezien": 1798532930782
+        "gezien": 1798574595026
       },
       "merk": {
         "p": 6,
@@ -147911,7 +147968,7 @@
       "host": "bergopwaarts.nl",
       "kans": {
         "url": "https://www.bergopwaarts.nl/ik-huur",
-        "gezien": 1798532936994
+        "gezien": 1798574597227
       },
       "merk": {
         "p": 3,
@@ -148107,7 +148164,7 @@
       "host": "bertbeukemamakelaardij.nl",
       "kans": {
         "url": "https://www.bertbeukemamakelaardij.nl/woningaanbod/huur",
-        "gezien": 1798532936825
+        "gezien": 1798574595517
       },
       "merk": {
         "p": 3,
@@ -148180,7 +148237,7 @@
       "host": "best-housing.nl",
       "kans": {
         "url": "https://best-housing.nl/huurwoningen/",
-        "gezien": 1798532979232
+        "gezien": 1798574597941
       },
       "merk": {
         "p": 3,
@@ -148241,7 +148298,7 @@
       "host": "bestbuymakelaars.nl",
       "kans": {
         "url": "https://bestbuymakelaars.nl/woningaanbod/huur",
-        "gezien": 1798532943423
+        "gezien": 1798574595794
       },
       "merk": {
         "p": 4,
@@ -148315,7 +148372,7 @@
       "host": "bestendigvastgoed.nl",
       "kans": {
         "url": "https://bestendigvastgoed.nl/puntentelling-huurwoning/",
-        "gezien": 1798532929320
+        "gezien": 1798574595685
       },
       "merk": {
         "p": 3,
@@ -148529,7 +148586,7 @@
       "host": "bettings.nl",
       "kans": {
         "url": "https://www.bettings.nl/huuraanbod/",
-        "gezien": 1798532948708
+        "gezien": 1798574597433
       },
       "merk": {
         "p": 5,
@@ -148726,7 +148783,7 @@
       "host": "bewonersraad-amstelveen.nl",
       "kans": {
         "url": "https://bewonersraad-amstelveen.nl/uitleg-servicekosten-op-de-huurspecificatie-eigen-haard/",
-        "gezien": 1798532963792
+        "gezien": 1798574597232
       },
       "merk": {
         "p": 2,
@@ -148748,7 +148805,7 @@
       "host": "bewustonderhoudswerken.nl",
       "kans": {
         "url": "https://bewustonderhoudswerken.nl/woningaanbod/huur",
-        "gezien": 1798533020069
+        "gezien": 1798574609696
       },
       "merk": {
         "p": 6,
@@ -148842,7 +148899,7 @@
       "host": "bfmakelaar.nl",
       "kans": {
         "url": "https://www.bfmakelaar.nl/nl/aanbod/huurwoningen",
-        "gezien": 1798532952622
+        "gezien": 1798574596737
       },
       "merk": {
         "p": 3,
@@ -148994,7 +149051,7 @@
       "host": "bibitor.nl",
       "kans": {
         "url": "https://bibitor.nl/te-huur/",
-        "gezien": 1798532960725
+        "gezien": 1798574602581
       },
       "merk": {
         "p": 5,
@@ -149070,7 +149127,7 @@
       "host": "welkombijdaan.nl",
       "kans": {
         "url": "https://www.welkombijdaan.nl/huur/",
-        "gezien": 1798532975170
+        "gezien": 1798574600559
       },
       "merk": {
         "p": 3,
@@ -149092,7 +149149,7 @@
       "host": "biedboek.nl",
       "kans": {
         "url": "https://www.biedboek.nl/woningaanbod/huur",
-        "gezien": 1798532962820
+        "gezien": 1798574596889
       },
       "merk": {
         "p": 6,
@@ -149174,7 +149231,7 @@
       "host": "biermansmakelaardij.nl",
       "kans": {
         "url": "https://www.biermansmakelaardij.nl/woningaanbod/huur",
-        "gezien": 1798532954429
+        "gezien": 1798574596719
       },
       "merk": {
         "p": 4,
@@ -149249,7 +149306,7 @@
       "host": "bighelaardij.nl",
       "kans": {
         "url": "https://www.bighelaardij.nl/aanbod/huur",
-        "gezien": 1798532954691
+        "gezien": 1798574597030
       },
       "merk": {
         "p": 3,
@@ -149384,7 +149441,7 @@
       "host": "bijboschmakelaars.nl",
       "kans": {
         "url": "https://bijboschmakelaars.nl/object/willem-barentszweg-hilversum-h106480002/",
-        "gezien": 1798532987458
+        "gezien": 1798574598859
       },
       "merk": {
         "p": 5,
@@ -149480,7 +149537,7 @@
       "host": "bijdianamakelaardij.nl",
       "kans": {
         "url": "https://bijdianamakelaardij.nl/woningaanbod/huur",
-        "gezien": 1798532971379
+        "gezien": 1798574597687
       },
       "merk": {
         "p": 2,
@@ -149529,7 +149586,7 @@
       "host": "livingrealestate.nl",
       "kans": {
         "url": "https://livingrealestate.nl/aanbod/huur/",
-        "gezien": 1798532990341
+        "gezien": 1798574598137
       },
       "merk": {
         "p": 3,
@@ -149580,7 +149637,7 @@
       "host": "bijviavesta.nl",
       "kans": {
         "url": "https://www.bijviavesta.nl/aanbod/huurwoningen",
-        "gezien": 1798532991133
+        "gezien": 1798574599057
       },
       "merk": {
         "p": 2,
@@ -149654,7 +149711,7 @@
       "host": "bildit.nl",
       "kans": {
         "url": "https://www.bildit.nl/woningaanbod/huur",
-        "gezien": 1798532970039
+        "gezien": 1798574597528
       },
       "merk": {
         "p": 6,
@@ -150025,7 +150082,7 @@
       "host": "bk-makelaars.nl",
       "kans": {
         "url": "https://www.bk-makelaars.nl/huuraanbod/",
-        "gezien": 1798532997451
+        "gezien": 1798574599048
       },
       "merk": {
         "p": 2,
@@ -150288,7 +150345,7 @@
       "host": "blauwman.nl",
       "kans": {
         "url": "https://www.blauwman.nl/aanhuur-aankoop/",
-        "gezien": 1798532984985
+        "gezien": 1798574598131
       },
       "merk": {
         "p": 2,
@@ -150423,7 +150480,7 @@
       "host": "blijdorpmakelaardij.nl",
       "kans": {
         "url": "https://www.blijdorpmakelaardij.nl/woningaanbod/huur",
-        "gezien": 1798532985447
+        "gezien": 1798574598052
       },
       "merk": {
         "p": 2,
@@ -150490,7 +150547,7 @@
       "host": "blikmakelaars.nl",
       "kans": {
         "url": "https://blikmakelaars.nl/huurwoningen-borne/",
-        "gezien": 1798532998752
+        "gezien": 1798574600544
       },
       "merk": {
         "p": 2,
@@ -150653,7 +150710,7 @@
       "host": "abwonen.nl",
       "kans": {
         "url": "https://abwonen.nl/aanbod/huur/",
-        "gezien": 1798532989812
+        "gezien": 1798574597542
       },
       "merk": {
         "p": 5,
@@ -150728,7 +150785,7 @@
       "host": "blok8.nl",
       "kans": {
         "url": "https://blok8.nl/appartementen/dwarsboerderij-met-schuurwoning-landgoed-de-grift/",
-        "gezien": 1798533030591
+        "gezien": 1798574608876
       },
       "merk": {
         "p": 6,
@@ -150940,7 +150997,7 @@
       "host": "blue-house.nl",
       "kans": {
         "url": "https://www.blue-house.nl/huurwoningen",
-        "gezien": 1798533000211
+        "gezien": 1798574599370
       },
       "merk": {
         "p": 4,
@@ -150997,7 +151054,7 @@
       "host": "bluecity.nl",
       "kans": {
         "url": "https://www.bluecity.nl/woningaanbod/huur",
-        "gezien": 1798533003634
+        "gezien": 1798574600837
       },
       "merk": {
         "p": 6,
@@ -151019,7 +151076,7 @@
       "host": "bluespots.nl",
       "kans": {
         "url": "https://bluespots.nl/verhuur-woonruimte/",
-        "gezien": 1798533022878
+        "gezien": 1798574604152
       },
       "merk": {
         "p": 3,
@@ -151077,7 +151134,7 @@
       "host": "bmak.nl",
       "kans": {
         "url": "https://www.bmak.nl/diensten/aankoop-en-aanhuur/",
-        "gezien": 1798533063587
+        "gezien": 1798574604274
       },
       "merk": {
         "p": 3,
@@ -151206,7 +151263,7 @@
       "host": "bnmakelaar.nl",
       "kans": {
         "url": "https://bnmakelaar.nl/property/torentrans-138-middelburg/",
-        "gezien": 1798533015733
+        "gezien": 1798574601350
       },
       "merk": {
         "p": 3,
@@ -151264,7 +151321,7 @@
       "host": "bnvlmakelaars.nl",
       "kans": {
         "url": "https://bnvlmakelaars.nl/verhuur/",
-        "gezien": 1798533015167
+        "gezien": 1798574602325
       },
       "merk": {
         "p": 2,
@@ -151376,7 +151433,7 @@
       "host": "bodeker-udema.nl",
       "kans": {
         "url": "https://www.bodeker-udema.nl/aanbod/woningaanbod/huur/",
-        "gezien": 1798533082482
+        "gezien": 1798574708255
       },
       "merk": {
         "p": 3,
@@ -151514,7 +151571,7 @@
       "host": "boekweitvastgoedbeheer.nl",
       "kans": {
         "url": "https://www.boekweitvastgoedbeheer.nl/u-bent-huurder/",
-        "gezien": 1798533066324
+        "gezien": 1798574604976
       },
       "merk": {
         "p": 3,
@@ -151563,7 +151620,7 @@
       "host": "boer-gouda.nl",
       "kans": {
         "url": "https://www.boer-gouda.nl/aanbod/huurwoningen",
-        "gezien": 1798533008237
+        "gezien": 1798574601256
       },
       "merk": {
         "p": 5,
@@ -151593,7 +151650,7 @@
       "host": "boerbv.nl",
       "kans": {
         "url": "https://boerbv.nl/woningen/huur/",
-        "gezien": 1798533029164
+        "gezien": 1798574601697
       },
       "merk": {
         "p": 4,
@@ -151682,7 +151739,7 @@
       "host": "mijnheermakelaars.nl",
       "kans": {
         "url": "https://mijnheermakelaars.nl/diensten/verhuurmakelaar/",
-        "gezien": 1798533054603
+        "gezien": 1798574607045
       },
       "merk": {
         "p": 5,
@@ -151704,7 +151761,7 @@
       "host": "boervastgoedgroep.nl",
       "kans": {
         "url": "https://www.boervastgoedgroep.nl/verhuurd",
-        "gezien": 1798533014803
+        "gezien": 1798574599760
       },
       "merk": {
         "p": 2,
@@ -151753,7 +151810,7 @@
       "host": "bogmakelaardijwestland.nl",
       "kans": {
         "url": "https://www.bogmakelaardijwestland.nl/30-84fe/verhuur",
-        "gezien": 1798533020585
+        "gezien": 1798574601089
       },
       "merk": {
         "p": 5,
@@ -152063,7 +152120,7 @@
       "host": "bongers-lemmers.nl",
       "kans": {
         "url": "https://www.bongers-lemmers.nl/verhuur-begeleiding/",
-        "gezien": 1798533094742
+        "gezien": 1798574708247
       },
       "merk": {
         "p": 3,
@@ -152083,7 +152140,7 @@
       "host": "bongroep.nl",
       "kans": {
         "url": "https://bongroep.nl/category/te-koop-te-huur/",
-        "gezien": 1798533012942
+        "gezien": 1798574600753
       },
       "merk": {
         "p": 2,
@@ -152105,7 +152162,7 @@
       "host": "bonheur-badhoevedorp.nl",
       "kans": {
         "url": "http://www.bonheur-badhoevedorp.nl/woningaanbod/huur",
-        "gezien": 1798533021690
+        "gezien": 1798574600654
       },
       "merk": {
         "p": 6,
@@ -152307,7 +152364,7 @@
       "host": "boon-heuvelland.nl",
       "kans": {
         "url": "https://boon-heuvelland.nl/ons-aanbod/verhuurd/",
-        "gezien": 1798533050138
+        "gezien": 1798574603517
       },
       "merk": {
         "p": 7,
@@ -152372,7 +152429,7 @@
       "host": "boonstra.nl",
       "kans": {
         "url": "https://www.boonstra.nl/huur/",
-        "gezien": 1798533047759
+        "gezien": 1798574601963
       },
       "merk": {
         "p": 3,
@@ -152456,7 +152513,7 @@
       "host": "borgdonck.nl",
       "kans": {
         "url": "https://www.borgdonck.nl/aanbod-huurwoningen/",
-        "gezien": 1798533050784
+        "gezien": 1798574603823
       },
       "merk": {
         "p": 8,
@@ -152544,7 +152601,7 @@
       "host": "borghhoeve.nl",
       "kans": {
         "url": "https://www.borghhoeve.nl/woningaanbod/huur",
-        "gezien": 1798533025904
+        "gezien": 1798574600987
       },
       "merk": {
         "p": 6,
@@ -152565,7 +152622,7 @@
       "host": "borghouts.nl",
       "kans": {
         "url": "https://www.borghouts.nl/dienst/verhuur/",
-        "gezien": 1798533076064
+        "gezien": 1798574604166
       },
       "merk": {
         "p": 3,
@@ -152782,7 +152839,7 @@
       "host": "bosmakelaardij.nu",
       "kans": {
         "url": "https://bosmakelaardij.nu/woningaanbod/huur",
-        "gezien": 1798533054876
+        "gezien": 1798574604171
       },
       "merk": {
         "p": 2,
@@ -152805,7 +152862,7 @@
       "host": "bosmakelaars.nl",
       "kans": {
         "url": "https://www.bosmakelaars.nl/tags/verhuur",
-        "gezien": 1798533028468
+        "gezien": 1798574601069
       },
       "merk": {
         "p": 3,
@@ -152858,7 +152915,7 @@
       "host": "bosmanreijn.nl",
       "kans": {
         "url": "https://www.bosmanreijn.nl/nl/woningaanbod/huur?salesRentals=rentals",
-        "gezien": 1798533038668
+        "gezien": 1798574601949
       },
       "merk": {
         "p": 6,
@@ -152923,7 +152980,7 @@
       "host": "bosrijck.nl",
       "kans": {
         "url": "https://bosrijck.nl/aanbod/huur/?orderby=sale_status:asc",
-        "gezien": 1798533046113
+        "gezien": 1798574602955
       },
       "merk": {
         "p": 3,
@@ -152947,7 +153004,7 @@
       "host": "bosschen.nl",
       "kans": {
         "url": "https://bosschen.nl/woningaanbod/huur",
-        "gezien": 1798533048106
+        "gezien": 1798574602183
       },
       "merk": {
         "p": 6,
@@ -152986,7 +153043,7 @@
       "host": "bossmakelaardij.nl",
       "kans": {
         "url": "https://www.bossmakelaardij.nl/woningaanbod/huur",
-        "gezien": 1798533040570
+        "gezien": 1798574601378
       },
       "merk": {
         "p": 6,
@@ -153161,7 +153218,7 @@
       "host": "boumy.com",
       "kans": {
         "url": "http://boumy.com/woningaanbod/huur",
-        "gezien": 1798533054778
+        "gezien": 1798574603158
       },
       "merk": {
         "p": 6,
@@ -153451,7 +153508,7 @@
       "host": "avvvastgoed.nl",
       "kans": {
         "url": "https://avvvastgoed.nl/verhuur/",
-        "gezien": 1798533085399
+        "gezien": 1798574602574
       },
       "merk": {
         "p": 7,
@@ -153473,7 +153530,7 @@
       "host": "bouwkostenturenhout.nl",
       "kans": {
         "url": "https://www.bouwkostenturenhout.nl/woningaanbod/huur",
-        "gezien": 1798533057493
+        "gezien": 1798574604553
       },
       "merk": {
         "p": 6,
@@ -153495,7 +153552,7 @@
       "host": "bouwmeestervastgoed.nl",
       "kans": {
         "url": "https://www.bouwmeestervastgoed.nl/wat-we-doen/verhuur/",
-        "gezien": 1798533064665
+        "gezien": 1798574604637
       },
       "merk": {
         "p": 2,
@@ -153981,7 +154038,7 @@
       "host": "brainbay.nl",
       "kans": {
         "url": "https://brainbay.nl/producten/referentie-objecten/",
-        "gezien": 1798533082286
+        "gezien": 1798574607590
       },
       "merk": {
         "p": 3,
@@ -154140,7 +154197,7 @@
       "host": "bravenboerprojects.nl",
       "kans": {
         "url": "https://www.bravenboerprojects.nl/woningaanbod/huur",
-        "gezien": 1798533102704
+        "gezien": 1798574606320
       },
       "merk": {
         "p": 6,
@@ -154281,7 +154338,7 @@
       "host": "breeman-estate.eu",
       "kans": {
         "url": "https://www.breeman-estate.eu/nl/objects/rent/",
-        "gezien": 1798533076096
+        "gezien": 1798574604702
       },
       "merk": {
         "p": 2,
@@ -154329,7 +154386,7 @@
       "host": "breestate.nl",
       "kans": {
         "url": "https://www.breestate.nl/Huurders.php",
-        "gezien": 1798533082529
+        "gezien": 1798574604823
       },
       "merk": {
         "p": 2,
@@ -154367,7 +154424,7 @@
       "host": "bregmanwonen.nl",
       "kans": {
         "url": "https://bregmanwonen.nl/woningaanbod-koop-en-huur/",
-        "gezien": 1798533101150
+        "gezien": 1798574605463
       },
       "merk": {
         "p": 2,
@@ -154672,7 +154729,7 @@
       "host": "bricmakelaardij.nl",
       "kans": {
         "url": "https://www.bricmakelaardij.nl/34-51bf/verhuur",
-        "gezien": 1798533093126
+        "gezien": 1798574605141
       },
       "merk": {
         "p": 7,
@@ -154777,7 +154834,7 @@
       "host": "bright-apartments.com",
       "kans": {
         "url": "https://bright-apartments.com/huurprijs-indicatie/",
-        "gezien": 1798533094001
+        "gezien": 1798574604961
       },
       "merk": {
         "p": 4,
@@ -155150,7 +155207,7 @@
       "host": "broekman-calis.nl",
       "kans": {
         "url": "https://www.broekman-calis.nl/huurwoningen",
-        "gezien": 1798533084314
+        "gezien": 1798574604845
       },
       "merk": {
         "p": 5,
@@ -155221,7 +155278,7 @@
       "host": "brommakelaardij.nl",
       "kans": {
         "url": "https://www.brommakelaardij.nl/aanbod/woningaanbod/huur/",
-        "gezien": 1798533173233
+        "gezien": 1798574708425
       },
       "merk": {
         "p": 3,
@@ -155297,7 +155354,7 @@
       "host": "brookland.nl",
       "kans": {
         "url": "https://www.brookland.nl/huuraanbod/woningen",
-        "gezien": 1798533135813
+        "gezien": 1798574606255
       },
       "merk": {
         "p": 6,
@@ -155346,7 +155403,7 @@
       "host": "brouwerhuys.nl",
       "kans": {
         "url": "https://www.brouwerhuys.nl/verhuur/",
-        "gezien": 1798533100605
+        "gezien": 1798574605937
       },
       "merk": {
         "p": 3,
@@ -155388,7 +155445,7 @@
       "host": "brouwermakelaars.nl",
       "kans": {
         "url": "https://www.brouwermakelaars.nl/huurwoningen",
-        "gezien": 1798533092070
+        "gezien": 1798574605112
       },
       "merk": {
         "p": 3,
@@ -155574,7 +155631,7 @@
       "host": "bruiningdereus.nl",
       "kans": {
         "url": "https://www.bruiningdereus.nl/aanbod/huur/",
-        "gezien": 1798533168210
+        "gezien": 1798574607597
       },
       "merk": {
         "p": 4,
@@ -155724,7 +155781,7 @@
       "host": "brussevastgoed.com",
       "kans": {
         "url": "https://www.brussevastgoed.com/huurwoningen",
-        "gezien": 1798533172538
+        "gezien": 1798574608488
       },
       "merk": {
         "p": 5,
@@ -155765,7 +155822,7 @@
       "host": "bs-labelenbeheer.nl",
       "kans": {
         "url": "https://bs-labelenbeheer.nl/huurpuntentellingen/",
-        "gezien": 1798533146885
+        "gezien": 1798574606442
       },
       "merk": {
         "p": 2,
@@ -156205,7 +156262,7 @@
       "host": "buitenhof-boschmolenplas.nl",
       "kans": {
         "url": "https://www.buitenhof-boschmolenplas.nl/woningaanbod/huur",
-        "gezien": 1798533135384
+        "gezien": 1798574605688
       },
       "merk": {
         "p": 6,
@@ -156450,7 +156507,7 @@
       "host": "bunkergrotebeer.com",
       "kans": {
         "url": "https://bunkergrotebeer.com/huur",
-        "gezien": 1798533146402
+        "gezien": 1798574605921
       },
       "merk": {
         "p": 2,
@@ -156472,7 +156529,7 @@
       "host": "burbach.nl",
       "kans": {
         "url": "https://burbach.nl/diensten/verhuur",
-        "gezien": 1798533153182
+        "gezien": 1798574606850
       },
       "merk": {
         "p": 5,
@@ -156975,7 +157032,7 @@
       "host": "businesscentertijvoort.nl",
       "kans": {
         "url": "https://businesscentertijvoort.nl/huurders/",
-        "gezien": 1798533194429
+        "gezien": 1798574608744
       },
       "merk": {
         "p": 2,
@@ -157017,7 +157074,7 @@
       "host": "businesscornerarkel.nl",
       "kans": {
         "url": "https://www.businesscornerarkel.nl/huur/",
-        "gezien": 1798533200673
+        "gezien": 1798574610112
       },
       "merk": {
         "p": 2,
@@ -157041,7 +157098,7 @@
       "host": "businessforsale.eu",
       "kans": {
         "url": "https://www.businessforsale.eu/aanbod/woningaanbod/huur",
-        "gezien": 1798533177958
+        "gezien": 1798574607685
       },
       "merk": {
         "p": 2,
@@ -157489,7 +157546,7 @@
       "host": "bvvl.nl",
       "kans": {
         "url": "https://bvvl.nl/diensten/aan-en-verhuur",
-        "gezien": 1798533204973
+        "gezien": 1798574608992
       },
       "merk": {
         "p": 3,
@@ -157897,7 +157954,7 @@
       "host": "callinghe.nl",
       "kans": {
         "url": "https://www.callinghe.nl/woningaanbod/huur",
-        "gezien": 1798533189531
+        "gezien": 1798574607759
       },
       "merk": {
         "p": 6,
@@ -158073,7 +158130,7 @@
       "host": "campagnemakelaardij.nl",
       "kans": {
         "url": "https://www.campagnemakelaardij.nl/huurwoningen/",
-        "gezien": 1798533226655
+        "gezien": 1798574610773
       },
       "merk": {
         "p": 3,
@@ -158130,7 +158187,7 @@
       "host": "campus-vlissingen.nl",
       "kans": {
         "url": "https://www.campus-vlissingen.nl/campus-faciliteiten/huurtoeslag/",
-        "gezien": 1798533217526
+        "gezien": 1798574613086
       },
       "merk": {
         "p": 3,
@@ -158248,7 +158305,7 @@
       "host": "cannenburgerbusinesspark.nl",
       "kans": {
         "url": "https://www.cannenburgerbusinesspark.nl/woningaanbod/huur",
-        "gezien": 1798533201413
+        "gezien": 1798574607977
       },
       "merk": {
         "p": 6,
@@ -158396,7 +158453,7 @@
       "host": "caravanpark.nl",
       "kans": {
         "url": "https://caravanpark.nl/te-huur/",
-        "gezien": 1798533203482
+        "gezien": 1798574608964
       },
       "merk": {
         "p": 5,
@@ -158420,7 +158477,7 @@
       "host": "caravanstalling-elsendorp.nl",
       "kans": {
         "url": "http://caravanstalling-elsendorp.nl/woningaanbod/huur",
-        "gezien": 1798533207141
+        "gezien": 1798574608483
       },
       "merk": {
         "p": 6,
@@ -158476,7 +158533,7 @@
       "host": "careal.nl",
       "kans": {
         "url": "https://www.careal.nl/lp/zorgvastgoed-te-huur",
-        "gezien": 1798533201465
+        "gezien": 1798574608102
       },
       "merk": {
         "p": 6,
@@ -158631,7 +158688,7 @@
       "host": "caromakelaars.nl",
       "kans": {
         "url": "http://www.caromakelaars.nl/woningaanbod/huur",
-        "gezien": 1798533209346
+        "gezien": 1798574608473
       },
       "merk": {
         "p": 6,
@@ -158766,7 +158823,7 @@
       "host": "casahaarlem.nl",
       "kans": {
         "url": "https://www.casahaarlem.nl/p/te-huur-ruime-kamer-in-haarlem-voor-%E2%82%AC600-per-maand",
-        "gezien": 1798533238993
+        "gezien": 1798574611425
       },
       "merk": {
         "p": 7,
@@ -158879,7 +158936,7 @@
       "host": "casaspanje.nl",
       "kans": {
         "url": "https://casaspanje.nl/woningaanbod/huur",
-        "gezien": 1798533209515
+        "gezien": 1798574608331
       },
       "merk": {
         "p": 6,
@@ -158917,7 +158974,7 @@
       "host": "cascaderealestate.eu",
       "kans": {
         "url": "https://www.cascaderealestate.eu/verhuur",
-        "gezien": 1798533207276
+        "gezien": 1798574608177
       },
       "merk": {
         "p": 2,
@@ -159134,7 +159191,7 @@
       "host": "caverabv.nl",
       "kans": {
         "url": "https://www.caverabv.nl/verhuurmanagement/",
-        "gezien": 1798533225768
+        "gezien": 1798574610098
       },
       "merk": {
         "p": 2,
@@ -159258,7 +159315,7 @@
       "host": "cdbmakelaars.nl",
       "kans": {
         "url": "https://www.cdbmakelaars.nl/verhuurmakelaar-haarlem/",
-        "gezien": 1798533235236
+        "gezien": 1798574612047
       },
       "merk": {
         "p": 3,
@@ -159280,7 +159337,7 @@
       "host": "cdmvastgoed.nl",
       "kans": {
         "url": "https://www.cdmvastgoed.nl/te-huur",
-        "gezien": 1798533207307
+        "gezien": 1798574608145
       },
       "merk": {
         "p": 3,
@@ -159531,7 +159588,7 @@
       "host": "centavos.nl",
       "kans": {
         "url": "https://www.centavos.nl/te-huur-list?category=te-huur",
-        "gezien": 1798533225793
+        "gezien": 1798574608894
       },
       "merk": {
         "p": 7,
@@ -159569,7 +159626,7 @@
       "host": "centiss.nl",
       "kans": {
         "url": "https://www.centiss.nl/aanbod/woningaanbod/huur",
-        "gezien": 1798533225878
+        "gezien": 1798574609896
       },
       "merk": {
         "p": 2,
@@ -159802,7 +159859,7 @@
       "host": "chalet-kopen.com",
       "kans": {
         "url": "https://www.chalet-kopen.com/woningaanbod/huur",
-        "gezien": 1798533227973
+        "gezien": 1798574609861
       },
       "merk": {
         "p": 6,
@@ -159859,7 +159916,7 @@
       "host": "challenge-vastgoed.nl",
       "kans": {
         "url": "http://challenge-vastgoed.nl/woningaanbod/huur",
-        "gezien": 1798533230666
+        "gezien": 1798574610944
       },
       "merk": {
         "p": 6,
@@ -159906,7 +159963,7 @@
       "host": "charlottevanbeuningen.nl",
       "kans": {
         "url": "https://www.charlottevanbeuningen.nl/ik-wil-huren/huuraanbod/",
-        "gezien": 1798533238590
+        "gezien": 1798574610802
       },
       "merk": {
         "p": 9,
@@ -159945,7 +160002,7 @@
       "host": "chestnuthouse.nl",
       "kans": {
         "url": "https://www.chestnuthouse.nl/diensten/verhuur/",
-        "gezien": 1798533245180
+        "gezien": 1798574615595
       },
       "merk": {
         "p": 3,
@@ -160029,7 +160086,7 @@
       "host": "cic.com",
       "kans": {
         "url": "https://jp.cic.com/en/event-space-rentals/",
-        "gezien": 1798533229170
+        "gezien": 1798574610529
       },
       "merk": {
         "p": 5,
@@ -160200,7 +160257,7 @@
       "host": "cityapartments.nl",
       "kans": {
         "url": "https://www.cityapartments.nl/huur-appartement-studio-logement/",
-        "gezien": 1798533229426
+        "gezien": 1798574613300
       },
       "merk": {
         "p": 3,
@@ -160677,7 +160734,7 @@
       "host": "clemensdekorte.nl",
       "kans": {
         "url": "https://www.clemensdekorte.nl/verhuur/",
-        "gezien": 1798533312131
+        "gezien": 1798574708267
       },
       "merk": {
         "p": 3,
@@ -160724,7 +160781,7 @@
       "host": "cliqmakelaars.nl",
       "kans": {
         "url": "https://www.cliqmakelaars.nl/woningaanbod/huur",
-        "gezien": 1798533248091
+        "gezien": 1798574611315
       },
       "merk": {
         "p": 3,
@@ -160850,7 +160907,7 @@
       "host": "cmt.nl",
       "kans": {
         "url": "https://www.cmt.nl/rent.php",
-        "gezien": 1798533249799
+        "gezien": 1798574611446
       },
       "merk": {
         "p": 2,
@@ -161103,7 +161160,7 @@
       "host": "cogmakelaars.nl",
       "kans": {
         "url": "https://www.cogmakelaars.nl/transacties/cog-begeleidde-langjarige-verhuurtransactie-van-6-600-m2-in-haags-poort",
-        "gezien": 1798533259594
+        "gezien": 1798574611648
       },
       "merk": {
         "p": 4,
@@ -161206,7 +161263,7 @@
       "host": "colorbc.nl",
       "kans": {
         "url": "https://www.bedrijfspand-tehuur.nl/objecten/details/1073/te-huur-multifunctionele-ruimte-in-binnenstad-eindhoven/",
-        "gezien": 1798533271055
+        "gezien": 1798574612656
       },
       "merk": {
         "p": 4,
@@ -161324,7 +161381,7 @@
       "host": "commencebedrijfsruimte.nl",
       "kans": {
         "url": "https://commencebedrijfsruimte.nl/verhuurder/",
-        "gezien": 1798533323275
+        "gezien": 1798574616858
       },
       "merk": {
         "p": 3,
@@ -161411,7 +161468,7 @@
       "host": "compact-res.nl",
       "kans": {
         "url": "https://compact-res.nl/huurders/",
-        "gezien": 1798533257601
+        "gezien": 1798574612081
       },
       "merk": {
         "p": 5,
@@ -161488,7 +161545,7 @@
       "host": "companyrealestate.nl",
       "kans": {
         "url": "https://companyrealestate.nl/aanhuur-en-aankoop/",
-        "gezien": 1798533315054
+        "gezien": 1798574617169
       },
       "merk": {
         "p": 3,
@@ -161654,7 +161711,7 @@
       "host": "condor.nl",
       "kans": {
         "url": "https://www.condor.nl/vastgoedsoftware/verhuur/",
-        "gezien": 1798533303964
+        "gezien": 1798574615932
       },
       "merk": {
         "p": 2,
@@ -161813,7 +161870,7 @@
       "host": "connect-realestate.nl",
       "kans": {
         "url": "https://www.connect-realestate.nl/woningaanbod/huur",
-        "gezien": 1798533268013
+        "gezien": 1798574611752
       },
       "merk": {
         "p": 2,
@@ -162414,7 +162471,7 @@
       "host": "corporatehousingbv.eu",
       "kans": {
         "url": "https://www.corporatehousingbv.eu/rental-housing",
-        "gezien": 1798533269651
+        "gezien": 1798574611352
       },
       "merk": {
         "p": 4,
@@ -162436,7 +162493,7 @@
       "host": "corporatehousingsolutions.nl",
       "kans": {
         "url": "https://xpathousingsolutions.nl/rental-solutions/",
-        "gezien": 1798533271789
+        "gezien": 1798574614189
       },
       "merk": {
         "p": 2,
@@ -162653,7 +162710,7 @@
       "host": "costadreamestates.nl",
       "kans": {
         "url": "https://www.costadreamestates.nl/zoekwoorden/huurwoningen-zetten/",
-        "gezien": 1798533303708
+        "gezien": 1798574613000
       },
       "merk": {
         "p": 12,
@@ -162693,7 +162750,7 @@
       "host": "cottagepark.nl",
       "kans": {
         "url": "https://cottagepark.nl/woningaanbod/huur",
-        "gezien": 1798533281353
+        "gezien": 1798574611638
       },
       "merk": {
         "p": 6,
@@ -162838,7 +162895,7 @@
       "host": "crailo.nl",
       "kans": {
         "url": "https://www.crailo.nl/wonen/huurwoningen/default.aspx",
-        "gezien": 1798533273685
+        "gezien": 1798574612266
       },
       "merk": {
         "p": 3,
@@ -163099,7 +163156,7 @@
       "host": "crown-bc.nl",
       "kans": {
         "url": "https://www.crown-bc.nl/huurdersinformatie/",
-        "gezien": 1798533316755
+        "gezien": 1798574618249
       },
       "merk": {
         "p": 3,
@@ -163121,7 +163178,7 @@
       "host": "crownestates.nl",
       "kans": {
         "url": "https://crownestates.nl/woningaanbod/huur/",
-        "gezien": 1798533301208
+        "gezien": 1798574612292
       },
       "merk": {
         "p": 7,
@@ -163269,7 +163326,7 @@
       "host": "cumlaude.be",
       "kans": {
         "url": "https://www.cumlaude.be/tehuur",
-        "gezien": 1798533276071
+        "gezien": 1798574612465
       },
       "merk": {
         "p": 2,
@@ -163395,7 +163452,7 @@
       "host": "curo-service.nl",
       "kans": {
         "url": "https://www.curo-service.nl/Te-Huur/",
-        "gezien": 1798533306033
+        "gezien": 1798574620855
       },
       "merk": {
         "p": 2,
@@ -163416,7 +163473,7 @@
       "host": "decursusmakelaar.nl",
       "kans": {
         "url": "https://decursusmakelaar.nl/locatie-verhuur/",
-        "gezien": 1798533310331
+        "gezien": 1798574615685
       },
       "merk": {
         "p": 2,
@@ -163684,7 +163741,7 @@
       "host": "daalder-advies.nl",
       "kans": {
         "url": "https://www.daalder-advies.nl/aanbod/woningaanbod/huur",
-        "gezien": 1798533308310
+        "gezien": 1798574612936
       },
       "merk": {
         "p": 4,
@@ -163706,7 +163763,7 @@
       "host": "daanhoefnagelmakelaardij.nl",
       "kans": {
         "url": "https://www.daanhoefnagelmakelaardij.nl/verhuur/",
-        "gezien": 1798533347284
+        "gezien": 1798574618017
       },
       "merk": {
         "p": 3,
@@ -163764,7 +163821,7 @@
       "host": "welkombijdaan.nl",
       "kans": {
         "url": "https://www.welkombijdaan.nl/huur/",
-        "gezien": 1798533314835
+        "gezien": 1798574611336
       },
       "merk": {
         "p": 3,
@@ -163861,7 +163918,7 @@
       "host": "daelmans.nl",
       "kans": {
         "url": "https://www.daelmans.nl/daelmans-vastgoed-voor-onze-huurders",
-        "gezien": 1798533317296
+        "gezien": 1798574615363
       },
       "merk": {
         "p": 2,
@@ -163891,7 +163948,7 @@
       "host": "dagpassagiersschepen.nl",
       "kans": {
         "url": "https://dagpassagiersschepen.nl/woningaanbod/huur",
-        "gezien": 1798533300735
+        "gezien": 1798574612241
       },
       "merk": {
         "p": 6,
@@ -164140,7 +164197,7 @@
       "host": "damenmakelaars.nl",
       "kans": {
         "url": "https://www.damenmakelaars.nl/aanbod/huurwoningen",
-        "gezien": 1798533335189
+        "gezien": 1798574615246
       },
       "merk": {
         "p": 4,
@@ -164249,7 +164306,7 @@
       "host": "damhousing.nl",
       "kans": {
         "url": "https://damhousing.nl/verhuur",
-        "gezien": 1798533349196
+        "gezien": 1798574616094
       },
       "merk": {
         "p": 3,
@@ -164316,7 +164373,7 @@
       "host": "damstad.nl",
       "kans": {
         "url": "https://www.damstad.nl/nl/woningaanbod/huur",
-        "gezien": 1798533347784
+        "gezien": 1798574617710
       },
       "merk": {
         "p": 7,
@@ -164375,7 +164432,7 @@
       "host": "damvastgoed.nl",
       "kans": {
         "url": "https://damvastgoed.nl/woningaanbod/huur",
-        "gezien": 1798533312319
+        "gezien": 1798574614235
       },
       "merk": {
         "p": 6,
@@ -164453,7 +164510,7 @@
       "host": "dankaconsultancy.nl",
       "kans": {
         "url": "https://www.dankaconsultancy.nl/huurverzoek",
-        "gezien": 1798533301253
+        "gezien": 1798574612362
       },
       "merk": {
         "p": 3,
@@ -164511,7 +164568,7 @@
       "host": "daphnesmakelaardij.nl",
       "kans": {
         "url": "https://daphnesmakelaardij.nl/woningaanbod/huur",
-        "gezien": 1798533328898
+        "gezien": 1798574615133
       },
       "merk": {
         "p": 4,
@@ -164824,7 +164881,7 @@
       "host": "de-bruin-vastgoed.nl",
       "kans": {
         "url": "https://www.de-bruin-vastgoed.nl/aanbod/huurwoning/",
-        "gezien": 1798533323075
+        "gezien": 1798574614724
       },
       "merk": {
         "p": 4,
@@ -164928,7 +164985,7 @@
       "host": "de-huizenbeurs.nl",
       "kans": {
         "url": "https://www.de-huizenbeurs.nl/bekijk-huuraanbod/",
-        "gezien": 1798533329602
+        "gezien": 1798574615148
       },
       "merk": {
         "p": 7,
@@ -164995,7 +165052,7 @@
       "host": "de-oldenhof.nl",
       "kans": {
         "url": "https://www.de-oldenhof.nl/huurprijzen/",
-        "gezien": 1798533335975
+        "gezien": 1798574615508
       },
       "merk": {
         "p": 3,
@@ -165072,7 +165129,7 @@
       "host": "de-stadsgaarde.jouwweb.nl",
       "kans": {
         "url": "https://de-stadsgaarde.jouwweb.nl/verhuurinformatie",
-        "gezien": 1798533334461
+        "gezien": 1798574615200
       },
       "merk": {
         "p": 4,
@@ -165305,7 +165362,7 @@
       "host": "dearend.org",
       "kans": {
         "url": "https://dearend.org/aanbod/schuur-met-percelen-grasland-gelegen-te-bunne/",
-        "gezien": 1798533359004
+        "gezien": 1798574619880
       },
       "merk": {
         "p": 3,
@@ -165399,7 +165456,7 @@
       "host": "debeheermakelaar.nl",
       "kans": {
         "url": "https://debeheermakelaar.nl/onderhoud-van-verhuurd-vastgoed-schilderwerk-en-planning/",
-        "gezien": 1798533368866
+        "gezien": 1798574619940
       },
       "merk": {
         "p": 2,
@@ -165504,7 +165561,7 @@
       "host": "deblooisrealestate.com",
       "kans": {
         "url": "https://deblooisrealestate.com/verhuur/",
-        "gezien": 1798533346243
+        "gezien": 1798574618008
       },
       "merk": {
         "p": 2,
@@ -165546,7 +165603,7 @@
       "host": "deboer-makelaardij.nl",
       "kans": {
         "url": "https://www.deboer-makelaardij.nl/diensten/verhuur/",
-        "gezien": 1798533417580
+        "gezien": 1798574708415
       },
       "merk": {
         "p": 3,
@@ -165566,7 +165623,7 @@
       "host": "deboer-vastgoed.com",
       "kans": {
         "url": "https://deboer-vastgoed.com/diensten/verhuur/",
-        "gezien": 1798533494968
+        "gezien": 1798574626211
       },
       "merk": {
         "p": 4,
@@ -165588,7 +165645,7 @@
       "host": "debolst.nl",
       "kans": {
         "url": "https://www.debolst.nl/woningaanbod/huur",
-        "gezien": 1798533339568
+        "gezien": 1798574615656
       },
       "merk": {
         "p": 6,
@@ -165689,7 +165746,7 @@
       "host": "debotshipbrokers.nl",
       "kans": {
         "url": "http://www.debotshipbrokers.nl/woningaanbod/huur",
-        "gezien": 1798533343280
+        "gezien": 1798574615659
       },
       "merk": {
         "p": 6,
@@ -165719,7 +165776,7 @@
       "host": "debrecht.nl",
       "kans": {
         "url": "https://debrecht.nl/woningaanbod/huur",
-        "gezien": 1798533341543
+        "gezien": 1798574615092
       },
       "merk": {
         "p": 6,
@@ -165823,7 +165880,7 @@
       "host": "debroekertmakelaardij.nl",
       "kans": {
         "url": "https://www.debroekertmakelaardij.nl/tags/verhuur",
-        "gezien": 1798533339626
+        "gezien": 1798574615529
       },
       "merk": {
         "p": 3,
@@ -165862,7 +165919,7 @@
       "host": "debrontiel.nl",
       "kans": {
         "url": "https://debrontiel.nl/huurders/",
-        "gezien": 1798533353841
+        "gezien": 1798574618338
       },
       "merk": {
         "p": 2,
@@ -166042,7 +166099,7 @@
       "host": "decobeheer.nl",
       "kans": {
         "url": "https://decobeheer.nl/huurwoning-amersfoort/",
-        "gezien": 1798533332779
+        "gezien": 1798574616179
       },
       "merk": {
         "p": 2,
@@ -166201,7 +166258,7 @@
       "host": "dedommel.com",
       "kans": {
         "url": "https://www.dedommel.com/objectcategorie/op-termijn-te-huur/",
-        "gezien": 1798533345877
+        "gezien": 1798574618093
       },
       "merk": {
         "p": 3,
@@ -166223,7 +166280,7 @@
       "host": "dedouanier.nl",
       "kans": {
         "url": "http://www.dedouanier.nl/woningaanbod/huur",
-        "gezien": 1798533350293
+        "gezien": 1798574617297
       },
       "merk": {
         "p": 6,
@@ -166303,7 +166360,7 @@
       "host": "deelen.nl",
       "kans": {
         "url": "https://www.deelen.nl/huurwoningen/",
-        "gezien": 1798533377677
+        "gezien": 1798574618624
       },
       "merk": {
         "p": 5,
@@ -166354,7 +166411,7 @@
       "host": "deenkoopmans.nl",
       "kans": {
         "url": "https://deenkoopmans.nl/diensten/transactiemanagement/huuradvies-en-huurprijsherziening",
-        "gezien": 1798533355031
+        "gezien": 1798574617739
       },
       "merk": {
         "p": 2,
@@ -166508,7 +166565,7 @@
       "host": "defranekermakelaardij.nl",
       "kans": {
         "url": "https://defranekermakelaardij.nl/woningaanbod/huur",
-        "gezien": 1798533343656
+        "gezien": 1798574615763
       },
       "merk": {
         "p": 3,
@@ -166590,7 +166647,7 @@
       "host": "degoedesteen.nl",
       "kans": {
         "url": "https://www.degoedesteen.nl/voorbeeld-pagina/huur/",
-        "gezien": 1798533389741
+        "gezien": 1798574624267
       },
       "merk": {
         "p": 2,
@@ -166766,7 +166823,7 @@
       "host": "degroentehof.nl",
       "kans": {
         "url": "https://degroentehof.nl/woningaanbod/huur",
-        "gezien": 1798533358680
+        "gezien": 1798574617905
       },
       "merk": {
         "p": 6,
@@ -167000,7 +167057,7 @@
       "host": "deheulvastgoed.nl",
       "kans": {
         "url": "https://deheulvastgoed.nl/diensten/aankoop-aanhuur/",
-        "gezien": 1798533372536
+        "gezien": 1798574618491
       },
       "merk": {
         "p": 2,
@@ -167076,7 +167133,7 @@
       "host": "koninvest.nl",
       "kans": {
         "url": "https://koninvest.nl/huurservice/",
-        "gezien": 1798533430503
+        "gezien": 1798574621508
       },
       "merk": {
         "p": 2,
@@ -167186,7 +167243,7 @@
       "host": "dehoopverhuur.nl",
       "kans": {
         "url": "https://dehoopverhuur.nl/huurwoningen/",
-        "gezien": 1798533447419
+        "gezien": 1798574622887
       },
       "merk": {
         "p": 6,
@@ -167208,7 +167265,7 @@
       "host": "dehorecatussenpersoon.nl",
       "kans": {
         "url": "https://www.dehorecatussenpersoon.nl/aanbod/object/professionele-cateringkeuken-van-ruim-100-m-te-huur",
-        "gezien": 1798533384271
+        "gezien": 1798574618820
       },
       "merk": {
         "p": 3,
@@ -167567,7 +167624,7 @@
       "host": "dejongemakelaardij.nl",
       "kans": {
         "url": "https://dejongemakelaardij.nl/diensten/aanhuur-verhuur",
-        "gezien": 1798533382631
+        "gezien": 1798574619212
       },
       "merk": {
         "p": 3,
@@ -167828,7 +167885,7 @@
       "host": "dekkersdegroot.nl",
       "kans": {
         "url": "https://www.dekkersdegroot.nl/nl/huurwoningen?salesRentals=rentals",
-        "gezien": 1798533412819
+        "gezien": 1798574619330
       },
       "merk": {
         "p": 3,
@@ -167859,7 +167916,7 @@
       "host": "dekoeberg.com",
       "kans": {
         "url": "https://dekoeberg.com/hooischuur-12-persoons/",
-        "gezien": 1798533440101
+        "gezien": 1798574624878
       },
       "merk": {
         "p": 2,
@@ -167978,7 +168035,7 @@
       "host": "dekoppel.info",
       "kans": {
         "url": "https://dekoppel.info/te-huur.html",
-        "gezien": 1798533398175
+        "gezien": 1798574619399
       },
       "merk": {
         "p": 3,
@@ -168104,7 +168161,7 @@
       "host": "dekrijgsmanmuiden.nl",
       "kans": {
         "url": "https://dekrijgsmanmuiden.nl/huurwoningendekrijgsman/",
-        "gezien": 1798533412982
+        "gezien": 1798574624948
       },
       "merk": {
         "p": 5,
@@ -168144,7 +168201,7 @@
       "host": "dekroonleeuwarden.nl",
       "kans": {
         "url": "https://dekroonleeuwarden.nl/huur-vanaf/",
-        "gezien": 1798533408968
+        "gezien": 1798574619847
       },
       "merk": {
         "p": 2,
@@ -168354,7 +168411,7 @@
       "host": "delangemakelaars.nl",
       "kans": {
         "url": "https://delangemakelaars.nl/diensten/aanhuur-en-aankoopbegeleiding/",
-        "gezien": 1798533473942
+        "gezien": 1798574624891
       },
       "merk": {
         "p": 4,
@@ -168378,7 +168435,7 @@
       "host": "delangenvdberg.nl",
       "kans": {
         "url": "https://delangenvdberg.nl/samenwerking-bekrachtigd-voor-104-nieuwe-huurwoningen/",
-        "gezien": 1798533451208
+        "gezien": 1798574624838
       },
       "merk": {
         "p": 4,
@@ -168463,7 +168520,7 @@
       "host": "delfshavenmakelaardij.nl",
       "kans": {
         "url": "https://www.delfshavenmakelaardij.nl/woningaanbod/huur",
-        "gezien": 1798533396804
+        "gezien": 1798574619088
       },
       "merk": {
         "p": 3,
@@ -168539,7 +168596,7 @@
       "host": "delindeasten.nl",
       "kans": {
         "url": "https://www.delindeasten.nl/huur-appartementen-asten/",
-        "gezien": 1798533398372
+        "gezien": 1798574619038
       },
       "merk": {
         "p": 8,
@@ -168859,7 +168916,7 @@
       "host": "demakelaar.nl",
       "kans": {
         "url": "https://www.demakelaar.nl/woordenlijst/huur/",
-        "gezien": 1798533429222
+        "gezien": 1798574620908
       },
       "merk": {
         "p": 3,
@@ -169167,7 +169224,7 @@
       "host": "demarken.nl",
       "kans": {
         "url": "https://www.demarken.nl/voor-huurders",
-        "gezien": 1798533452938
+        "gezien": 1798574621019
       },
       "merk": {
         "p": 2,
@@ -169383,7 +169440,7 @@
       "host": "demolenaarvastgoed.nl",
       "kans": {
         "url": "https://demolenaarvastgoed.nl/verhuur",
-        "gezien": 1798533439640
+        "gezien": 1798574621254
       },
       "merk": {
         "p": 4,
@@ -169404,7 +169461,7 @@
       "host": "demoniemakelaardij.nl",
       "kans": {
         "url": "https://www.demoniemakelaardij.nl/te-huur/",
-        "gezien": 1798533421074
+        "gezien": 1798574620312
       },
       "merk": {
         "p": 6,
@@ -169522,7 +169579,7 @@
       "host": "denationalevastgoedportefeuille.nl",
       "kans": {
         "url": "https://denationalevastgoedportefeuille.nl/waarde-woning-in-verhuurde-staat-bepalen/",
-        "gezien": 1798533493009
+        "gezien": 1798574628465
       },
       "merk": {
         "p": 3,
@@ -169546,7 +169603,7 @@
       "host": "denb-retail.nl",
       "kans": {
         "url": "https://denb-retail.nl/property-status/te-huur/",
-        "gezien": 1798533754949
+        "gezien": 1798574719330
       },
       "merk": {
         "p": 8,
@@ -169987,7 +170044,7 @@
       "host": "deoevers.nl",
       "kans": {
         "url": "https://www.deoevers.nl/woningaanbod/huur",
-        "gezien": 1798533433880
+        "gezien": 1798574620448
       },
       "merk": {
         "p": 6,
@@ -170218,7 +170275,7 @@
       "host": "makelaardij-witte.nl",
       "kans": {
         "url": "https://www.makelaardij-witte.nl/aanbod/woningaanbod/huur/",
-        "gezien": 1798533540348
+        "gezien": 1798574708494
       },
       "merk": {
         "p": 3,
@@ -170362,7 +170419,7 @@
       "host": "deregistermakelaar.nl",
       "kans": {
         "url": "https://deregistermakelaar.nl/wonen/middelaar-3-terschuur/",
-        "gezien": 1798533463327
+        "gezien": 1798574621630
       },
       "merk": {
         "p": 5,
@@ -170428,7 +170485,7 @@
       "host": "dering.nl",
       "kans": {
         "url": "https://www.dering.nl/pages/huurders",
-        "gezien": 1798533460692
+        "gezien": 1798574621103
       },
       "merk": {
         "p": 3,
@@ -170550,7 +170607,7 @@
       "host": "derooymakelaardij.nl",
       "kans": {
         "url": "https://derooymakelaardij.nl/huizen-te-huur/",
-        "gezien": 1798533500287
+        "gezien": 1798574627393
       },
       "merk": {
         "p": 2,
@@ -170590,7 +170647,7 @@
       "host": "derugghe.estate",
       "kans": {
         "url": "https://derugghe.estate/hoofd/2643/verhuurdocumentatie.html",
-        "gezien": 1798533462118
+        "gezien": 1798574623512
       },
       "merk": {
         "p": 3,
@@ -170756,7 +170813,7 @@
       "host": "deshuizes.nl",
       "kans": {
         "url": "https://deshuizes.nl/verhuur",
-        "gezien": 1798533482111
+        "gezien": 1798574622531
       },
       "merk": {
         "p": 7,
@@ -170830,7 +170887,7 @@
       "host": "deskbox.nl",
       "kans": {
         "url": "https://deskbox.nl/verhuur-je-eigen-locatie/",
-        "gezien": 1798533480209
+        "gezien": 1798574622072
       },
       "merk": {
         "p": 2,
@@ -171119,7 +171176,7 @@
       "host": "destijliconen.nl",
       "kans": {
         "url": "https://www.destijliconen.nl/meubelverhuur",
-        "gezien": 1798533464555
+        "gezien": 1798574621515
       },
       "merk": {
         "p": 2,
@@ -171143,7 +171200,7 @@
       "host": "destion.nl",
       "kans": {
         "url": "https://www.destion.nl/ik-huur-een-woning/huur-en-betalen/huur-betalen",
-        "gezien": 1798533538280
+        "gezien": 1798574625359
       },
       "merk": {
         "p": 3,
@@ -171165,7 +171222,7 @@
       "host": "cedrusvastgoed.nl",
       "kans": {
         "url": "https://www.cedrusvastgoed.nl/woningaanbod/huur",
-        "gezien": 1798533479930
+        "gezien": 1798574621844
       },
       "merk": {
         "p": 6,
@@ -171186,7 +171243,7 @@
       "host": "desupermarktondernemer.nl",
       "kans": {
         "url": "https://www.desupermarktondernemer.nl/huurprijsherziening/",
-        "gezien": 1798533499316
+        "gezien": 1798574624367
       },
       "merk": {
         "p": 4,
@@ -171253,7 +171310,7 @@
       "host": "detexelsemakelaars.nl",
       "kans": {
         "url": "https://www.detexelsemakelaars.nl/nl/diensten/verhuur",
-        "gezien": 1798533481119
+        "gezien": 1798574622927
       },
       "merk": {
         "p": 2,
@@ -171319,7 +171376,7 @@
       "host": "detriemen.com",
       "kans": {
         "url": "https://www.detriemen.com/verhuur/",
-        "gezien": 1798533490866
+        "gezien": 1798574627557
       },
       "merk": {
         "p": 2,
@@ -171411,7 +171468,7 @@
       "host": "detuinhuizenman.nl",
       "kans": {
         "url": "https://www.detuinhuizenman.nl/aanbod/schuren/douglas-schuur-met-overkapping-en-carport-model-vortum-mullem",
-        "gezien": 1798533503798
+        "gezien": 1798574624402
       },
       "merk": {
         "p": 8,
@@ -171629,7 +171686,7 @@
       "host": "devastgoedexperts.nl",
       "kans": {
         "url": "https://www.devastgoedexperts.nl/45-111f/aan-of-verhuur",
-        "gezien": 1798533473463
+        "gezien": 1798574622061
       },
       "merk": {
         "p": 3,
@@ -171722,7 +171779,7 @@
       "host": "deveertien.nl",
       "kans": {
         "url": "http://www.deveertien.nl/woningaanbod/huur",
-        "gezien": 1798533482606
+        "gezien": 1798574622027
       },
       "merk": {
         "p": 6,
@@ -171769,7 +171826,7 @@
       "host": "deverandering.nl",
       "kans": {
         "url": "https://deverandering.nl/woningaanbod/huur",
-        "gezien": 1798533483021
+        "gezien": 1798574621787
       },
       "merk": {
         "p": 6,
@@ -171844,7 +171901,7 @@
       "host": "teer.nl",
       "kans": {
         "url": "https://www.teer.nl/werken/kopen-huren/aankoop-of-aanhuur",
-        "gezien": 1798533512916
+        "gezien": 1798574624841
       },
       "merk": {
         "p": 2,
@@ -171974,7 +172031,7 @@
       "host": "devosmakelaardij.nl",
       "kans": {
         "url": "https://www.devosmakelaardij.nl/diensten/verhuur/",
-        "gezien": 1798533503283
+        "gezien": 1798574624848
       },
       "merk": {
         "p": 5,
@@ -172394,7 +172451,7 @@
       "host": "dewielschedreef.nl",
       "kans": {
         "url": "https://dewielschedreef.nl/verhuur-vakantiewoning-btw/",
-        "gezien": 1798533512816
+        "gezien": 1798574624851
       },
       "merk": {
         "p": 7,
@@ -172641,7 +172698,7 @@
       "host": "dewoonschakel.nl",
       "kans": {
         "url": "https://www.dewoonschakel.nl/index.php/huur-betalen",
-        "gezien": 1798533518324
+        "gezien": 1798574625765
       },
       "merk": {
         "p": 6,
@@ -172795,7 +172852,7 @@
       "host": "vorm.nl",
       "kans": {
         "url": "https://vorm.nl/woningaanbod/huur",
-        "gezien": 1798533510924
+        "gezien": 1798574621498
       },
       "merk": {
         "p": 7,
@@ -172828,7 +172885,7 @@
       "host": "dgb-vastgoed.nl",
       "kans": {
         "url": "https://dgb-vastgoed.nl/voor-huurders/",
-        "gezien": 1798533512129
+        "gezien": 1798574624122
       },
       "merk": {
         "p": 2,
@@ -172893,7 +172950,7 @@
       "host": "dgvgroup.com",
       "kans": {
         "url": "https://www.dgvgroup.com/middenhuur-complex-voor-ouderen",
-        "gezien": 1798533549832
+        "gezien": 1798574625427
       },
       "merk": {
         "p": 3,
@@ -172915,7 +172972,7 @@
       "host": "dgw.nl",
       "kans": {
         "url": "https://www.dgw.nl/huuraanpassing-2026",
-        "gezien": 1798533506803
+        "gezien": 1798574623580
       },
       "merk": {
         "p": 6,
@@ -172973,7 +173030,7 @@
       "host": "dhcvastgoed.nl",
       "kans": {
         "url": "https://dhcvastgoed.nl/aanbod/huur-aanbod/",
-        "gezien": 1798533500634
+        "gezien": 1798574623171
       },
       "merk": {
         "p": 4,
@@ -173038,7 +173095,7 @@
       "host": "dhousing-amsterdam.com",
       "kans": {
         "url": "https://www.dhousing-amsterdam.com/verhuurd-appartement-lijnbaanssteeg-1-b/",
-        "gezien": 1798533520699
+        "gezien": 1798574626486
       },
       "merk": {
         "p": 3,
@@ -173382,7 +173439,7 @@
       "host": "dijksman.nl",
       "kans": {
         "url": "https://dijksman.nl/woningmakelaars/aanbod/te-huur",
-        "gezien": 1798533516106
+        "gezien": 1798574624860
       },
       "merk": {
         "p": 4,
@@ -173467,7 +173524,7 @@
       "host": "dijkvast.nl",
       "kans": {
         "url": "https://dijkvast.nl/es_label/verhuurd/",
-        "gezien": 1798533732844
+        "gezien": 1798574724405
       },
       "merk": {
         "p": 3,
@@ -173500,7 +173557,7 @@
       "host": "dijkxhoornenergieadvies.nl",
       "kans": {
         "url": "https://dijkxhoornenergieadvies.nl/woningaanbod/huur",
-        "gezien": 1798533535449
+        "gezien": 1798574625210
       },
       "merk": {
         "p": 6,
@@ -173654,7 +173711,7 @@
       "host": "diogvastgoed.nl",
       "kans": {
         "url": "https://www.diogvastgoed.nl/huur-aanbod",
-        "gezien": 1798533517264
+        "gezien": 1798574624413
       },
       "merk": {
         "p": 4,
@@ -173774,7 +173831,7 @@
       "host": "directhomerentals.nl",
       "kans": {
         "url": "https://www.directhomerentals.nl/huurindicatie/",
-        "gezien": 1798533541952
+        "gezien": 1798574625040
       },
       "merk": {
         "p": 3,
@@ -173957,7 +174014,7 @@
       "host": "disveldmakelaardij.nl",
       "kans": {
         "url": "https://disveldmakelaardij.nl/verhuur/",
-        "gezien": 1798533551272
+        "gezien": 1798574626558
       },
       "merk": {
         "p": 3,
@@ -173996,7 +174053,7 @@
       "host": "divine-home.nl",
       "kans": {
         "url": "https://www.divine-home.nl/PORTUGAL/te-huur-links_8/linksdivine-homeestate-unlimitedluxevillasautoverhuuralgarve_74",
-        "gezien": 1798533536636
+        "gezien": 1798574625956
       },
       "merk": {
         "p": 3,
@@ -174041,7 +174098,7 @@
       "host": "dkgmakelaars.nl",
       "kans": {
         "url": "https://www.dkgmakelaars.nl/diensten/huurverhuur/",
-        "gezien": 1798533684655
+        "gezien": 1798574708550
       },
       "merk": {
         "p": 3,
@@ -174099,7 +174156,7 @@
       "host": "dkvmakelaars.nl",
       "kans": {
         "url": "https://www.dkvmakelaars.nl/huurwoningen",
-        "gezien": 1798533521637
+        "gezien": 1798574625067
       },
       "merk": {
         "p": 4,
@@ -174290,7 +174347,7 @@
       "host": "dmvandekuilmakelaardij.nl",
       "kans": {
         "url": "https://www.dmvandekuilmakelaardij.nl/huurwoningen",
-        "gezien": 1798533548056
+        "gezien": 1798574625736
       },
       "merk": {
         "p": 3,
@@ -174467,7 +174524,7 @@
       "host": "doehetzelfverhuren.nl",
       "kans": {
         "url": "https://doehetzelfverhuren.nl/huurovereenkomst-opstellen/",
-        "gezien": 1798533554171
+        "gezien": 1798574626077
       },
       "merk": {
         "p": 2,
@@ -174585,7 +174642,7 @@
       "host": "doldemelkfabriek.nl",
       "kans": {
         "url": "https://www.doldemelkfabriek.nl/flexplekken-te-huur-terwolde-flexplek-huren/",
-        "gezien": 1798533549171
+        "gezien": 1798574626370
       },
       "merk": {
         "p": 3,
@@ -174673,7 +174730,7 @@
       "host": "dolphijnmakelaardij.nl",
       "kans": {
         "url": "https://www.dolphijnmakelaardij.nl/aanbod/te-huur/",
-        "gezien": 1798533681080
+        "gezien": 1798574708638
       },
       "merk": {
         "p": 5,
@@ -174697,7 +174754,7 @@
       "host": "dolphijnmakelaardij.nl",
       "kans": {
         "url": "https://www.dolphijnmakelaardij.nl/aanbod/te-huur/",
-        "gezien": 1798533677968
+        "gezien": 1798574628533
       },
       "merk": {
         "p": 5,
@@ -174808,11 +174865,27 @@
     "domesta.nl": {
       "paginas": {},
       "host": "domesta.nl",
-      "laatst": 1798570967998,
-      "status": "ok",
+      "laatst": 1798574817053,
+      "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
-      "sinds": 1798533685467
+      "sinds": 1798533685467,
+      "kans": {
+        "url": "https://www.domesta.nl/ik-zoek/wanneer-kom-ik-in-aanmerking-voor-een-huurhuis-van-domesta",
+        "gezien": 1798574817053
+      },
+      "merk": {
+        "p": 7,
+        "h": 6,
+        "k": 7,
+        "js": false,
+        "s": 32,
+        "o": 5,
+        "v": "€ 740,12 | td<tr.webapp-table-row-e<tbody<table.webapp-table<div.component-block<div.page-middle-conten | https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/wa",
+        "u": "https://www.domesta.nl/ik-zoek/welke-huizen-van-domesta-kan-ik-huren"
+      },
+      "missers": 1,
+      "ontdekNa": 1798920417053
     },
     "domesticservice.nl": {
       "paginas": {},
@@ -174883,7 +174956,7 @@
       "host": "domineeprins.nl",
       "kans": {
         "url": "https://domineeprins.nl/bijeenkomst-kandidaat-huurders/",
-        "gezien": 1798533660381
+        "gezien": 1798574628432
       },
       "merk": {
         "p": 3,
@@ -174905,7 +174978,7 @@
       "host": "domiprojecten.nl",
       "kans": {
         "url": "https://domiprojecten.nl/projecten/te-huur/",
-        "gezien": 1798533554946
+        "gezien": 1798574627546
       },
       "merk": {
         "p": 2,
@@ -174927,7 +175000,7 @@
       "host": "domium.nl",
       "kans": {
         "url": "https://domium.nl/woningaanbod/huur",
-        "gezien": 1798533554608
+        "gezien": 1798574625791
       },
       "merk": {
         "p": 6,
@@ -175121,7 +175194,7 @@
       "host": "doordemakelaar.nl",
       "kans": {
         "url": "https://doordemakelaar.nl/verhuurd-vredelantstraat-21-te-vreeland/",
-        "gezien": 1798533660782
+        "gezien": 1798574627934
       },
       "merk": {
         "p": 3,
@@ -175404,7 +175477,7 @@
       "host": "douwma-makelaardij.nl",
       "kans": {
         "url": "http://www.douwma-makelaardij.nl/woningaanbod/huur",
-        "gezien": 1798533652098
+        "gezien": 1798574626630
       },
       "merk": {
         "p": 6,
@@ -175628,7 +175701,7 @@
       "host": "dreefbeheer.nl",
       "kans": {
         "url": "https://www.dreefbeheer.nl/2023/12/05/huurovereenkomst-gesloten-met-matras-recycling-eu-nederland-b-v/",
-        "gezien": 1798533667238
+        "gezien": 1798574706986
       },
       "merk": {
         "p": 2,
@@ -175827,7 +175900,7 @@
       "host": "driemaninbedrijf.nl",
       "kans": {
         "url": "https://www.driemaninbedrijf.nl/diensten/aankoop_aanhuur/",
-        "gezien": 1798533690636
+        "gezien": 1798574708449
       },
       "merk": {
         "p": 2,
@@ -175871,7 +175944,7 @@
       "host": "driemannieuwkoop.nl",
       "kans": {
         "url": "https://driemannieuwkoop.nl/diensten/huurwoningen",
-        "gezien": 1798533660998
+        "gezien": 1798574706984
       },
       "merk": {
         "p": 4,
@@ -175893,7 +175966,7 @@
       "host": "driemanwoerden.nl",
       "kans": {
         "url": "https://driemanwoerden.nl/diensten/huurwoningen",
-        "gezien": 1798533673315
+        "gezien": 1798574706985
       },
       "merk": {
         "p": 4,
@@ -175924,7 +175997,7 @@
       "host": "driessenmakelaars.nl",
       "kans": {
         "url": "https://www.driessenmakelaars.nl/woningaanbod/huur",
-        "gezien": 1798533678342
+        "gezien": 1798574708659
       },
       "merk": {
         "p": 2,
@@ -175954,7 +176027,7 @@
       "host": "vereen.nu",
       "kans": {
         "url": "https://vereen.nu/file/472/Formulier%20huuropzegging%20Vereen%20.docx",
-        "gezien": 1798533661404
+        "gezien": 1798574628621
       },
       "merk": {
         "p": 4,
@@ -176227,7 +176300,7 @@
       "host": "dstrct.com",
       "kans": {
         "url": "https://www.dstrct.com/properties/for-rent",
-        "gezien": 1798533674273
+        "gezien": 1798574627986
       },
       "merk": {
         "p": 5,
@@ -176294,7 +176367,7 @@
       "host": "dubaivastgoedclub.com",
       "kans": {
         "url": "https://www.dubaivastgoedclub.com/woningaanbod/huur",
-        "gezien": 1798533675033
+        "gezien": 1798574628051
       },
       "merk": {
         "p": 6,
@@ -176437,7 +176510,7 @@
       "host": "duingeest.nl",
       "kans": {
         "url": "https://duingeest.nl/woningaanbod/huur",
-        "gezien": 1798533686028
+        "gezien": 1798574707909
       },
       "merk": {
         "p": 6,
@@ -176536,7 +176609,7 @@
       "host": "dunavie.nl",
       "kans": {
         "url": "https://www.dunavie.nl/ik-huur/",
-        "gezien": 1798533752048
+        "gezien": 1798574711924
       },
       "merk": {
         "p": 7,
@@ -176702,7 +176775,7 @@
       "host": "dutchbroker.com",
       "kans": {
         "url": "https://dutchbroker.com/verhuurd/",
-        "gezien": 1798533705475
+        "gezien": 1798574715476
       },
       "merk": {
         "p": 3,
@@ -176788,7 +176861,7 @@
       "host": "dutchhomehunters.nl",
       "kans": {
         "url": "https://dutchhomehunters.nl/should-you-use-a-rental-agent-in-the-netherlands/",
-        "gezien": 1798533680941
+        "gezien": 1798574718583
       },
       "merk": {
         "p": 2,
@@ -176846,7 +176919,7 @@
       "host": "dutchrealestatecompany.com",
       "kans": {
         "url": "https://www.dutchrealestatecompany.com/listings/for-rent/",
-        "gezien": 1798533726601
+        "gezien": 1798574708399
       },
       "merk": {
         "p": 6,
@@ -176870,7 +176943,7 @@
       "host": "dutchrenting.com",
       "kans": {
         "url": "https://dutchrenting.com/woningaanbod/huur",
-        "gezien": 1798533687705
+        "gezien": 1798574708110
       },
       "merk": {
         "p": 6,
@@ -176935,7 +177008,7 @@
       "host": "duurzaamstart.nl",
       "kans": {
         "url": "https://duurzaamstart.nl/woningaanbod/huur",
-        "gezien": 1798533688103
+        "gezien": 1798574708113
       },
       "merk": {
         "p": 6,
@@ -176956,7 +177029,7 @@
       "host": "duurzaamvastgoed-nederland.nl",
       "kans": {
         "url": "https://www.duurzaamvastgoed-nederland.nl/kennisbank/eigen-keuken-kamer-extra-huur/",
-        "gezien": 1798533691018
+        "gezien": 1798574707848
       },
       "merk": {
         "p": 2,
@@ -177006,7 +177079,7 @@
       "host": "duurzamehuurwoningen.nl",
       "kans": {
         "url": "https://duurzamehuurwoningen.nl/huurwoning-2/",
-        "gezien": 1798533695909
+        "gezien": 1798574709971
       },
       "merk": {
         "p": 3,
@@ -177153,7 +177226,7 @@
       "host": "duynparchellevoetsluis.nl",
       "kans": {
         "url": "https://www.duynparchellevoetsluis.nl/het-plan/verhuur/",
-        "gezien": 1798533693255
+        "gezien": 1798574716167
       },
       "merk": {
         "p": 2,
@@ -177184,7 +177257,7 @@
       "host": "duynstreek.nl",
       "kans": {
         "url": "https://duynstreek.nl/huur-verhuur/",
-        "gezien": 1798533699274
+        "gezien": 1798574708463
       },
       "merk": {
         "p": 3,
@@ -177250,7 +177323,7 @@
       "host": "dvamakelaars.nl",
       "kans": {
         "url": "https://www.dvamakelaars.nl/verhuur/",
-        "gezien": 1798533702896
+        "gezien": 1798574708541
       },
       "merk": {
         "p": 3,
@@ -177353,7 +177426,7 @@
       "host": "dvmbv.nl",
       "kans": {
         "url": "https://www.dvmbv.nl/tehuurmiddenwaard",
-        "gezien": 1798533694336
+        "gezien": 1798574707862
       },
       "merk": {
         "p": 5,
@@ -177962,7 +178035,7 @@
       "host": "edelwonen.nl",
       "kans": {
         "url": "https://edelwonen.nl/te-huur/",
-        "gezien": 1798533713705
+        "gezien": 1798574708270
       },
       "merk": {
         "p": 2,
@@ -177995,7 +178068,7 @@
       "host": "edensmakelaars.nl",
       "kans": {
         "url": "https://edensmakelaars.nl/aanbod/restaurant-te-huur-lemmer-aan-het-water/",
-        "gezien": 1798533737720
+        "gezien": 1798574710331
       },
       "merk": {
         "p": 6,
@@ -178055,7 +178128,7 @@
       "host": "edhm.nl",
       "kans": {
         "url": "https://www.edhm.nl/property/lorentzstraat-58-ridderkerk-20776",
-        "gezien": 1798533708467
+        "gezien": 1798574709570
       },
       "merk": {
         "p": 3,
@@ -178137,7 +178210,7 @@
       "host": "edwardsandgray.co.uk",
       "kans": {
         "url": "https://edwardsandgray.co.uk/coleshill-property-prices-sales-rental-market/",
-        "gezien": 1798533710993
+        "gezien": 1798574711806
       },
       "merk": {
         "p": 5,
@@ -178159,7 +178232,7 @@
       "host": "edwin-dijkhuis.nl",
       "kans": {
         "url": "https://edwin-dijkhuis.nl/woningaanbod/huur",
-        "gezien": 1798533708898
+        "gezien": 1798574708328
       },
       "merk": {
         "p": 6,
@@ -178197,7 +178270,7 @@
       "host": "mkhvastgoed.nl",
       "kans": {
         "url": "https://mkhvastgoed.nl/aankoop-aanhuur/",
-        "gezien": 1798533720049
+        "gezien": 1798574708388
       },
       "merk": {
         "p": 3,
@@ -178219,7 +178292,7 @@
       "host": "eemerald.nl",
       "kans": {
         "url": "https://www.eemerald.nl/woningaanbod/huur",
-        "gezien": 1798533710977
+        "gezien": 1798574708023
       },
       "merk": {
         "p": 6,
@@ -178283,7 +178356,7 @@
       "host": "eemsdelta-housing.nl",
       "kans": {
         "url": "https://www.eemsdelta-housing.nl/huurwoning-expats-kwaliteit/",
-        "gezien": 1798533865291
+        "gezien": 1798574725298
       },
       "merk": {
         "p": 6,
@@ -178826,7 +178899,7 @@
       "host": "eigenhorecamakelaar.nl",
       "kans": {
         "url": "https://www.eigenhorecamakelaar.nl/woningaanbod/huur",
-        "gezien": 1798533726979
+        "gezien": 1798574715855
       },
       "merk": {
         "p": 7,
@@ -178948,7 +179021,7 @@
       "host": "eikelenboombv.nl",
       "kans": {
         "url": "https://www.eikelenboombv.nl/woningaanbod/huur",
-        "gezien": 1798533724470
+        "gezien": 1798574708028
       },
       "merk": {
         "p": 6,
@@ -179003,7 +179076,7 @@
       "host": "eilandbeheer.nl",
       "kans": {
         "url": "https://eilandbeheer.nl/linnenverhuur/",
-        "gezien": 1798533730042
+        "gezien": 1798574718169
       },
       "merk": {
         "p": 3,
@@ -179034,7 +179107,7 @@
       "host": "eilandindestad.nl",
       "kans": {
         "url": "https://www.eilandindestad.nl/aanbod/woningaanbod/huur",
-        "gezien": 1798533724509
+        "gezien": 1798574707705
       },
       "merk": {
         "p": 3,
@@ -179161,7 +179234,7 @@
       "host": "elanmakelaars.nl",
       "kans": {
         "url": "https://elanmakelaars.nl/verhuur/",
-        "gezien": 1798533764050
+        "gezien": 1798574714471
       },
       "merk": {
         "p": 4,
@@ -179218,7 +179291,7 @@
       "host": "eleganthuis.nl",
       "kans": {
         "url": "https://www.eleganthuis.nl/ontwerp-en-bouw-van-een-moderne-schuurwoning",
-        "gezien": 1798533718420
+        "gezien": 1798574707787
       },
       "merk": {
         "p": 2,
@@ -179303,7 +179376,7 @@
       "host": "elferinkmakelaardij.nl",
       "kans": {
         "url": "https://elferinkmakelaardij.nl/huurwoningen/",
-        "gezien": 1798533772188
+        "gezien": 1798574712862
       },
       "merk": {
         "p": 4,
@@ -179408,7 +179481,7 @@
       "host": "elitvastgoed.nl",
       "kans": {
         "url": "https://www.elitvastgoed.nl/aanbod/huur-aanbod/",
-        "gezien": 1798533729430
+        "gezien": 1798574715607
       },
       "merk": {
         "p": 4,
@@ -179602,7 +179675,7 @@
       "host": "elzenwinkelman.nl",
       "kans": {
         "url": "https://www.elzenwinkelman.nl/aanbod/woningaanbod/huur/",
-        "gezien": 1798533806783
+        "gezien": 1798574742798
       },
       "merk": {
         "p": 3,
@@ -179729,7 +179802,7 @@
       "host": "emeraldhousing.eu",
       "kans": {
         "url": "https://emeraldhousing.eu/regels-overheid-rondom-verhuur-aangepast-2/",
-        "gezien": 1798533759617
+        "gezien": 1798574718135
       },
       "merk": {
         "p": 5,
@@ -179770,7 +179843,7 @@
       "host": "emerhuys.nl",
       "kans": {
         "url": "https://www.emerhuys.nl/huurders",
-        "gezien": 1798533741014
+        "gezien": 1798574712104
       },
       "merk": {
         "p": 2,
@@ -179818,7 +179891,7 @@
       "host": "emlinked.com",
       "kans": {
         "url": "https://emlinked.com/apps/huurdersportaal",
-        "gezien": 1798533768087
+        "gezien": 1798574712118
       },
       "merk": {
         "p": 2,
@@ -179948,7 +180021,7 @@
       "host": "encert.nl",
       "kans": {
         "url": "https://encert.nl/huurcommissie-procedure-verhuurdersperspectief/",
-        "gezien": 1798533781996
+        "gezien": 1798574718268
       },
       "merk": {
         "p": 3,
@@ -180008,7 +180081,7 @@
       "host": "energielaan-industrielaan.nl",
       "kans": {
         "url": "https://www.energielaan-industrielaan.nl/te-huur/",
-        "gezien": 1798533743407
+        "gezien": 1798574711348
       },
       "merk": {
         "p": 4,
@@ -180030,7 +180103,7 @@
       "host": "energiespaarwoning.nl",
       "kans": {
         "url": "https://energiespaarwoning.nl/schuurwoning-bouwen/",
-        "gezien": 1798533730759
+        "gezien": 1798574715788
       },
       "merk": {
         "p": 2,
@@ -180197,7 +180270,7 @@
       "host": "enjoyresortsvastgoed.nl",
       "kans": {
         "url": "https://www.enjoyresortsvastgoed.nl/woningaanbod/huur",
-        "gezien": 1798533741702
+        "gezien": 1798574709879
       },
       "merk": {
         "p": 6,
@@ -180261,7 +180334,7 @@
       "host": "entreemakelaars.nl",
       "kans": {
         "url": "https://www.entreemakelaars.nl/woningaanbod/huurwoningen/",
-        "gezien": 1798533776195
+        "gezien": 1798574712952
       },
       "merk": {
         "p": 7,
@@ -180320,7 +180393,7 @@
       "host": "vlixadviseurs.nl",
       "kans": {
         "url": "https://vlixadviseurs.nl/woningaanbod/huur",
-        "gezien": 1798533747522
+        "gezien": 1798574710931
       },
       "merk": {
         "p": 6,
@@ -180436,7 +180509,7 @@
       "host": "eqrealestate.nl",
       "kans": {
         "url": "https://www.eqrealestate.nl/onze-diensten/aanhuur-en-aankoop",
-        "gezien": 1798533805570
+        "gezien": 1798574713827
       },
       "merk": {
         "p": 2,
@@ -180671,7 +180744,7 @@
       "host": "amb-makelaars.nl",
       "kans": {
         "url": "https://www.amb-makelaars.nl/aanbod/huurwoningen",
-        "gezien": 1798533792229
+        "gezien": 1798574713439
       },
       "merk": {
         "p": 6,
@@ -180704,7 +180777,7 @@
       "host": "erikoost.nl",
       "kans": {
         "url": "https://www.erikoost.nl/diensten/container-verhuur",
-        "gezien": 1798533759899
+        "gezien": 1798574712194
       },
       "merk": {
         "p": 2,
@@ -180777,7 +180850,7 @@
       "host": "esbship.nl",
       "kans": {
         "url": "https://esbship.nl/verhuur/",
-        "gezien": 1798533801366
+        "gezien": 1798574713686
       },
       "merk": {
         "p": 5,
@@ -180852,7 +180925,7 @@
       "host": "eskina.nl",
       "kans": {
         "url": "https://www.eskina.nl/te-huur/",
-        "gezien": 1798533789888
+        "gezien": 1798574715622
       },
       "merk": {
         "p": 6,
@@ -180929,7 +181002,7 @@
       "host": "essed.nl",
       "kans": {
         "url": "https://essed.nl/te-huur/",
-        "gezien": 1798533759914
+        "gezien": 1798574713865
       },
       "merk": {
         "p": 3,
@@ -180951,7 +181024,7 @@
       "host": "essentieelwonen.nl",
       "kans": {
         "url": "https://www.essentieelwonen.nl/woningen/huur/",
-        "gezien": 1798533778015
+        "gezien": 1798574714275
       },
       "merk": {
         "p": 3,
@@ -181074,7 +181147,7 @@
       "host": "estatec.nl",
       "kans": {
         "url": "https://estatec.nl/huur/",
-        "gezien": 1798533824079
+        "gezien": 1798574715385
       },
       "merk": {
         "p": 5,
@@ -181260,7 +181333,7 @@
       "host": "eu-makelaardij.com",
       "kans": {
         "url": "https://www.eu-makelaardij.com/opdracht-tot-dienstverlening-aanhuur-woning",
-        "gezien": 1798533789376
+        "gezien": 1798574712776
       },
       "merk": {
         "p": 4,
@@ -181301,7 +181374,7 @@
       "host": "eunetworks.com",
       "kans": {
         "url": "https://eunetworks.com/woningaanbod/huur/",
-        "gezien": 1798533770798
+        "gezien": 1798574712446
       },
       "merk": {
         "p": 6,
@@ -181429,7 +181502,7 @@
       "host": "euroloop.nl",
       "kans": {
         "url": "https://euroloop.nl/woningaanbod/huur",
-        "gezien": 1798533773111
+        "gezien": 1798574712080
       },
       "merk": {
         "p": 6,
@@ -181501,7 +181574,7 @@
       "host": "comfortparc.com",
       "kans": {
         "url": "https://www.comfortparc.com/huurwoningen",
-        "gezien": 1798533777916
+        "gezien": 1798574712760
       },
       "merk": {
         "p": 4,
@@ -181522,7 +181595,7 @@
       "host": "eurostone-re.com",
       "kans": {
         "url": "https://www.eurostone-re.com/woningaanbod/huur",
-        "gezien": 1798533770665
+        "gezien": 1798574712126
       },
       "merk": {
         "p": 6,
@@ -181807,7 +181880,7 @@
       "host": "evides.nl",
       "kans": {
         "url": "https://www.evides.nl/woningaanbod/huur",
-        "gezien": 1798533784785
+        "gezien": 1798574714439
       },
       "merk": {
         "p": 6,
@@ -181908,7 +181981,7 @@
       "host": "evsvastgoed.nl",
       "kans": {
         "url": "https://evsvastgoed.nl/action/rentals/",
-        "gezien": 1798533814802
+        "gezien": 1798574717543
       },
       "merk": {
         "p": 3,
@@ -181939,7 +182012,7 @@
       "host": "evvmakelaars.nl",
       "kans": {
         "url": "https://evvmakelaars.nl/aanbod/huur/",
-        "gezien": 1798533790337
+        "gezien": 1798574713509
       },
       "merk": {
         "p": 5,
@@ -182099,7 +182172,7 @@
       "host": "exclusiefzeeland.nl",
       "kans": {
         "url": "https://exclusiefzeeland.nl/activiteiten/aquavitesse-zeilschool-en-verhuur/",
-        "gezien": 1798533937813
+        "gezien": 1798574725333
       },
       "merk": {
         "p": 3,
@@ -182149,7 +182222,7 @@
       "host": "expat2holland.com",
       "kans": {
         "url": "https://expat2holland.com/woningaanbod/huur/",
-        "gezien": 1798533804189
+        "gezien": 1798574716956
       },
       "merk": {
         "p": 6,
@@ -182299,7 +182372,7 @@
       "host": "expathousingbrainport.nl",
       "kans": {
         "url": "https://www.expathousingbrainport.nl/woningaanbod/huur",
-        "gezien": 1798533789917
+        "gezien": 1798574713136
       },
       "merk": {
         "p": 7,
@@ -182529,7 +182602,7 @@
       "host": "expertmakelaars.nl",
       "kans": {
         "url": "https://www.expertmakelaars.nl/VERHUUR/",
-        "gezien": 1798533871729
+        "gezien": 1798574725294
       },
       "merk": {
         "p": 2,
@@ -182725,7 +182798,7 @@
       "host": "riantmakelaars.nl",
       "kans": {
         "url": "https://www.riantmakelaars.nl/aanbod/huuraanbod/",
-        "gezien": 1798533842651
+        "gezien": 1798574716189
       },
       "merk": {
         "p": 4,
@@ -183163,7 +183236,7 @@
       "host": "fe-realestate.nl",
       "kans": {
         "url": "https://fe-realestate.nl/aanbod/huur/",
-        "gezien": 1798533852515
+        "gezien": 1798574716254
       },
       "merk": {
         "p": 4,
@@ -183328,7 +183401,7 @@
       "host": "fenfvastgoed.nl",
       "kans": {
         "url": "http://fenfvastgoed.nl/woningaanbod/huur",
-        "gezien": 1798533822572
+        "gezien": 1798574714510
       },
       "merk": {
         "p": 6,
@@ -183474,7 +183547,7 @@
       "host": "fest-realestate.nl",
       "kans": {
         "url": "https://fest-realestate.nl/amsterdam-spuistraat-168-aangehuurd/",
-        "gezien": 1798533837325
+        "gezien": 1798574715645
       },
       "merk": {
         "p": 3,
@@ -183776,7 +183849,7 @@
       "host": "fikkertagra.nl",
       "kans": {
         "url": "https://www.fikkertagra.nl/aanbod/bedrijf/landelijk-wonen-met-volop-schuurruimte-en-mogelijkheden-voor-bedrijvigheid-holthe-37b",
-        "gezien": 1798534025426
+        "gezien": 1798574734120
       },
       "merk": {
         "p": 4,
@@ -183799,7 +183872,7 @@
       "host": "fiksmw.nl",
       "kans": {
         "url": "https://www.fiksmw.nl/huurdersparticipatie/",
-        "gezien": 1798533846838
+        "gezien": 1798574718111
       },
       "merk": {
         "p": 2,
@@ -183978,7 +184051,7 @@
       "host": "finesthousing.nl",
       "kans": {
         "url": "https://huurwoningenzuid.nl/huurwoningen/",
-        "gezien": 1798533862886
+        "gezien": 1798574717420
       },
       "merk": {
         "p": 6,
@@ -184000,7 +184073,7 @@
       "host": "finish-frame.nl",
       "kans": {
         "url": "https://finish-frame.nl/stalen-producten/stalen-schuur/",
-        "gezien": 1798533842557
+        "gezien": 1798574715927
       },
       "merk": {
         "p": 5,
@@ -184228,7 +184301,7 @@
       "host": "fjordhome.nl",
       "kans": {
         "url": "https://www.fjordhome.nl/huurwoning-storodde-12-persoonsvilla/",
-        "gezien": 1798533855529
+        "gezien": 1798574720091
       },
       "merk": {
         "p": 5,
@@ -184591,7 +184664,7 @@
       "host": "flexizone.nl",
       "kans": {
         "url": "https://www.flexizone.nl/2024/05/15/huurder-in-almere/",
-        "gezien": 1798533910175
+        "gezien": 1798574727141
       },
       "merk": {
         "p": 2,
@@ -184613,7 +184686,7 @@
       "host": "flexmakelaar.nl",
       "kans": {
         "url": "https://www.flexmakelaar.nl/tags/huurwoning",
-        "gezien": 1798533836989
+        "gezien": 1798574714950
       },
       "merk": {
         "p": 4,
@@ -184733,7 +184806,7 @@
       "host": "flexstay.nl",
       "kans": {
         "url": "https://flexstay.nl/huurgarantie/",
-        "gezien": 1798533877294
+        "gezien": 1798574718508
       },
       "merk": {
         "p": 2,
@@ -184909,7 +184982,7 @@
       "host": "floormakelaardij.nl",
       "kans": {
         "url": "https://www.floormakelaardij.nl/huur/",
-        "gezien": 1798533869590
+        "gezien": 1798574716742
       },
       "merk": {
         "p": 3,
@@ -185165,7 +185238,7 @@
       "host": "flowmakelaars.nl",
       "kans": {
         "url": "https://www.flowmakelaars.nl/te-huur",
-        "gezien": 1798533855501
+        "gezien": 1798574716506
       },
       "merk": {
         "p": 4,
@@ -185398,7 +185471,7 @@
       "host": "fonzt.nl",
       "kans": {
         "url": "https://fonzt.nl/verhuur/",
-        "gezien": 1798533892078
+        "gezien": 1798574718153
       },
       "merk": {
         "p": 6,
@@ -185575,7 +185648,7 @@
       "host": "fortemakelaars.nl",
       "kans": {
         "url": "https://www.fortemakelaars.nl/diensten/verhuur/",
-        "gezien": 1798533934281
+        "gezien": 1798574748748
       },
       "merk": {
         "p": 3,
@@ -185650,7 +185723,7 @@
       "host": "forumheerhugowaard.nl",
       "kans": {
         "url": "https://www.forumheerhugowaard.nl/home/huidige-huurders",
-        "gezien": 1798533868038
+        "gezien": 1798574718464
       },
       "merk": {
         "p": 4,
@@ -185776,7 +185849,7 @@
       "host": "fqr.nl",
       "kans": {
         "url": "https://fqr.nl/woningaanbod/huur",
-        "gezien": 1798533870338
+        "gezien": 1798574716838
       },
       "merk": {
         "p": 6,
@@ -185908,7 +185981,7 @@
       "host": "frank-van-lent.nl",
       "kans": {
         "url": "https://www.frank-van-lent.nl/woningaanbod/huur",
-        "gezien": 1798533878948
+        "gezien": 1798574717391
       },
       "merk": {
         "p": 5,
@@ -185931,7 +186004,7 @@
       "host": "frankebeheer.nl",
       "kans": {
         "url": "https://www.frankebeheer.nl/Voor_verhuurders.html?p=/page/40",
-        "gezien": 1798533879190
+        "gezien": 1798574717505
       },
       "merk": {
         "p": 2,
@@ -185979,7 +186052,7 @@
       "host": "frankenvastgoed.nl",
       "kans": {
         "url": "https://www.frankenvastgoed.nl/woningaanbod/huur",
-        "gezien": 1798533879724
+        "gezien": 1798574717692
       },
       "merk": {
         "p": 3,
@@ -186020,7 +186093,7 @@
       "host": "frankkornipsmakelaardij.nl",
       "kans": {
         "url": "https://frankkornipsmakelaardij.nl/services/verhuur/",
-        "gezien": 1798533888588
+        "gezien": 1798574720184
       },
       "merk": {
         "p": 3,
@@ -186343,7 +186416,7 @@
       "host": "fredmarktkraamverhuur.nl",
       "kans": {
         "url": "https://fredmarktkraamverhuur.nl/verhuur/",
-        "gezien": 1798533899670
+        "gezien": 1798574719769
       },
       "merk": {
         "p": 2,
@@ -186365,7 +186438,7 @@
       "host": "freekfontein.nl",
       "kans": {
         "url": "https://www.freekfontein.nl/aanbod/huurwoningen",
-        "gezien": 1798533876902
+        "gezien": 1798574716991
       },
       "merk": {
         "p": 4,
@@ -186387,7 +186460,7 @@
       "host": "freetrailer.com",
       "kans": {
         "url": "https://freetrailer.com/nl/ondersteuning/huurovereenkomst/",
-        "gezien": 1798533902899
+        "gezien": 1798574719613
       },
       "merk": {
         "p": 2,
@@ -186444,7 +186517,7 @@
       "host": "freschrealestate.nl",
       "kans": {
         "url": "https://freschrealestate.nl/referenties/pelekas-apartments-corfu/",
-        "gezien": 1798533955638
+        "gezien": 1798574721534
       },
       "merk": {
         "p": 3,
@@ -186546,7 +186619,7 @@
       "host": "friestrading.nl",
       "kans": {
         "url": "https://friestrading.nl/huur-opzeggen/",
-        "gezien": 1798533912041
+        "gezien": 1798574720428
       },
       "merk": {
         "p": 3,
@@ -186622,7 +186695,7 @@
       "host": "riantmakelaars.nl",
       "kans": {
         "url": "https://www.riantmakelaars.nl/aanbod/huuraanbod/",
-        "gezien": 1798533927629
+        "gezien": 1798574719370
       },
       "merk": {
         "p": 4,
@@ -186672,7 +186745,7 @@
       "host": "fryskmakelaars.nl",
       "kans": {
         "url": "https://www.fryskmakelaars.nl/woningaanbod/huur",
-        "gezien": 1798533882478
+        "gezien": 1798574717403
       },
       "merk": {
         "p": 4,
@@ -186864,7 +186937,7 @@
       "host": "fundingshare.com",
       "kans": {
         "url": "https://fundingshare.com/woningaanbod/huur",
-        "gezien": 1798533888618
+        "gezien": 1798574717190
       },
       "merk": {
         "p": 6,
@@ -186939,7 +187012,7 @@
       "host": "fynmakelaardij.nl",
       "kans": {
         "url": "https://www.fynmakelaardij.nl/diensten/de-verhuurmakelaar/",
-        "gezien": 1798533965395
+        "gezien": 1798574749799
       },
       "merk": {
         "p": 3,
@@ -187029,7 +187102,7 @@
       "host": "g-omakelaarshaarlem.nl",
       "kans": {
         "url": "https://www.g-omakelaarshaarlem.nl/huurwoningen",
-        "gezien": 1798533893984
+        "gezien": 1798574718066
       },
       "merk": {
         "p": 4,
@@ -187142,7 +187215,7 @@
       "host": "gabypayensmakelaars.nl",
       "kans": {
         "url": "https://www.gabypayensmakelaars.nl/woningaanbod/huur",
-        "gezien": 1798533901871
+        "gezien": 1798574718601
       },
       "merk": {
         "p": 6,
@@ -187234,7 +187307,7 @@
       "host": "gamakelaars.nl",
       "kans": {
         "url": "https://gamakelaars.nl/diensten/verhuur/",
-        "gezien": 1798533925048
+        "gezien": 1798574721699
       },
       "merk": {
         "p": 6,
@@ -187350,7 +187423,7 @@
       "host": "garageplaza-assen-lp.replit.app",
       "kans": {
         "url": "https://garageplaza-assen-lp.replit.app/woningaanbod/huur",
-        "gezien": 1798533911380
+        "gezien": 1798574718943
       },
       "merk": {
         "p": 6,
@@ -187400,7 +187473,7 @@
       "host": "garbe-industrial.de",
       "kans": {
         "url": "https://www.garbe-industrial.de/netherlands/for-rent/",
-        "gezien": 1798533895372
+        "gezien": 1798574719581
       },
       "merk": {
         "p": 2,
@@ -187533,7 +187606,7 @@
       "host": "gbvastgoed.nl",
       "kans": {
         "url": "https://gbvastgoed.nl/huurdesk/",
-        "gezien": 1798533922682
+        "gezien": 1798574723271
       },
       "merk": {
         "p": 3,
@@ -187619,7 +187692,7 @@
       "host": "gebouwonderhouden.nl",
       "kans": {
         "url": "https://gebouwonderhouden.nl/huur-opzeggen/",
-        "gezien": 1798533918216
+        "gezien": 1798574721819
       },
       "merk": {
         "p": 2,
@@ -187659,7 +187732,7 @@
       "host": "gebtoren.nl",
       "kans": {
         "url": "https://www.gebtoren.nl/huur-nu-de-ruimte-op-verdieping-1/",
-        "gezien": 1798533924011
+        "gezien": 1798574721236
       },
       "merk": {
         "p": 2,
@@ -187698,7 +187771,7 @@
       "host": "gedekabeheer.nl",
       "kans": {
         "url": "https://www.gedekabeheer.nl/aanbod/woningaanbod/huur",
-        "gezien": 1798533911749
+        "gezien": 1798574719142
       },
       "merk": {
         "p": 3,
@@ -187728,7 +187801,7 @@
       "host": "geersmakelaardij.nl",
       "kans": {
         "url": "https://www.geersmakelaardij.nl/verhuur/",
-        "gezien": 1798533931105
+        "gezien": 1798574720832
       },
       "merk": {
         "p": 6,
@@ -187813,7 +187886,7 @@
       "host": "geldermanfabriek.nl",
       "kans": {
         "url": "https://geldermanfabriek.nl/huurders/",
-        "gezien": 1798533917271
+        "gezien": 1798574719253
       },
       "merk": {
         "p": 2,
@@ -187852,7 +187925,7 @@
       "host": "gelderschewoningbouw.nl",
       "kans": {
         "url": "https://gelderschewoningbouw.nl/houten-woning/schuurwoning/",
-        "gezien": 1798534029443
+        "gezien": 1798574734369
       },
       "merk": {
         "p": 7,
@@ -188236,7 +188309,7 @@
       "host": "geoss.nl",
       "kans": {
         "url": "https://www.geoss.nl/woningaanbod/huur",
-        "gezien": 1798533923449
+        "gezien": 1798574719572
       },
       "merk": {
         "p": 6,
@@ -188572,7 +188645,7 @@
       "host": "getreuer.nl",
       "kans": {
         "url": "https://www.getreuer.nl/huur/aanbod/",
-        "gezien": 1798533949530
+        "gezien": 1798574721332
       },
       "merk": {
         "p": 8,
@@ -188850,7 +188923,7 @@
       "host": "giandi.nl",
       "kans": {
         "url": "https://giandi.nl/woningaanbod/huur",
-        "gezien": 1798533936830
+        "gezien": 1798574719858
       },
       "merk": {
         "p": 6,
@@ -188888,7 +188961,7 @@
       "host": "gierkink.nl",
       "kans": {
         "url": "https://www.gierkink.nl/aanbod/woningaanbod/huur/",
-        "gezien": 1798534011502
+        "gezien": 1798574755105
       },
       "merk": {
         "p": 3,
@@ -189096,7 +189169,7 @@
       "host": "gildemakelaars.nl",
       "kans": {
         "url": "https://gildemakelaars.nl/diensten/verhuur/",
-        "gezien": 1798534040753
+        "gezien": 1798574734023
       },
       "merk": {
         "p": 3,
@@ -189120,7 +189193,7 @@
       "host": "ginkelbemmelen.nl",
       "kans": {
         "url": "https://ginkelbemmelen.nl/uw-situatie/huur-naar-koop",
-        "gezien": 1798533950498
+        "gezien": 1798574721311
       },
       "merk": {
         "p": 4,
@@ -189159,7 +189232,7 @@
       "host": "giscovery.com",
       "kans": {
         "url": "https://giscovery.com/woningaanbod/huur",
-        "gezien": 1798533942724
+        "gezien": 1798574720618
       },
       "merk": {
         "p": 6,
@@ -189305,7 +189378,7 @@
       "host": "globalhomemanagement.com",
       "kans": {
         "url": "https://www.globalhomemanagement.com/dubai/verhuur",
-        "gezien": 1798533945752
+        "gezien": 1798574720693
       },
       "merk": {
         "p": 2,
@@ -189345,7 +189418,7 @@
       "host": "globevastgoed.nl",
       "kans": {
         "url": "https://www.box3vastgoedverhuur.nl/woningaanbod/huur/",
-        "gezien": 1798533986327
+        "gezien": 1798574727791
       },
       "merk": {
         "p": 4,
@@ -189465,7 +189538,7 @@
       "host": "goedesteen.nl",
       "kans": {
         "url": "https://www.goedesteen.nl/te-huur/woningen/woning-rijnland-30",
-        "gezien": 1798533958031
+        "gezien": 1798574722009
       },
       "merk": {
         "p": 4,
@@ -189711,7 +189784,7 @@
       "host": "golden-star-estate.com",
       "kans": {
         "url": "https://golden-star-estate.com/huurwoningen",
-        "gezien": 1798533973433
+        "gezien": 1798574722854
       },
       "merk": {
         "p": 5,
@@ -189788,7 +189861,7 @@
       "host": "goodguys.nl",
       "kans": {
         "url": "https://www.goodguys.nl/nl/woningaanbod/huur?salesRentals=rentals",
-        "gezien": 1798533965053
+        "gezien": 1798574721985
       },
       "merk": {
         "p": 9,
@@ -189810,7 +189883,7 @@
       "host": "goodwinwestbay.com",
       "kans": {
         "url": "https://www.goodwinwestbay.com/huurwoningen/",
-        "gezien": 1798534004366
+        "gezien": 1798574729933
       },
       "merk": {
         "p": 3,
@@ -189832,7 +189905,7 @@
       "host": "gooienbeheer.nl",
       "kans": {
         "url": "https://www.gooienbeheer.nl/particuliere-huurwoningen/",
-        "gezien": 1798533946639
+        "gezien": 1798574722100
       },
       "merk": {
         "p": 3,
@@ -189899,7 +189972,7 @@
       "host": "wvmakelaardij.nl",
       "kans": {
         "url": "https://www.wvmakelaardij.nl/nl/woningaanbod/huur?salesRentals=rentals",
-        "gezien": 1798533989654
+        "gezien": 1798574723371
       },
       "merk": {
         "p": 4,
@@ -190011,7 +190084,7 @@
       "host": "gordijn-verhuur.nl",
       "kans": {
         "url": "https://www.gordijn-verhuur.nl/voor-huurders",
-        "gezien": 1798533973244
+        "gezien": 1798574723289
       },
       "merk": {
         "p": 3,
@@ -190189,7 +190262,7 @@
       "host": "goudzwaard.nl",
       "kans": {
         "url": "https://goudzwaard.nl/woningen/huur/",
-        "gezien": 1798533989796
+        "gezien": 1798574725154
       },
       "merk": {
         "p": 3,
@@ -190240,7 +190313,7 @@
       "host": "goversmakelaars.nl",
       "kans": {
         "url": "https://goversmakelaars.nl/aanhuur/",
-        "gezien": 1798533968713
+        "gezien": 1798574722060
       },
       "merk": {
         "p": 4,
@@ -190335,7 +190408,7 @@
       "host": "grasdakwoning.nl",
       "kans": {
         "url": "https://grasdakwoning.nl/verhuur-en-beschikbaarheid/",
-        "gezien": 1798533987359
+        "gezien": 1798574723912
       },
       "merk": {
         "p": 7,
@@ -190359,7 +190432,7 @@
       "host": "grasgroep.nl",
       "kans": {
         "url": "https://www.grasgroep.nl/aanbod/raadhuisstraat-59a-rosmalen-te-huur/",
-        "gezien": 1798533969016
+        "gezien": 1798574722349
       },
       "merk": {
         "p": 4,
@@ -190542,7 +190615,7 @@
       "host": "greenhorn.nl",
       "kans": {
         "url": "https://www.greenhorn.nl/diensten/verhuur",
-        "gezien": 1798533974660
+        "gezien": 1798574721548
       },
       "merk": {
         "p": 5,
@@ -190732,7 +190805,7 @@
       "host": "grevelingmakelaardij.nl",
       "kans": {
         "url": "https://www.grevelingmakelaardij.nl/aanbod/woningaanbod/huur",
-        "gezien": 1798533982191
+        "gezien": 1798574723083
       },
       "merk": {
         "p": 5,
@@ -190753,7 +190826,7 @@
       "host": "grevingvastgoed.nl",
       "kans": {
         "url": "https://www.grevingvastgoed.nl/huuraanbod/",
-        "gezien": 1798533972941
+        "gezien": 1798574723109
       },
       "merk": {
         "p": 5,
@@ -190777,7 +190850,7 @@
       "host": "greystar.com",
       "kans": {
         "url": "https://www.greystar.com/homes-to-rent",
-        "gezien": 1798534015121
+        "gezien": 1798574725547
       },
       "merk": {
         "p": 9,
@@ -190922,7 +190995,7 @@
       "host": "groenedak.nl",
       "kans": {
         "url": "https://www.groenedak.nl/verhuur/e-bakfiets/",
-        "gezien": 1798534018612
+        "gezien": 1798574729168
       },
       "merk": {
         "p": 4,
@@ -190952,7 +191025,7 @@
       "host": "groeneraedt.nl",
       "kans": {
         "url": "https://www.groeneraedt.nl/diensten/verhuur/",
-        "gezien": 1798534053014
+        "gezien": 1798574756719
       },
       "merk": {
         "p": 3,
@@ -191109,7 +191182,7 @@
       "host": "groenstaet.nl",
       "kans": {
         "url": "https://groenstaet.nl/makelaardij/expatverhuur/",
-        "gezien": 1798534001721
+        "gezien": 1798574727058
       },
       "merk": {
         "p": 2,
@@ -191167,7 +191240,7 @@
       "host": "groenwonenvlist.nl",
       "kans": {
         "url": "https://www.groenwonenvlist.nl/mijn-woning/huren/huurovereenkomst-wijzigen/",
-        "gezien": 1798533981200
+        "gezien": 1798574722146
       },
       "merk": {
         "p": 7,
@@ -191189,7 +191262,7 @@
       "host": "groepcaenencapitalfund.be",
       "kans": {
         "url": "https://www.groepcaenencapitalfund.be/nl/verhuurd-vastgoed",
-        "gezien": 1798533990151
+        "gezien": 1798574723536
       },
       "merk": {
         "p": 2,
@@ -191246,7 +191319,7 @@
       "host": "grondengoed.nl",
       "kans": {
         "url": "https://www.grondengoed.nl/huur",
-        "gezien": 1798533989181
+        "gezien": 1798574723219
       },
       "merk": {
         "p": 3,
@@ -191267,7 +191340,7 @@
       "host": "grondig.nl",
       "kans": {
         "url": "https://www.grondig.nl/woningaanbod/huur",
-        "gezien": 1798533987736
+        "gezien": 1798574722734
       },
       "merk": {
         "p": 6,
@@ -191315,7 +191388,7 @@
       "host": "grondparticipaties.nl",
       "kans": {
         "url": "https://www.grondparticipaties.nl/woningaanbod/huur",
-        "gezien": 1798533988479
+        "gezien": 1798574723181
       },
       "merk": {
         "p": 6,
@@ -191418,7 +191491,7 @@
       "host": "grootmakelaar.nl",
       "kans": {
         "url": "https://grootmakelaar.nl/woningaanbod/huur",
-        "gezien": 1798533995198
+        "gezien": 1798574724111
       },
       "merk": {
         "p": 4,
@@ -191477,7 +191550,7 @@
       "host": "grotelscheheide.nl",
       "kans": {
         "url": "https://www.grotelscheheide.nl/woningaanbod/huur",
-        "gezien": 1798533986081
+        "gezien": 1798574722139
       },
       "merk": {
         "p": 6,
@@ -191516,7 +191589,7 @@
       "host": "group-abc.nl",
       "kans": {
         "url": "https://www.group-abc.nl/woningaanbod/huur",
-        "gezien": 1798533992979
+        "gezien": 1798574723534
       },
       "merk": {
         "p": 6,
@@ -191590,7 +191663,7 @@
       "host": "groza.nl",
       "kans": {
         "url": "https://groza.nl/woningaanbod/huur",
-        "gezien": 1798533993736
+        "gezien": 1798574723936
       },
       "merk": {
         "p": 6,
@@ -191888,7 +191961,7 @@
       "host": "gwmdbeheer.nl",
       "kans": {
         "url": "https://www.gwmdbeheer.nl/index.php/verhuur",
-        "gezien": 1798534002783
+        "gezien": 1798574725149
       },
       "merk": {
         "p": 2,
@@ -191953,7 +192026,7 @@
       "host": "h2makelaars.nl",
       "kans": {
         "url": "https://www.h2makelaars.nl/huurwoningen/",
-        "gezien": 1798534031402
+        "gezien": 1798574726622
       },
       "merk": {
         "p": 4,
@@ -191975,7 +192048,7 @@
       "host": "h3.nl",
       "kans": {
         "url": "https://www.h3.nl/h3-landelijk-vastgoed/rentmeester-nvr/",
-        "gezien": 1798534060009
+        "gezien": 1798574729445
       },
       "merk": {
         "p": 3,
@@ -192092,7 +192165,7 @@
       "host": "haagsetoren.nl",
       "kans": {
         "url": "https://haagsetoren.nl/aanbod/woningaanbod/huur",
-        "gezien": 1798534006641
+        "gezien": 1798574725146
       },
       "merk": {
         "p": 3,
@@ -192116,7 +192189,7 @@
       "host": "haanvm.nl",
       "kans": {
         "url": "https://haanvm.nl/inzicht-wet-betaalbare-huur.html",
-        "gezien": 1798534002650
+        "gezien": 1798574724774
       },
       "merk": {
         "p": 4,
@@ -192175,7 +192248,7 @@
       "host": "haarlemmerstroom.nl",
       "kans": {
         "url": "https://haarlemmerstroom.nl/te-huur/",
-        "gezien": 1798533992478
+        "gezien": 1798574723545
       },
       "merk": {
         "p": 3,
@@ -192197,7 +192270,7 @@
       "host": "haarlemschehuizen.nl",
       "kans": {
         "url": "https://www.haarlemschehuizen.nl/aanbod/woningaanbod/huur/",
-        "gezien": 1798534075925
+        "gezien": 1798574758356
       },
       "merk": {
         "p": 3,
@@ -192271,7 +192344,7 @@
       "host": "haavens.nl",
       "kans": {
         "url": "https://www.haavens.nl/huurders/",
-        "gezien": 1798534001720
+        "gezien": 1798574726634
       },
       "merk": {
         "p": 3,
@@ -192372,7 +192445,7 @@
       "host": "hadetechservice.nl",
       "kans": {
         "url": "https://www.hadetechservice.nl/woningaanbod/huur",
-        "gezien": 1798534007086
+        "gezien": 1798574725145
       },
       "merk": {
         "p": 6,
@@ -192393,7 +192466,7 @@
       "host": "haegenskraanverhuur.nl",
       "kans": {
         "url": "https://haegenskraanverhuur.nl/te-huur/",
-        "gezien": 1798533996262
+        "gezien": 1798574725224
       },
       "merk": {
         "p": 2,
@@ -192468,7 +192541,7 @@
       "host": "hagedoorn-makelaars.nl",
       "kans": {
         "url": "https://www.hagedoorn-makelaars.nl/huuraanbod/",
-        "gezien": 1798533999179
+        "gezien": 1798574724521
       },
       "merk": {
         "p": 4,
@@ -192586,7 +192659,7 @@
       "host": "haije.nl",
       "kans": {
         "url": "https://haije.nl/woningaanbod/huur",
-        "gezien": 1798534011829
+        "gezien": 1798574724958
       },
       "merk": {
         "p": 6,
@@ -192625,7 +192698,7 @@
       "host": "hakbv.nl",
       "kans": {
         "url": "https://www.hakbv.nl/verhuur-en-onderhoud.html",
-        "gezien": 1798534011141
+        "gezien": 1798574725303
       },
       "merk": {
         "p": 2,
@@ -192726,7 +192799,7 @@
       "host": "haluco.com",
       "kans": {
         "url": "http://www.haluco.com/woningaanbod/huur",
-        "gezien": 1798534014910
+        "gezien": 1798574725873
       },
       "merk": {
         "p": 6,
@@ -192864,7 +192937,7 @@
       "host": "handelsondernemingkremer.com",
       "kans": {
         "url": "https://www.handelsondernemingkremer.com/products/ronix-20v-3-in-1-draadloze-multifunctionele-schuurmachine-12000-tpm-zonder-accu-en-lader",
-        "gezien": 1798534032856
+        "gezien": 1798574726899
       },
       "merk": {
         "p": 5,
@@ -192915,7 +192988,7 @@
       "host": "hanninkjorink.nl",
       "kans": {
         "url": "https://www.hanninkjorink.nl/diensten/verhuur/",
-        "gezien": 1798534088829
+        "gezien": 1798574758714
       },
       "merk": {
         "p": 3,
@@ -193073,7 +193146,7 @@
       "host": "hansscheenstra.nl",
       "kans": {
         "url": "https://www.hansscheenstra.nl/nl/diensten/aan-verhuur",
-        "gezien": 1798534052860
+        "gezien": 1798574728085
       },
       "merk": {
         "p": 7,
@@ -193095,7 +193168,7 @@
       "host": "connect-makelaars.remax.nl",
       "kans": {
         "url": "https://connect-makelaars.remax.nl/aanbod/huurwoningen",
-        "gezien": 1798534016639
+        "gezien": 1798574726077
       },
       "merk": {
         "p": 3,
@@ -193226,7 +193299,7 @@
       "host": "happybrokers.nl",
       "kans": {
         "url": "https://happybrokers.nl/woning-aanhuur/",
-        "gezien": 1798534041303
+        "gezien": 1798574728852
       },
       "merk": {
         "p": 3,
@@ -193248,7 +193321,7 @@
       "host": "happyhomehelpers.nl",
       "kans": {
         "url": "https://happyhomehelpers.nl/woningaanbod/huur",
-        "gezien": 1798534018387
+        "gezien": 1798574725778
       },
       "merk": {
         "p": 6,
@@ -193269,7 +193342,7 @@
       "host": "happylivingmakelaars.nl",
       "kans": {
         "url": "https://www.happylivingmakelaars.nl/huur-luxe-kamer-city-enschede/",
-        "gezien": 1798534061698
+        "gezien": 1798574729766
       },
       "merk": {
         "p": 4,
@@ -193354,7 +193427,7 @@
       "host": "deerenberg.nl",
       "kans": {
         "url": "https://www.deerenberg.nl/nl/diensten/verhuur",
-        "gezien": 1798534058002
+        "gezien": 1798574729101
       },
       "merk": {
         "p": 4,
@@ -193490,7 +193563,7 @@
       "host": "hart4og.nl",
       "kans": {
         "url": "https://www.hart4og.nl/woningaanbod/huur",
-        "gezien": 1798534028969
+        "gezien": 1798574726310
       },
       "merk": {
         "p": 6,
@@ -193600,7 +193673,7 @@
       "host": "hartstadmakelaars.nl",
       "kans": {
         "url": "https://hartstadmakelaars.nl/allocation-of-rental-properties/",
-        "gezien": 1798534060986
+        "gezien": 1798574730064
       },
       "merk": {
         "p": 8,
@@ -193821,7 +193894,7 @@
       "host": "hauzer.com",
       "kans": {
         "url": "https://hauzer.com/diensten/woningmakelaardij/verhuurmakelaar",
-        "gezien": 1798534044261
+        "gezien": 1798574728740
       },
       "merk": {
         "p": 5,
@@ -193860,7 +193933,7 @@
       "host": "havendreef.nl",
       "kans": {
         "url": "http://www.havendreef.nl/woningaanbod/huur",
-        "gezien": 1798534039588
+        "gezien": 1798574727632
       },
       "merk": {
         "p": 6,
@@ -194131,7 +194204,7 @@
       "host": "haymanrealestate.nl",
       "kans": {
         "url": "https://haymanrealestate.nl/woningen/te-huur",
-        "gezien": 1798534038417
+        "gezien": 1798574726673
       },
       "merk": {
         "p": 6,
@@ -194155,7 +194228,7 @@
       "host": "hazes.nl",
       "kans": {
         "url": "https://www.hazes.nl/huurwoningen",
-        "gezien": 1798534037150
+        "gezien": 1798574726876
       },
       "merk": {
         "p": 3,
@@ -194196,7 +194269,7 @@
       "host": "hb-vb.nl",
       "kans": {
         "url": "https://www.hb-vb.nl/vragen-klachtenformulier-huurders/",
-        "gezien": 1798534049943
+        "gezien": 1798574728269
       },
       "merk": {
         "p": 3,
@@ -194272,7 +194345,7 @@
       "host": "rivestavastgoedbeheer.nl",
       "kans": {
         "url": "https://rivestavastgoedbeheer.nl/woningverhuur/",
-        "gezien": 1798534057523
+        "gezien": 1798574729493
       },
       "merk": {
         "p": 3,
@@ -194294,7 +194367,7 @@
       "host": "hbvwijzijn.nl",
       "kans": {
         "url": "https://www.hbvwijzijn.nl/belangrijk-voor-u-om-als-huurder-te-weten/",
-        "gezien": 1798534059190
+        "gezien": 1798574729430
       },
       "merk": {
         "p": 3,
@@ -194360,7 +194433,7 @@
       "host": "hcre-group.com",
       "kans": {
         "url": "https://www.hcre-group.com/hcre-rentals",
-        "gezien": 1798534042647
+        "gezien": 1798574727308
       },
       "merk": {
         "p": 5,
@@ -194462,7 +194535,7 @@
       "host": "hdsvastgoed.nl",
       "kans": {
         "url": "https://hdsvastgoed.nl/vastgoed-verhuur/",
-        "gezien": 1798534057215
+        "gezien": 1798574730908
       },
       "merk": {
         "p": 2,
@@ -194511,7 +194584,7 @@
       "host": "morsink.nl",
       "kans": {
         "url": "https://www.morsink.nl/woningaanbod/huur",
-        "gezien": 1798534061540
+        "gezien": 1798574729552
       },
       "merk": {
         "p": 2,
@@ -194535,7 +194608,7 @@
       "host": "heddesmakelaardij.nl",
       "kans": {
         "url": "https://heddesmakelaardij.nl/project_category/verhuurd/",
-        "gezien": 1798534061525
+        "gezien": 1798574729327
       },
       "merk": {
         "p": 2,
@@ -194664,7 +194737,7 @@
       "host": "heeren17dronten.nl",
       "kans": {
         "url": "https://heeren17dronten.nl/verhuur-huren-van-ruimtes/",
-        "gezien": 1798534045598
+        "gezien": 1798574727735
       },
       "merk": {
         "p": 4,
@@ -194695,7 +194768,7 @@
       "host": "heerenhuys.info",
       "kans": {
         "url": "https://www.heerenhuys.info/woningaanbod/huur",
-        "gezien": 1798534054001
+        "gezien": 1798574728926
       },
       "merk": {
         "p": 6,
@@ -194798,7 +194871,7 @@
       "host": "heeringvastgoed.nl",
       "kans": {
         "url": "https://www.heeringvastgoed.nl/te-huur/",
-        "gezien": 1798534051137
+        "gezien": 1798574728310
       },
       "merk": {
         "p": 3,
@@ -194837,7 +194910,7 @@
       "host": "mijnheerlijkthuis.nl",
       "kans": {
         "url": "https://www.mijnheerlijkthuis.nl/woningaanbod/huur",
-        "gezien": 1798534077088
+        "gezien": 1798574731354
       },
       "merk": {
         "p": 3,
@@ -194965,7 +195038,7 @@
       "host": "heidadeken.nl",
       "kans": {
         "url": "https://heidadeken.nl/property/te-koop-verhuurd-studentenhuis-in-leiden/",
-        "gezien": 1798534084209
+        "gezien": 1798574730537
       },
       "merk": {
         "p": 6,
@@ -194998,7 +195071,7 @@
       "host": "heidingamakelaardij.nl",
       "kans": {
         "url": "https://www.heidingamakelaardij.nl/diensten/verhuur/",
-        "gezien": 1798534128542
+        "gezien": 1798574759383
       },
       "merk": {
         "p": 3,
@@ -195086,7 +195159,7 @@
       "host": "heikevastgoed.nl",
       "kans": {
         "url": "https://www.heikevastgoed.nl/soort/te-huur/",
-        "gezien": 1798534062755
+        "gezien": 1798574730559
       },
       "merk": {
         "p": 6,
@@ -195179,7 +195252,7 @@
       "host": "heimstaden.com",
       "kans": {
         "url": "https://heimstaden.com/nl/huurwoningen/?text=Amsterdam",
-        "gezien": 1798534083979
+        "gezien": 1798574730572
       },
       "merk": {
         "p": 8,
@@ -195348,7 +195421,7 @@
       "host": "hekking.nl",
       "kans": {
         "url": "https://www.hekking.nl/nl/woningaanbod/huur?salesRentals=rentals",
-        "gezien": 1798534081938
+        "gezien": 1798574730283
       },
       "merk": {
         "p": 8,
@@ -195388,7 +195461,7 @@
       "host": "helderinhoreca.nl",
       "kans": {
         "url": "https://www.helderinhoreca.nl/maatwerk/verhuur-comfort/",
-        "gezien": 1798534111297
+        "gezien": 1798574760038
       },
       "merk": {
         "p": 2,
@@ -195539,7 +195612,7 @@
       "host": "hellocity.nl",
       "kans": {
         "url": "https://hellocity.nl/te-huur/",
-        "gezien": 1798534063532
+        "gezien": 1798574730250
       },
       "merk": {
         "p": 2,
@@ -195647,7 +195720,7 @@
       "host": "hemmevantilburg.nl",
       "kans": {
         "url": "https://www.hemmevantilburg.nl/diensten/huur/",
-        "gezien": 1798534086775
+        "gezien": 1798574731745
       },
       "merk": {
         "p": 5,
@@ -195680,7 +195753,7 @@
       "host": "hendrikshousing.com",
       "kans": {
         "url": "https://hendrikshousing.com/our-rental-process/",
-        "gezien": 1798534069418
+        "gezien": 1798574730860
       },
       "merk": {
         "p": 3,
@@ -195775,7 +195848,7 @@
       "host": "hengeveld-vgm.nl",
       "kans": {
         "url": "https://hengeveld-vgm.nl/diensten/advisering-huurder/",
-        "gezien": 1798534095442
+        "gezien": 1798574732545
       },
       "merk": {
         "p": 3,
@@ -195799,7 +195872,7 @@
       "host": "hengevelt.nl",
       "kans": {
         "url": "https://www.hengevelt.nl/huurwoningen",
-        "gezien": 1798534073522
+        "gezien": 1798574729565
       },
       "merk": {
         "p": 5,
@@ -195841,7 +195914,7 @@
       "host": "henniekunnen.nl",
       "kans": {
         "url": "https://www.henniekunnen.nl/aanbod/woningaanbod/huur/",
-        "gezien": 1798534155086
+        "gezien": 1798574760063
       },
       "merk": {
         "p": 3,
@@ -195932,7 +196005,7 @@
       "host": "henrikox.nl",
       "kans": {
         "url": "https://www.henrikox.nl/verhuurmakelaar-veldhoven/",
-        "gezien": 1798534114295
+        "gezien": 1798574732272
       },
       "merk": {
         "p": 4,
@@ -287108,11 +287181,26 @@
     "triada.nl": {
       "paginas": {},
       "host": "triada.nl",
-      "laatst": 1798570967420,
-      "status": "ok",
+      "laatst": 1798574812094,
+      "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
-      "sinds": 1798539267841
+      "sinds": 1798539267841,
+      "kans": {
+        "url": "https://triada.nl/ik-huur/woning-huren/meer-over-woning-huren/",
+        "gezien": 1798574812094
+      },
+      "merk": {
+        "p": 8,
+        "h": 0,
+        "k": 0,
+        "js": false,
+        "s": 32,
+        "o": 6,
+        "b": "/portal/"
+      },
+      "missers": 1,
+      "ontdekNa": 1798920412094
     },
     "triadeso.nl": {
       "paginas": {},
@@ -319078,7 +319166,7 @@
       "gevonden": 0
     }
   },
-  "bijgewerkt": "2026-12-29T20:02:48.727Z",
+  "bijgewerkt": "2026-12-29T20:07:01.096Z",
   "versie": 5,
   "keur": 4
 }
