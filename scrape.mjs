@@ -1712,7 +1712,7 @@ function bepaalStad({ titel = "", tekst: tekst2 = "", url = "", bronStad = "", p
     const bekend = plaatsenIn(pc[1])[0];
     if (bekend) return bekend;
     const eerste = pc[1].split(/\s(?=Appartement|Woning|Huis|Studio|Kamer|Te\b|Huur|Nieuw|Beschikbaar)/)[0].trim();
-    return eerste.length >= 3 && eerste.length <= 30 ? eerste : "";
+    return !pagina && eerste.length >= 3 && eerste.length <= 30 && !/omschrijving|nederland|kenmerken|te huur|beschikbaar/i.test(eerste) ? eerste : "";
   };
   const viaPostcode = bijPostcode(pagina ? titel : alles);
   if (viaPostcode) return viaPostcode;
@@ -1889,7 +1889,7 @@ var noemt = (waar, stad) => {
 };
 function herzie(w, bron = {}) {
   if (!w || !w.url || geenWoning({ url: w.url, titel: w.titel, huur: w.huur, m2: w.m2, type: w.type })) return null;
-  const oud = /\d{2}|furnished|\bbedden\b|\bkamers?\b/i.test(w.stad || "") ? "" : w.stad || "";
+  const oud = /\d{2}|furnished|omschrijving|^nederland\b|te huur|\bbedden\b|\bkamers?\b/i.test(w.stad || "") ? "" : w.stad || "";
   let stad = oud && kenPlaats(oud, 2) || bepaalStad({ titel: w.titel, url: w.url, bronStad: oud || bron.stad || "" }) || oud;
   if (stad && !noemt(w.titel + " " + w.url, stad)) {
     const staart = kenPlaats((String(w.titel).replace(/[\s·•|–—-]+$/, "").match(/,\s*([^,]{4,40})$/) || [])[1] || "", 4), link = plaatsInSlug(padStukken(w.url).pop() || "");
@@ -2338,6 +2338,7 @@ var HREF_ZWAK = /(aanbod|woningen|huur|propert|listings|objecten|zoeken|search|a
 var TEKST_GOED = /(huuraanbod|huurwoningen|woningaanbod|te huur|aanbod|woningen|for rent|to rent|rentals|ik zoek|huren|find a home|properties|apartments|appartementen|kamers|rooms|available|beschikbaar|onze woningen|our homes)/i;
 var HUURT = /(huur|rent)/i;
 var KOOPT = /(koop|kopen|for sale|for-sale)/i;
+var WEG_KAART = /\b(verhuurd|onder optie|onder bod|verkocht|rented|under option|under offer)\b/i;
 var NIET2 = /(verhuren|verhuur-uw|uw-woning|aanmelden|inschrijven|contact|over-ons|about|nieuws|news|blog|verkopen|verkoop|taxatie|vacature|bedrijfs|bedrijven|zakelijk|commerci|kantoor|garagebox|parkeer|login|inloggen|privacy|voorwaarden|faq|beheer|hypothe|\.(pdf|jpg|png|zip)$|^mailto:|^tel:)/i;
 function aanbodLinks(html, basis, max = 5) {
   const $ = cheerio3.load(html);
@@ -2499,6 +2500,21 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
     const lijst2 = bruikbaar(ruw, bron);
     const hier = new Set(lijst2.map((w) => w.id));
     const kenmerk = (w) => [w.titel, w.stad, w.kaartHuur || w.huur, w.m2 || ""].join("|").toLowerCase();
+    for (const r of ruw) {
+      if (!r || !r.url || !WEG_KAART.test((r.titel || "") + " " + (r.tekst || ""))) continue;
+      let id = "";
+      try {
+        id = idVoor(r.url);
+      } catch {
+        continue;
+      }
+      const w = staat2.woningen[id];
+      if (w && w.bron === bron.naam && !hier.has(id)) {
+        delete staat2.woningen[id];
+        (info.afgekeurd ||= {})[id] = -now();
+        teller.verhuurd = (teller.verhuurd || 0) + 1;
+      }
+    }
     let weg = null;
     const eerder = (w) => {
       if (!weg) {
@@ -2513,9 +2529,14 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
     };
     for (const w of lijst2) {
       teller.gevonden++;
-      if (info.afgekeurd && info.afgekeurd[w.id]) {
+      const nee = (info.afgekeurd || {})[w.id];
+      if (nee > 0) {
         info.afgekeurd[w.id] = now();
         continue;
+      }
+      if (nee < 0) {
+        if (now() + nee < 72 * UUR) continue;
+        delete info.afgekeurd[w.id];
       }
       let bestaand = staat2.woningen[w.id];
       const nu2 = new Date(now()).toISOString();
@@ -2820,11 +2841,15 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
   };
   async function keurNa(bron, info, teller) {
     const open = bron.open === true, wanneer = (open ? 48 : 168) * UUR;
-    const rang = (w) => verdachtePrijs(w) ? 0 : !w.nagekeken ? 1 : open && w.keur !== KEUR ? 2 : !w.stad && !w.stadGezocht ? 3 : now() - (w.gekeken || 0) > wanneer ? 4 : 9;
+    const mist = (w) => {
+      const t = Date.parse(w.laatstGezien);
+      return info.vol > 0 && !w.viaKaart && !info.kaart && t < info.vol - 10 * 6e4 && now() - t < 48 * UUR && (w.gekeken || 0) < t + 10 * 6e4;
+    };
+    const rang = (w) => verdachtePrijs(w) ? 0 : !w.nagekeken ? 1 : mist(w) ? 1.5 : open && w.keur !== KEUR ? 2 : !w.stad && !w.stadGezocht ? 3 : now() - (w.gekeken || 0) > wanneer ? 4 : 9;
     const lijst2 = Object.values(staat2.woningen).filter((w) => w.bron === bron.naam && !(w.dicht && now() - w.dicht < 72 * UUR) && rang(w) < 9).sort((a, b2) => rang(a) - rang(b2) || (a.type === "Woning" ? 0 : 1) - (b2.type === "Woning" ? 0 : 1) || (a.gekeken || 0) - (b2.gekeken || 0) || (a.eerstGezien < b2.eerstGezien ? 1 : -1)).slice(0, open ? nakijken * 5 : nakijken).filter((w, i, l) => open || rang(w) < 4 || i < 5);
     const bestaatNiet = [], verhuurd = [];
-    const schrap = (w) => {
-      (info.afgekeurd ||= {})[w.id] = now();
+    const schrap = (w, later = false) => {
+      (info.afgekeurd ||= {})[w.id] = later ? -now() : now();
       delete staat2.woningen[w.id];
       const i = nieuw.findIndex((x) => x.id === w.id);
       if (i >= 0) {
@@ -2901,11 +2926,11 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
     for (const w of verhuurd) {
       if (overal) Object.assign(w, { nagekeken: true, keur: KEUR, gekeken: now() });
       else {
-        schrap(w);
+        schrap(w, true);
         teller.verhuurd = (teller.verhuurd || 0) + 1;
       }
     }
-    for (const [id, t] of Object.entries(info.afgekeurd || {})) if (now() - t > 30 * 24 * UUR) delete info.afgekeurd[id];
+    for (const [id, t] of Object.entries(info.afgekeurd || {})) if (now() - Math.abs(t) > 30 * 24 * UUR) delete info.afgekeurd[id];
   }
   async function doeBron(bron) {
     const info = staat2.bronnen[bron.naam] ||= { paginas: {} };
@@ -2954,15 +2979,25 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
         slaOp(bron, info, uit2.ruw, teller);
       } else status = await ontdek(bron, info, teller);
     } else {
+      const begin = now();
+      let heel = true;
       for (const url of urls) {
-        if (now() - start > budgetMs) break;
+        if (now() - start > budgetMs) {
+          heel = false;
+          break;
+        }
         const pagina = info.paginas[url] ||= {};
-        const res = await fetcher2.get(url, { etag: pagina.etag, lastModified: pagina.lastModified });
+        const res = await fetcher2.get(url, urls.length > 1 || info.diepNa && info.diepNa <= now() ? {} : { etag: pagina.etag, lastModified: pagina.lastModified });
         if (res.status === 304) {
           status = "ongewijzigd";
+          const van = Object.values(staat2.woningen).filter((w) => w.bron === bron.naam);
+          const grens2 = (info.gelezen || Math.max(0, ...van.map((w) => Date.parse(w.laatstGezien) || 0))) - 10 * 6e4;
+          for (const w of van) if (Date.parse(w.laatstGezien) >= grens2) w.laatstGezien = new Date(now()).toISOString();
+          if (info.diepNa) heel = false;
           continue;
         }
         if (res.status !== 200) {
+          heel = false;
           status = res.reden || "fout";
           if (res.reden === "geweigerd") geweigerd(info, res);
           break;
@@ -2972,11 +3007,15 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
         const { methode, ruw } = extract(res.html, res.url || url, bron);
         teller.methode = methode;
         const voor2 = teller.gevonden;
+        if (url === urls[0]) info.gelezen = begin;
         slaOp(bron, info, ruw, teller);
+        if (teller.gevonden === voor2) heel = false;
         if (status === "ok" && !ruw.length) status = "niets-herkend";
-        if (diep > 1 && teller.gevonden - voor2 >= 5 && (info.diepNa || 0) <= now()) {
+        const meer = diep > 1 && teller.gevonden - voor2 >= 5 ? vervolgPaginas(res.html, res.url || url, diep) : [];
+        if (meer.length && (info.diepNa || 0) > now()) heel = false;
+        else if (meer.length) {
           let vol = true;
-          for (const p of vervolgPaginas(res.html, res.url || url, diep)) {
+          for (const p of meer) {
             if (now() - start > budgetMs) {
               vol = false;
               break;
@@ -2996,9 +3035,11 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
             if (Object.keys(staat2.woningen).length === eerder && teller.paginas > 3 && !info.diepNa) break;
           }
           if (vol) info.diepNa = now() + 6 * UUR;
+          else heel = false;
         }
         if (teller.gevonden === voor2) await meldNul(bron, url, res.html, { methode, kaarten: ruw.length, voorbeeld: ruw.slice(0, 5) });
       }
+      if (heel) info.vol = begin;
       if (status === "ok" || status === "niets-herkend") info.nulRondes = teller.gevonden ? 0 : (info.nulRondes || 0) + 1;
     }
     if (nakijken && (status === "ok" || status === "ongewijzigd")) await keurNa(bron, info, teller);
@@ -3165,7 +3206,7 @@ var staat = await opslag.laad();
 var nu = Date.now();
 var vertrouwd = new Set(bronnen_default.filter((b2, i) => i < 226 || !/^[a-z0-9.-]+\.[a-z]{2,}$/.test(b2.naam)).map((b2) => b2.naam));
 var lijktWoning = (w) => kenPlaats(w.stad, 2) && [STRAAT.test(w.titel), /\d/.test(w.titel), w.m2, w.kamers, w.type && w.type !== "Woning"].filter(Boolean).length >= 2;
-var VAAG = /\b(appartement|apartment|woning|woonhuis|huis|studio|kamer|room|gemeubileerde?|furnished|available|beschikbaar|binnenstad|prachtige?|mooie?|ruime?|luxe|vrijstaande?|verhuur|herenhuis|bedroom)\b/i;
+var VAAG = /\b(appartement|apartment|woning|woonhuis|huis|studio|kamer|room|gemeubileerde?|furnished|available|beschikbaar|binnenstad|prachtige?|mooie?|ruime?|luxe|vrijstaande?|verhuur|herenhuis|bedroom|bekijken?|details?|property|perporty|per month|view)\b|^(in|te)\s/i;
 var NAGEKEKEN = /* @__PURE__ */ new Set(["vestim.nl"]);
 var openBron = new Set(bronnen.filter((b2) => b2.open).map((b2) => b2.naam));
 var perSite = {};
@@ -3175,7 +3216,10 @@ if (wachtkamer.size) console.log("eerst nakijken (lijkt een platform): " + [...w
 var kaal = (t) => String(t || "").toLowerCase().replace(/[^\p{L}\d]/gu, "");
 var toonTitel = (w) => kaal(w.titel) === kaal(w.stad) || !vertrouwd.has(w.bron) && !STRAAT.test(w.titel) && !/\d/.test(w.titel) && VAAG.test(w.titel) ? `${!w.type || w.type === "Woning" ? "Woonruimte" : w.type} in ${w.stad}` : w.titel;
 var compleet = (w) => vertrouwd.has(w.bron) && !(staat.bronnen[w.bron] || {}).kaart || lijktWoning(w);
-var vers = (w) => nu - new Date(w.laatstGezien).getTime() < 36 * 3600 * 1e3;
+var vers = (w) => {
+  const t = new Date(w.laatstGezien).getTime(), i = staat.bronnen[w.bron] || {};
+  return nu - t < (w.viaKaart || i.kaart ? 48 : 24) * 3600 * 1e3 || nu - t < 48 * 3600 * 1e3 && !((i.gelezen || 0) > t + 2 * 3600 * 1e3);
+};
 var netteNaam = (b2) => (b2.titel || b2.naam).replace(/\s+\(?(?:mid-rent and free sector|mid-rent|free sector|student rooms|exchange rooms.*|student stay)\)?$/i, "").replace(/\s+(?:vrije sector|Mariënburg Campus)$/i, "").replace(/^Wonen bij Bouwinvest$/, "Bouwinvest");
 var toon = new Map(bronnen.map((b2) => [b2.naam, netteNaam(b2)]));
 var adres = (u) => {
