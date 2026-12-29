@@ -1048,14 +1048,14 @@ import * as cheerio3 from "cheerio";
 import * as cheerio from "cheerio";
 
 // src/filter.mjs
-var ZAKELIJK_WOORD = /^(bog|bedrijfs[a-z]*|bedrijven[a-z]*|zakelijk[a-z]*|commerci[a-zë]*|commercial|kantoor(?!gracht|straat|weg|laan|plein|hof|kade)[a-z]*|kantoren|winkel(ruimten?|pand(en)?|units?)|winkels|horeca[a-z]*|praktijkruimten?|loods(en)?|opslag[a-z]*|garagebox(en)?|parkeer(plaats|plaatsen|plek|plekken|garage|ruimte)|parking|business|offices?|retail|storage|werkplaats)$/;
+var ZAKELIJK_WOORD = /^(bog|bedrijfs[a-z]*|bedrijven[a-z]*|zakelijk[a-z]*|commerci[a-zë]*|commercial|kantoor(?!gracht|straat|weg|laan|plein|hof|kade)[a-z]*|kantoren|winkel(ruimten?|pand(en)?|units?)|winkels|horeca[a-z]*|praktijkruimten?|loods(en)?|opslag[a-z]*|garagebox(en)?|parkeer(plaats|plaatsen|plek|plekken|garage|ruimte)|parking|business|offices?|retail|storage|werkplaats|goodwill|inventaris|eetcaf[eé]|restaurant|cafetaria|snackbar|lunchroom|vergaderruimten?|werkplek(ken)?|flexplek(ken)?|coworking|kapsalon|sportschool|showroom)$/;
 var ZAKELIJK_TEKST = /\b(bedrijfs(ruimte|pand|hal|unit|object|verzamelgebouw)[a-z]*|kantoor(ruimte|pand|unit)[a-z]*|winkel(ruimte|pand|unit)[a-z]*|horeca(ruimte|pand)[a-z]*|praktijkruimte[a-z]*|garagebox(en)?|opslag(box|unit)[a-z]*|parkeerplaats te huur|office space|retail space|commercial space)\b|\b(excl\.?|exclusief|ex\.?|excluding|plus|\+)\s*(btw|vat)\b/i;
 var WOON_TEKST = /\b(appartement(en)?|apartments?|woning|huurwoning|woonhuis|woonruimte|studio|kamers?|slaapkamers?|bedrooms?|rooms?|maisonnette|penthouse|villa|bovenwoning|benedenwoning|eengezinswoning)\b/i;
 var JAARPRIJS = /€\s*\d[\d.,]*(?:\s*,?-)?\s*(?:-\s*)?(?:\/\s?(?:jr|jaar|year)\b|per (?:jaar|year|annum)|p\.\s?j\.)/i;
 var KOOP_TEKST = /(?<![a-z])k\.\s?k\.(?![a-z])|\b(kosten koper|vrij op naam|vraagprijs|koopprijs|koopsom|te koop|for sale|bruto maandlast(en)?|maandlasten)\b|(?<![a-z])v\.\s?o\.\s?n\.(?![a-z])/i;
 var HUUR_TEKST = /\b(huur|huurprijs|kale huur|per maand|p\/m|rent|per month|pcm)\b|p\.\s?m\.|\/\s?(mnd|maand|month)\b/i;
 var KOOP_STUK = /^(koop|kopen|te-koop|koopwoning(en)?|koop-?aanbod|koopobjecten|for-sale|sale|buy|verkocht|verkoop)$/;
-var PAGINA_STUK = /^(products?|producten|shop|webshop|winkelwagen|winkelmand|cart|checkout|hypothe(ek|ken|ekadvies|ekrente)|kosten|tarie(f|ven)|prijzen|prijslijst|pricing|acties?|actie-.*|aanbiedingen?|terms(-.*)?|voorwaarden|algemene-voorwaarden|privacy(-.*)?|forgot-password|wachtwoord-vergeten|login|inloggen|register|registreren|aanbod-zoeken|uitgebreid-zoeken.*|hostel|hostels|hotels?|verzekering(en)?|faq|veelgestelde-vragen|blogs?|nieuws|nieuwsbericht(en)?|news|wp-content|portfolio_category|category|categorie|tag|agenda|cursus(sen)?|training(en)?|vacatures?|team|medewerkers|over-ons|contact|diensten|verkoopmakelaar|aankoopmakelaar|verhuurmakelaar|makelaars|startersdeal|taxaties?|investeren|verhuren|mijn-woning-verhuren|aankoop|verkopen|huurders|verhuurders)$/;
+var PAGINA_STUK = /^(products?|producten|shop|webshop|winkelwagen|winkelmand|cart|checkout|hypothe(ek|ken|ekadvies|ekrente)|kosten|tarie(f|ven)|prijzen|prijslijst|pricing|acties?|actie-.*|aanbiedingen?|terms(-.*)?|voorwaarden|algemene-voorwaarden|privacy(-.*)?|forgot-password|wachtwoord-vergeten|login|inloggen|register|registreren|aanbod-zoeken|uitgebreid-zoeken.*|hostel|hostels|hotels?|verzekering(en)?|faq|veelgestelde-vragen|blogs?|nieuws|nieuwsbericht(en)?|news|wp-content|portfolio_category|category|categorie|tag|agenda|cursus(sen)?|training(en)?|vacatures?|team|medewerkers|over-ons|contact|diensten|verkoopmakelaar|aankoopmakelaar|verhuurmakelaar|makelaars|startersdeal|taxaties?|investeren|verhuren|mijn-woning-verhuren|aankoop|verkopen|huurders|verhuurders|onze-wijken|wijken|buurten|complexen|voorraad|occasions?|neighbou?rhoods?|oproepen?)$/;
 var OVERZICHT = /^(rooms?-overview|overview|overzicht|woningaanbod|aanbod|huuraanbod|huurwoningen|huurwoning|te-huur|woningen|properties|listings|rentals|for-rent|kamers|objecten)$/;
 var STRAAT = /(straat|straatje|weg|laan|plein|kade|gracht|dijk|singel|plantsoen|steeg|dreef|hof|park|pad|baan|markt|boulevard|allee|wal|ring|burg|haven|donk|heuvel|erf)\b/i;
 var BESTAND = /\.(jpe?g|png|webp|gif|svg|pdf|zip|docx?|xlsx?)$/i;
@@ -1064,8 +1064,10 @@ function zelfdeSite(a, b2) {
   const x = kernHost(a), y = kernHost(b2);
   return !!x && !!y && (x === y || x.endsWith("." + y) || y.endsWith("." + x));
 }
-var INFO = /\b(huurverhoging|huuraanpassing|toewijzen|toewijzing|spelregels|voorrangsregel|huur betalen|huurtoeslag|start verhuur|starten met|inschrijven|veelgestelde|woningdelen|huisgenoot|kamers met aandacht|algemene informatie)\b|^(wat is|hoe |wanneer|waarom)|^(vrije ?sector( ?huur(woningen)?)?|midden(huur|segment)( ?(huur|woningen))*|sociale huur(woningen)?|huurwoning(en)?|appartementen)$/i;
+var INFO = /\b(huurverhoging|huuraanpassing|toewijzen|toewijzing|spelregels|voorrangsregel|huur betalen|huurtoeslag|start verhuur|starten met|inschrijven|veelgestelde|woningdelen|huisgenoot|kamers met aandacht|algemene informatie)\b|^(wat is|hoe |wanneer|waarom)|^(vrije ?sector( ?huur(woningen)?)?|midden(huur|segment)( ?(huur|woningen))*|sociale huur(woningen)?|huurwoningen|appartementen)$/i;
 var BUITEN = /(^|[\/ -])(bonaire|kralendijk|cura[cç]ao|willemstad cura|aruba|sint-maarten|st-maarten|kaya|caya|marbella|costa|algarve|italia|benaco|dubai|bali)([\/ -]|$)/i;
+var ZOEKER = /\b(zoekt|zoek|op zoek naar|is looking for|looking for an?|gezocht|wanted)\b/i;
+var MAAND_JAAR = /\b(?:jan|feb|maart|mrt|mar|apr|mei|may|jun|jul|aug|sep|okt|oct|nov|dec)[a-z]*\.?\s+(20\d\d)\b/i;
 var GOKKEN = /\b(casino|free ?spins|gokkast|slots|bonus)\b|★/i;
 var gokSite = (html) => (String(html || "").match(/\b(casino|free ?spins|gokkasten?|gokken|slots|wagering|sportweddenschap)/gi) || []).length >= 8;
 function padStukken(url) {
@@ -1082,7 +1084,7 @@ function koopPad(url) {
   const st = padStukken(url);
   return st.some((s) => KOOP_STUK.test(s)) && !st.some((s) => /^(huur|huren|te-huur|rent|for-rent)$/.test(s));
 }
-function geenWoning({ url = "", titel = "", tekst: tekst2 = "", huur = null, m2 = null }) {
+function geenWoning({ url = "", titel = "", tekst: tekst2 = "", huur = null, m2 = null, type = "" }) {
   const st = padStukken(url);
   if (!st.length && !/[?&][a-z_]*id=/i.test(url)) return "geen-pagina";
   const laatste = st[st.length - 1] || "";
@@ -1098,6 +1100,12 @@ function geenWoning({ url = "", titel = "", tekst: tekst2 = "", huur = null, m2 
   if (/^student prices\b/.test(kop) || INFO.test(kop) || INFO.test(laatste.replace(/[-_]+/g, " "))) return "gewone-pagina";
   if (BUITEN.test(st.join("/") + " " + kop)) return "buitenland";
   if (GOKKEN.test(kop)) return "reclame";
+  if (ZOEKER.test(kop)) return "zoeker";
+  const mj = kop.match(MAAND_JAAR);
+  if (mj && Number(mj[1]) < (/* @__PURE__ */ new Date()).getFullYear() - ((/* @__PURE__ */ new Date()).getMonth() < 2 ? 1 : 0)) return "oud";
+  if (/\d+\s*(?:t\/m|t-m|tot en met)\s*\d+/.test(kop)) return "complex";
+  if (/\b\d[\d. ]*\s*euro\b/.test(kop) && !STRAAT.test(kop)) return "gewone-pagina";
+  if (/\b0[\s-]*ong\b/.test(kop) && !(m2 >= 40)) return "geen-huisnummer";
   if (/\b0 (woningen|appartementen|homes|units)\b/.test(kop)) return "niets-vrij";
   if (/^(reset|wis|zoek|filter|sorteer|sort by|toon|verfijn|alle |all |laad)\b/.test(kop) && !STRAAT.test(kop) && !/\d/.test(kop)) return "gewone-pagina";
   const t = String(tekst2 || "");
@@ -1107,10 +1115,10 @@ function geenWoning({ url = "", titel = "", tekst: tekst2 = "", huur = null, m2 
     if (KOOP_TEKST.test(t) && !HUUR_TEKST.test(t)) return "koop";
     if (/(?:€|\bEUR\b)\s*(?:(?:[5-9]\d|\d{3})[.,]\d{3}|\d{3}\s\d{3}(?!\s*m)|\d[.,]\d{3}[.,]\d{3}|[5-9]\d{4}|\d{6,7})(?![.,]?\d)/.test(t) && !/\b(te huur|huurprijs|kale huur|for rent|rental price|huurwoning)\b/i.test(titel + " " + t)) return "koop";
   }
-  if (m2 >= 250 && huur && huur / m2 < 7.5 && !/\b(slaapkamers?|bedrooms?|villa|woonhuis|boerderij)\b/i.test(titel + " " + t)) return "zakelijk";
+  if (m2 >= 250 && huur && huur / m2 < 7.5 && type !== "Huis" && !/\b(slaapkamers?|bedrooms?|villa|woonhuis|boerderij)\b/i.test(titel + " " + t)) return "zakelijk";
   return "";
 }
-var LEEG = /^(\(.*\)|appartement|woonhuis|woning|huis|studio|kamer|bovenwoning|benedenwoning|maisonnette|overdracht|kenmerken|omschrijving|algemeen|kale huurprijs:?|huurprijs:?|vastgoedeigenaren|beschikbaar|available|te huur|for rent|huur|excl\.?|incl\.?|nieuw|new|in centrum|bij ov.*|in bosrijke omgeving|k\.?\s?k\.?.*|bekijk.*|lees meer|meer info.*|details|klik hier|e \d+|\d+|€.*|-|—)?$/i;
+var LEEG = /^(\(.*\)|huurwoning|huurappartement|woonruimte|appartement|woonhuis|woning|huis|studio|kamer|bovenwoning|benedenwoning|maisonnette|overdracht|kenmerken|omschrijving|algemeen|kale huurprijs:?|huurprijs:?|vastgoedeigenaren|beschikbaar|available|te huur|for rent|huur|excl\.?|incl\.?|nieuw|new|in centrum|bij ov.*|in bosrijke omgeving|k\.?\s?k\.?.*|bekijk.*|lees meer|meer info.*|details|klik hier|e \d+|\d+|€.*|-|—)?$/i;
 var KLEIN = /* @__PURE__ */ new Set(["van", "de", "den", "der", "het", "'t", "aan", "op", "in", "te", "ten", "ter", "en", "bij", "over", "tot", "the", "of"]);
 var ID_STUK = /^([0-9a-f]{12,}|\d+|[a-z]{1,3}-?\d{3,}[a-z0-9]*|[0-9a-f-]{30,}|object|detail|details|tijdelijk-huren|woonruimte|huren|huur|appartement|woonhuis|kamer|studio)$/i;
 var plat = (s) => String(s || "").toLowerCase().replace(/[^\p{L}\d]/gu, "");
@@ -1162,15 +1170,15 @@ function netteTitel(titel, stad = "", url = "") {
   t = t.replace(/^\d{4}\s?[A-Z]{2}\b[\s,]*/, "");
   const pc = t.search(/[\s,(]*\b\d{4}\s?[A-Z]{2}\b/);
   if (pc >= 4) t = t.slice(0, pc);
-  t = t.replace(/(\d\S*)\s+\d{4}\s?[a-z]{2}$/i, "$1").replace(/(\p{L}{3})\s+(?:woningen\s+)?\d+\s+(?:woningen|appartementen)\b.*$/iu, "$1");
+  t = t.replace(/\s+\d{2,3}\s*m\s?(?:2|²)$/i, "").replace(/(\d\S*)\s+\d{4}\s?[a-z]{2}$/i, "$1").replace(/(\p{L}{3})\s+(?:woningen\s+)?\d+\s+(?:woningen|appartementen)\b.*$/iu, "$1");
   t = t.replace(/[\s,–—-]+(?:nederland|the netherlands|netherlands|holland)$/i, "");
   t = t.replace(/(?:[\s,–—-]+(?:\/\s?mnd|p\/m|p\.?\s?m\.?|per maand|excl\.?|incl\.?))+$/i, "");
   t = zonderTeHuur(t);
   t = t.replace(/^(?:huis|appartement|woning|object)\s+\d{5,}\s+/i, "");
   t = t.replace(/^(?:eengezinswoning|tussenwoning|hoekwoning|appartement|bovenwoning|benedenwoning|maisonnette|herenhuis)\s+(?=\S{3}.*\d)/i, "");
-  const w = t.split(" "), kaal = w.map((x) => x.toLowerCase().replace(/[^\p{L}\d]/gu, ""));
+  const w = t.split(" "), kaal2 = w.map((x) => x.toLowerCase().replace(/[^\p{L}\d]/gu, ""));
   for (let k = 2; k <= w.length - 2; k++) {
-    if (kaal[k] && kaal[k].length > 1 && kaal[k] === kaal[0] && kaal[k + 1] === kaal[1]) {
+    if (kaal2[k] && kaal2[k].length > 1 && kaal2[k] === kaal2[0] && kaal2[k + 1] === kaal2[1]) {
       t = w.slice(0, k).join(" ");
       break;
     }
@@ -1314,7 +1322,7 @@ function uitKaarten($, basis) {
     const tekst2 = tekstVan(gevonden);
     const links = $k.is("a[href]") ? $k : $k.find("a[href]");
     if (tekst2.length > 1500 || links.length > 12) return;
-    if (!$k.find("h1,h2,h3,h4,h5").length && !/\d\s*m\s?(?:²|2)|kamer|room/i.test(tekst2) && !PER_MAAND.test(tekst2)) return;
+    if (!$k.find("h1,h2,h3,h4,h5").length && !/\d\s*m\s?(?:²|2)|kamer|room/i.test(tekst2) && !PER_MAAND.test(tekst2) && !/\b(te huur|for rent)\b/i.test(tekst2)) return;
     const $kop = $k.find("h1,h2,h3,h4,h5,[class*=title],[class*=titel],[class*=address],[class*=adres],[class*=street],[class*=straat]").first();
     let $link = $kop.find("a[href]").first();
     if (!$link.length) $link = $kop.closest("a[href]");
@@ -1772,10 +1780,10 @@ function dubbelSleutel(w) {
 var GOEDKOOP_MAG = /(gapph|livable|ad-?hoc|interveste|leegstand|anti-?kraak|tijdelijk|camelot|villex|alvast|zwerfkei|prevenda|monoma)/i;
 function verdachtePrijs(w) {
   if (GOEDKOOP_MAG.test(w.url)) return false;
-  return w.huur < 300 && w.type !== "Kamer" || w.huur < 200 || w.m2 >= 45 && w.huur / w.m2 < 4.2;
+  return w.huur < 300 && w.type !== "Kamer" || w.huur < 200 || w.m2 >= 45 && w.huur / w.m2 < (/huur|rent/i.test(w.url) ? 4.2 : 6);
 }
 var schoon = (s, max) => String(s || "").replace(/\s+/g, " ").trim().slice(0, max);
-var grootte = (type, m2) => type === "Studio" && m2 > 75 ? "Woning" : m2 && m2 <= 15 && /^(Woning|Appartement|Huis)$/.test(type) ? "Kamer" : type;
+var grootte = (type, m2) => type === "Studio" && m2 > 75 || type === "Kamer" && m2 > 60 ? "Woning" : m2 && m2 <= 15 && /^(Woning|Appartement|Huis)$/.test(type) ? "Kamer" : type;
 var klopt = (m2, huur) => m2 && huur / m2 > 120 ? null : m2;
 function normaliseer(ruw, bron) {
   if (!ruw || !ruw.url) return null;
@@ -1803,7 +1811,7 @@ function normaliseer(ruw, bron) {
   const postcode = (alles.match(/\b(\d{4})\s?([A-Z]{2})\b/) || [])[0] || ruw.postcode || "";
   const opgegeven = schoon(ruw.stad, 60);
   const stad = opgegeven && (kenPlaats(opgegeven, 2) || opgegeven) || bepaalStad({ titel: ruw.titel || "", tekst: ruw.tekst || "", url, bronStad: bron.stad || "" });
-  return {
+  return herzie({
     id: idVoor(url),
     url,
     titel: netteTitel(titel, stad, url) || titel,
@@ -1816,10 +1824,10 @@ function normaliseer(ruw, bron) {
     type: grootte(bepaalType((ruw.titel || titel) + " " + url, ruw.tekst), m2),
     oplevering: bepaalOplevering(alles),
     bron: bron.naam
-  };
+  }, bron);
 }
 function herzie(w, bron = {}) {
-  if (!w || !w.url || geenWoning({ url: w.url, titel: w.titel, huur: w.huur, m2: w.m2 })) return null;
+  if (!w || !w.url || geenWoning({ url: w.url, titel: w.titel, huur: w.huur, m2: w.m2, type: w.type })) return null;
   const stad = w.stad && kenPlaats(w.stad, 2) || bepaalStad({ titel: w.titel, url: w.url, bronStad: w.stad || bron.stad || "" }) || w.stad || "";
   const m2 = klopt(w.m2, w.huur);
   return { ...w, stad, m2, type: grootte(w.type, m2), titel: netteTitel(w.titel, stad, w.url) || w.titel };
@@ -1993,7 +2001,8 @@ function woningLinks(paginas, basis, deelNaam = "") {
 var EMMER = "https://overturemaps-us-west-2.s3.amazonaws.com";
 var SOORT = "real_estate|estate_agent|property_management|apartment|housing|rental_agen|letting|landlord|realt";
 var NAAM = "makelaar|makelaardij|huurwoning|woningverhuur|kamerverhuur|verhuurmakelaar|vastgoedbeheer|vastgoedmanagement|real estate|woningstichting|woningcorporatie|housing";
-var GEEN = "holiday|vacation|lodging|hotel|hostel|resort|campground|storage|senior|nursing|retirement";
+var GEEN = "holiday|vacation|lodging|hotel|hostel|resort|campground|storage|senior|nursing|retirement|vehicle|automotive|insurance|accountant";
+var TWIJFEL = "financial_service|attorney_or_law_firm|professional_service|corporate_or_business_office";
 var GRATIS = /^(gmail|googlemail|hotmail|outlook|live|msn|yahoo|icloud|me|mac|aol|ziggo|kpnmail|kpnplanet|planet|xs4all|home|upcmail|casema|chello|hetnet|telfort|tele2|solcon|zeelandnet|online|quicknet|versatel|wxs|proton|protonmail|gmx|mail|email|onsmail|caiway|kabelfoon|freeler|dds|concepts|filternet|delta|tiscali|wanadoo|zonnet|12move|orange|scarlet|telenet|skynet)\./i;
 var ANDERS3 = /(taxat|taxeer|notari|hypothe|verzeker|financier|vve|vereniging|bouwkund|keuring|bouwinspect|architect|aannem|ontwikkel|develop|invest|beleg|bedrijfsmakelaar|bedrijfshuisvest|bedrijfsonroerend|kantoor|agrarisch|storage|opslag|schoonmaak|cleaning|energielabel|woonverzeker|styling|stag(e|ing)|interieur|verhuisbedrijf|verhuizing|cowork|flexwerk|vergader|makelaarsland|zelfverkoop|kadaster|gemeente|scheep|jacht|boten|machine|auto|bedrijfsovername|vakantie|recreatie|camping|bungalow)/i;
 var delen = (xml, re) => [...String(xml).matchAll(re)].map((m) => m[1]);
@@ -2018,9 +2027,12 @@ function vraag(bestanden, kolommen) {
 FROM ${uit2}
 WHERE bbox.xmin BETWEEN 3.2 AND 7.3 AND bbox.ymin BETWEEN 50.7 AND 53.7 AND addresses[1].country = 'NL'
   AND (regexp_matches(lower(${soort}), '${SOORT}') OR regexp_matches(lower(coalesce(names.primary, '')), '${NAAM}')) AND NOT regexp_matches(lower(${soort}), '${GEEN}')
+  AND NOT (regexp_matches(lower(${heeft("basic_category") ? "coalesce(basic_category, '')" : "''"}), '${TWIJFEL}') AND NOT regexp_matches(lower(coalesce(names.primary, '')), 'makela|huur|vastgoed|wonen|housing|estate'))
   ${heeft("operating_status") ? "AND coalesce(CAST(operating_status AS VARCHAR), 'open') <> 'permanently_closed'" : ""}
   ${heeft("confidence") ? "AND coalesce(confidence, 1) >= 0.3" : ""}`;
 }
+var NIETS_TE_HUUR = /(^|[.-])(bochane|dinkgreveadvies|daarlerveenzuid|aignederland|appartementamsterdam|dewillemoffices)\.|office|kantoor|bedrijfspand|garagebox|boxhuur|parkeer|parking|webdesign|webmakelaar|airbnb|woningnet|kamerkampioen|wachtkamer|badkamer/i;
+var bruikbareSite = (m) => !NIETS_TE_HUUR.test(m.naam);
 function sitesUit(rijen) {
   const uit2 = /* @__PURE__ */ new Map();
   for (const r of rijen || []) {
@@ -2252,8 +2264,8 @@ function kijkmerk(html) {
     if (n >= 250 && n <= 9e3) h++;
     else if (n > 4e4) k++;
   }
-  const kaal = s.replace(/<(script|style)[\s\S]*?<\/\1>/gi, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().length;
-  return { h, k, js: kaal < 700 || /id="(__next|__nuxt|root|app)"[^>]*>\s*<\/div>/i.test(s) };
+  const kaal2 = s.replace(/<(script|style)[\s\S]*?<\/\1>/gi, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().length;
+  return { h, k, js: kaal2 < 700 || /id="(__next|__nuxt|root|app)"[^>]*>\s*<\/div>/i.test(s) };
 }
 async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2, budgetMs = 22e3, bewaarDagen = 14, maxWoningen = 5e3, gelijktijdig = 1, minBronIntervalMs = 0, nakijken = 12, diep = 15, fase: fase2 = "alles", aanvullen = true, now = () => Date.now(), opNul = null }) {
   const start = now();
@@ -2266,6 +2278,7 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
   const actief = new Map(bronnen2.filter((b2) => b2.actief).map((b2) => [b2.naam, b2]));
   const voor = {}, na = {};
   let geschrapt = 0;
+  const bekendVoor = new Map(Object.values(staat2.woningen).map((w) => [idVoor(w.url), { eerstGezien: w.eerstGezien, melden: w.melden }]));
   for (const [id, w] of Object.entries(staat2.woningen)) {
     voor[w.bron] = (voor[w.bron] || 0) + 1;
     const vandaan = (staat2.bronnen[w.bron] || {}).gevondenUrl;
@@ -2320,6 +2333,7 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
   const vanHost = /* @__PURE__ */ new Map();
   function bruikbaar(ruw, bron) {
     const l = ruw.map((r) => normaliseer(r, bron)).filter(Boolean);
+    if (l.length >= 4 && new Set(l.map((w) => w.huur)).size === 1 && !l.some((w) => w.m2 || w.kamers || STRAAT.test(w.titel) || /\d/.test(w.titel))) return [];
     const g = l.filter((w) => GRENZEN.has(w.huur));
     return g.length >= 3 && g.length >= l.length * 0.6 ? l.filter((w) => !GRENZEN.has(w.huur)) : l;
   }
@@ -2355,9 +2369,12 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
         else extra.kaartHuur = void 0;
         staat2.woningen[w.id] = { ...bestaand, ...w, ...extra, eerstGezien: bestaand.eerstGezien, laatstGezien: nu2 };
       } else {
-        staat2.woningen[w.id] = { ...w, eerstGezien: nu2, laatstGezien: nu2, melden: info.basis === true && !stil };
-        nieuw.push(staat2.woningen[w.id]);
-        teller.nieuw++;
+        const was = bekendVoor.get(w.id);
+        staat2.woningen[w.id] = { ...w, eerstGezien: nu2, laatstGezien: nu2, melden: info.basis === true && !stil, ...was || {} };
+        if (!was) {
+          nieuw.push(staat2.woningen[w.id]);
+          teller.nieuw++;
+        }
       }
     }
   }
@@ -2589,9 +2606,12 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
       }
       if (sleutel2) adressen.add(sleutel2);
       const nu2 = new Date(now()).toISOString();
-      staat2.woningen[w.id] = { ...w, eerstGezien: nu2, laatstGezien: nu2, nagekeken: true, melden: nieuws, ...aanvullen2 ? { viaKaart: true } : {} };
-      nieuw.push(staat2.woningen[w.id]);
-      teller.nieuw++;
+      const was = bekendVoor.get(w.id);
+      staat2.woningen[w.id] = { ...w, eerstGezien: nu2, laatstGezien: nu2, nagekeken: true, melden: nieuws, ...aanvullen2 ? { viaKaart: true } : {}, ...was || {} };
+      if (!was) {
+        nieuw.push(staat2.woningen[w.id]);
+        teller.nieuw++;
+      }
     }
     if (!rest) k.klaar = true;
     const eigen = Object.values(staat2.woningen).filter((w) => w.bron === bron.naam && (!aanvullen2 || w.viaKaart)).sort((a, b2) => a.laatstGezien < b2.laatstGezien ? -1 : 1);
@@ -2911,7 +2931,7 @@ if (fase !== "leveren" && env.OSM !== "uit" && (Date.now() - (makelaars.opgehaal
     writeFileSync("data/makelaars.json", JSON.stringify(makelaars));
   }
 }
-var bronnen = voegSamen(voegSamen(bronnen_default, makelaars.lijst), overture.lijst);
+var bronnen = voegSamen(voegSamen(bronnen_default, makelaars.lijst.filter(bruikbareSite)), overture.lijst.filter(bruikbareSite));
 var beurt = 0;
 if (fase === "verkennen") {
   const stand2 = await opslag.laad() || {};
@@ -2931,7 +2951,10 @@ var uit = await runScrape({ bronnen, opslag, fetcher, fase, budgetMs: Number(env
 var staat = await opslag.laad();
 var nu = Date.now();
 var vertrouwd = new Set(bronnen_default.filter((b2, i) => i < 226 || !/^[a-z0-9.-]+\.[a-z]{2,}$/.test(b2.naam)).map((b2) => b2.naam));
-var lijktWoning = (w) => kenPlaats(w.stad, 2) && (/\d/.test(w.titel) || STRAAT.test(w.titel) || w.m2 || w.kamers);
+var lijktWoning = (w) => kenPlaats(w.stad, 2) && [STRAAT.test(w.titel), /\d/.test(w.titel), w.m2, w.kamers, w.type && w.type !== "Woning"].filter(Boolean).length >= 2;
+var VAAG = /\b(appartement|apartment|woning|woonhuis|huis|studio|kamer|room|gemeubileerde?|furnished|available|beschikbaar|binnenstad|prachtige?|mooie?|ruime?|luxe|vrijstaande?|verhuur|herenhuis|bedroom)\b/i;
+var kaal = (t) => String(t || "").toLowerCase().replace(/[^\p{L}\d]/gu, "");
+var toonTitel = (w) => kaal(w.titel) === kaal(w.stad) || !vertrouwd.has(w.bron) && !STRAAT.test(w.titel) && !/\d/.test(w.titel) && VAAG.test(w.titel) ? `${!w.type || w.type === "Woning" ? "Woonruimte" : w.type} in ${w.stad}` : w.titel;
 var compleet = (w) => vertrouwd.has(w.bron) && !(staat.bronnen[w.bron] || {}).kaart || lijktWoning(w);
 var vers = (w) => nu - new Date(w.laatstGezien).getTime() < 36 * 3600 * 1e3;
 var netteNaam = (b2) => (b2.titel || b2.naam).replace(/\s+\(?(?:mid-rent and free sector|mid-rent|free sector|student rooms|exchange rooms.*|student stay)\)?$/i, "").replace(/\s+(?:vrije sector|Mariënburg Campus)$/i, "").replace(/^Wonen bij Bouwinvest$/, "Bouwinvest");
@@ -2943,7 +2966,7 @@ var woningen = Object.values(staat.woningen).filter((w) => vers(w) && compleet(w
   if (dubbel.has(k)) return false;
   dubbel.add(k);
   return true;
-}).map((w) => ({ id: w.id, titel: w.titel === w.stad ? `${!w.type || w.type === "Woning" ? "Woonruimte" : w.type} in ${w.stad}` : w.titel, stad: w.stad || "", type: w.type || "", huur: w.huur, m2: w.m2 || null, kamers: w.kamers || null, bron: toon.get(w.bron) || w.bron, url: w.url, eerstGezien: w.eerstGezien, melden: w.melden !== false })).reverse();
+}).map((w) => ({ id: w.id, titel: toonTitel(w), stad: w.stad || "", type: w.type || "", huur: w.huur, m2: w.m2 || null, kamers: w.kamers || null, bron: toon.get(w.bron) || w.bron, url: w.url, eerstGezien: w.eerstGezien, melden: w.melden !== false })).reverse();
 var perBron = {};
 for (const w of woningen) perBron[w.bron] = (perBron[w.bron] || 0) + 1;
 var stand = (b2) => (staat.bronnen[b2.naam] || {}).status || "";
