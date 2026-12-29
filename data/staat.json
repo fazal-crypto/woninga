@@ -24172,7 +24172,7 @@
       "oplevering": "",
       "bron": "RNC Wonen",
       "eerstGezien": "2026-12-28T11:56:09.117Z",
-      "laatstGezien": "2026-12-29T05:56:45.004Z",
+      "laatstGezien": "2026-12-29T12:26:32.907Z",
       "melden": false
     },
     "6e5eb9f9d971a130": {
@@ -24189,7 +24189,7 @@
       "oplevering": "",
       "bron": "RNC Wonen",
       "eerstGezien": "2026-12-28T11:56:09.117Z",
-      "laatstGezien": "2026-12-29T05:56:45.005Z",
+      "laatstGezien": "2026-12-29T12:26:32.907Z",
       "melden": false,
       "nagekeken": true
     },
@@ -24207,7 +24207,7 @@
       "oplevering": "",
       "bron": "RNC Wonen",
       "eerstGezien": "2026-12-28T11:56:09.117Z",
-      "laatstGezien": "2026-12-29T05:56:45.005Z",
+      "laatstGezien": "2026-12-29T12:26:32.907Z",
       "melden": false,
       "nagekeken": true
     },
@@ -24225,7 +24225,7 @@
       "oplevering": "",
       "bron": "RNC Wonen",
       "eerstGezien": "2026-12-28T11:56:09.117Z",
-      "laatstGezien": "2026-12-29T05:56:45.005Z",
+      "laatstGezien": "2026-12-29T12:26:32.907Z",
       "melden": false,
       "nagekeken": true
     },
@@ -24260,7 +24260,7 @@
       "oplevering": "",
       "bron": "RNC Wonen",
       "eerstGezien": "2026-12-28T11:56:09.117Z",
-      "laatstGezien": "2026-12-29T05:56:45.006Z",
+      "laatstGezien": "2026-12-29T12:26:32.907Z",
       "melden": false,
       "nagekeken": true
     },
@@ -24278,7 +24278,7 @@
       "oplevering": "",
       "bron": "RNC Wonen",
       "eerstGezien": "2026-12-28T11:56:09.117Z",
-      "laatstGezien": "2026-12-29T05:56:45.006Z",
+      "laatstGezien": "2026-12-29T12:26:32.907Z",
       "melden": false,
       "nagekeken": true
     },
@@ -24314,7 +24314,7 @@
       "oplevering": "",
       "bron": "RNC Wonen",
       "eerstGezien": "2026-12-28T11:56:09.117Z",
-      "laatstGezien": "2026-12-29T05:56:45.007Z",
+      "laatstGezien": "2026-12-29T12:26:32.907Z",
       "melden": false,
       "nagekeken": true
     },
@@ -24332,7 +24332,7 @@
       "oplevering": "",
       "bron": "RNC Wonen",
       "eerstGezien": "2026-12-28T11:56:09.118Z",
-      "laatstGezien": "2026-12-29T05:56:45.008Z",
+      "laatstGezien": "2026-12-29T12:26:32.907Z",
       "melden": false,
       "nagekeken": true
     },
@@ -24350,7 +24350,7 @@
       "oplevering": "",
       "bron": "RNC Wonen",
       "eerstGezien": "2026-12-28T11:56:09.118Z",
-      "laatstGezien": "2026-12-29T05:56:45.008Z",
+      "laatstGezien": "2026-12-29T12:26:32.907Z",
       "melden": false,
       "nagekeken": true
     },
@@ -28998,7 +28998,7 @@
       "oplevering": "",
       "bron": "RNC Wonen",
       "eerstGezien": "2026-12-28T14:18:02.142Z",
-      "laatstGezien": "2026-12-29T05:56:45.008Z",
+      "laatstGezien": "2026-12-29T12:26:32.907Z",
       "melden": true,
       "nagekeken": true
     },
@@ -31792,7 +31792,7 @@
       "oplevering": "",
       "bron": "RNC Wonen",
       "eerstGezien": "2026-12-28T15:43:35.827Z",
-      "laatstGezien": "2026-12-29T05:56:45.001Z",
+      "laatstGezien": "2026-12-29T12:26:32.907Z",
       "melden": true,
       "nagekeken": true
     },
@@ -86579,6 +86579,26 @@
       "laatstGezien": "2026-12-29T12:25:46.423Z",
       "nagekeken": true,
       "melden": false
+    },
+    "758472314aabebdf": {
+      "id": "758472314aabebdf",
+      "url": "https://www.a1d.nl/woningen/acaciaplein-111-schagen-905257baab3bc8d228439a8a32e8eeacdfb7e0/",
+      "titel": "Acaciaplein 111",
+      "stad": "Schagen",
+      "wijk": "",
+      "postcode": "1723 HC",
+      "huur": 710,
+      "m2": null,
+      "kamers": 2,
+      "type": "Appartement",
+      "oplevering": "",
+      "bron": "a1d.nl",
+      "keur": 2,
+      "gekeken": 1798547199750,
+      "eerstGezien": "2026-12-29T12:26:39.750Z",
+      "laatstGezien": "2026-12-29T12:26:39.750Z",
+      "nagekeken": true,
+      "melden": false
     }
   },
   "bronnen": {
@@ -89253,15 +89273,18 @@
     },
     "De Haagsche Makelaar": {
       "paginas": {},
-      "laatst": 1798542044132,
+      "laatst": 1798547189196,
       "status": "ok",
-      "gevonden": 2,
+      "gevonden": 1,
       "host": "dehaagschemakelaar.nl",
       "nulRondes": 0,
       "afgekeurd": {
-        "9f5c4a0acbbc22b0": 1798542044129
+        "9f5c4a0acbbc22b0": 1798547189194
       },
-      "methode": "automatisch"
+      "methode": "automatisch",
+      "gevondenUrl": "https://www.dehaagschemakelaar.nl/aanbod/",
+      "basis": true,
+      "sinds": 1798547189196
     },
     "The Hague Real Estate Services": {
       "paginas": {},
@@ -91201,11 +91224,16 @@
     "RNC Wonen": {
       "paginas": {},
       "nulRondes": 0,
-      "laatst": 1798523807575,
+      "laatst": 1798547203788,
       "status": "ok",
-      "gevonden": 12,
+      "gevonden": 11,
       "methode": "automatisch",
-      "pauzeTot": 1798545407575
+      "pauzeTot": 1798568795521,
+      "host": "rncwonen.nl",
+      "gevondenUrl": "https://www.rncwonen.nl/aanbod",
+      "extraNa": 1799152003788,
+      "basis": true,
+      "sinds": 1798547203788
     },
     "LIV Housing": {
       "paginas": {
@@ -92920,15 +92948,26 @@
     },
     "Xpat Housing Solutions": {
       "paginas": {},
-      "laatst": 1798543294869,
-      "status": "ok",
-      "gevonden": 23,
-      "host": "renthunter.nl",
+      "laatst": 1798547204962,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0,
+      "host": "xpathousingsolutions.nl",
       "nulRondes": 0,
       "extraNa": 1799145123989,
       "methode": "json-ld",
       "diepNa": 1798563653510,
-      "sinds": 1798540321157
+      "sinds": 1798540321157,
+      "merk": {
+        "p": 1,
+        "h": 0,
+        "k": 0,
+        "js": false,
+        "s": 0,
+        "o": 0,
+        "b": "wp-content"
+      },
+      "missers": 1,
+      "ontdekNa": 1798568804962
     },
     "Duinzigt Wonen": {
       "paginas": {},
@@ -95437,11 +95476,28 @@
     "vanderbrugge.nl": {
       "paginas": {},
       "nulRondes": 0,
-      "laatst": 1798541888967,
-      "status": "ok",
-      "gevonden": 1,
+      "laatst": 1798547232654,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0,
       "methode": "automatisch",
-      "host": "vanderbrugge.nl"
+      "host": "vanderbrugge.nl",
+      "kans": {
+        "url": "https://www.vanderbrugge.nl/woningaanbod/aanbod/type-huur/",
+        "gezien": 1798547232654
+      },
+      "merk": {
+        "p": 6,
+        "h": 4,
+        "k": 30,
+        "js": false,
+        "s": 0,
+        "o": 588,
+        "b": "move.nl",
+        "v": "€ 959,- per maand | span.price<div.cityAndPrice<div.text<a.realEstateCard<div.realEstateCardWrap<div.listMasonry | /woningaanbod/aanbod/kijkglas-0-ong-leerdam-1160/",
+        "u": "https://www.vanderbrugge.nl/woningaanbod/aanbod/type-huur/"
+      },
+      "missers": 1,
+      "ontdekNa": 1798568832654
     },
     "vanvliet.net": {
       "paginas": {},
@@ -116637,10 +116693,31 @@
       "paginas": {},
       "host": "a1d.nl",
       "nulRondes": 0,
-      "laatst": 1798541893164,
+      "laatst": 1798547224605,
       "status": "ok",
       "gevonden": 1,
-      "methode": "automatisch"
+      "methode": "sitemap",
+      "kaart": {
+        "gezien": {
+          "33210818": 20816,
+          "b0f36f07": 20816,
+          "bcb42c37": 20816,
+          "296099be": 20816,
+          "4ab1ab7f": 20816,
+          "7fc844e0": 20816,
+          "d56b95e2": 20816,
+          "8a92c33c": 20816,
+          "941f7307": 20816,
+          "6084948e": 20816,
+          "eb2092fb": 20816
+        },
+        "delen": [
+          "https://www.a1d.nl/woningen-sitemap.xml"
+        ],
+        "basis": "https://www.a1d.nl/"
+      },
+      "basis": true,
+      "sinds": 1798547224605
     },
     "a1makelaars.com": {
       "paginas": {},
@@ -117811,16 +117888,19 @@
       "host": "abema.nl",
       "nulRondes": 0,
       "afgekeurd": {
-        "52907edcd2f9d56e": 1798538329158,
-        "7f26b153903fca2e": 1798538329158,
-        "28c61c10d6f4aace": 1798538329158,
+        "52907edcd2f9d56e": 1798547189177,
+        "7f26b153903fca2e": 1798547189177,
+        "28c61c10d6f4aace": 1798547189177,
         "aa189df5fce6ed1a": 1798538329158
       },
-      "laatst": 1798541893985,
-      "status": "ongewijzigd",
-      "gevonden": 5,
+      "laatst": 1798547189180,
+      "status": "ok",
+      "gevonden": 3,
       "methode": "automatisch",
-      "diepNa": 1798556576009
+      "diepNa": 1798556576009,
+      "gevondenUrl": "https://abema.nl/aanbod/",
+      "basis": true,
+      "sinds": 1798547189180
     },
     "aberg.nl": {
       "paginas": {},
@@ -122714,11 +122794,24 @@
       "paginas": {},
       "host": "apartmenthub.nl",
       "nulRondes": 0,
-      "laatst": 1798541897265,
-      "status": "ongewijzigd",
-      "gevonden": 12,
+      "laatst": 1798547193328,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0,
       "methode": "linkgroep",
-      "diepNa": 1798556581450
+      "diepNa": 1798556581450,
+      "merk": {
+        "p": 4,
+        "h": 46,
+        "k": 8,
+        "js": false,
+        "s": 0,
+        "o": 0,
+        "b": "_next",
+        "v": "€ 7.066 | dd<div<dl<article.keuzehulp_kaart__y<div.keuzehulp_kaarten_<div.keuzehulp_uitkomst | ",
+        "u": "https://www.apartmenthub.nl/"
+      },
+      "missers": 1,
+      "ontdekNa": 1798892793328
     },
     "apartmentrenting.nl": {
       "paginas": {},
@@ -124933,11 +125026,24 @@
       "paginas": {},
       "host": "atvastgoed.nl",
       "nulRondes": 0,
-      "laatst": 1798543238960,
-      "status": "ok",
-      "gevonden": 1,
+      "laatst": 1798547255613,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0,
       "methode": "linkgroep",
-      "sinds": 1798532828268
+      "sinds": 1798532828268,
+      "merk": {
+        "p": 1,
+        "h": 4,
+        "k": 0,
+        "js": false,
+        "s": 0,
+        "o": 0,
+        "b": "wp-content",
+        "v": "Vanaf *€ 650,- | a.content-block-btn<div.content-block-butt<div.content-block<div.content-image<div.content-block<div.col-sm-3 | https://www.atvastgoed.nl/taxaties",
+        "u": "https://www.atvastgoed.nl/"
+      },
+      "missers": 1,
+      "ontdekNa": 1798892855613
     },
     "audiovideospecialistfotohameeteman.nl": {
       "paginas": {},
@@ -141456,13 +141562,15 @@
       "host": "cityestate.nl",
       "nulRondes": 0,
       "afgekeurd": {
-        "8ab615cdf3d886d4": 1798543231470
+        "8ab615cdf3d886d4": 1798547210192
       },
-      "laatst": 1798543231472,
+      "laatst": 1798547210195,
       "status": "ok",
-      "gevonden": 2,
+      "gevonden": 1,
       "methode": "automatisch",
-      "sinds": 1798533243033
+      "sinds": 1798533243033,
+      "gevondenUrl": "https://www.cityestate.nl/",
+      "basis": true
     },
     "cityhomes.nl": {
       "paginas": {},
@@ -144937,17 +145045,32 @@
     },
     "daanvansetten.nl": {
       "paginas": {},
-      "host": "woonza.com",
+      "host": "osmakelaars.nl",
       "nulRondes": 0,
-      "laatst": 1798543292402,
-      "status": "ok",
-      "gevonden": 23,
+      "laatst": 1798547205033,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0,
       "methode": "automatisch",
       "diepNa": 1798556603169,
       "afgekeurd": {
         "a1620367acbf8497": 1798535017365
       },
-      "sinds": 1798533309446
+      "sinds": 1798533309446,
+      "kans": {
+        "url": "https://www.osmakelaars.nl/woningaanbod/huur",
+        "gezien": 1798547205033
+      },
+      "merk": {
+        "p": 7,
+        "h": 0,
+        "k": 49,
+        "js": false,
+        "s": 0,
+        "o": 31,
+        "b": "wp-content"
+      },
+      "missers": 1,
+      "ontdekNa": 1798892805033
     },
     "daanvastgoed.nl": {
       "paginas": {},
@@ -156753,12 +156876,15 @@
       "nulRondes": 0,
       "afgekeurd": {
         "dca6642bf04e08ec": 1798543354915,
-        "93d7eacd97daf937": 1798543354915
+        "93d7eacd97daf937": 1798547197344
       },
-      "laatst": 1798543354918,
+      "laatst": 1798547197346,
       "status": "ok",
-      "gevonden": 2,
-      "methode": "automatisch"
+      "gevonden": 1,
+      "methode": "automatisch",
+      "gevondenUrl": "https://drentsewerf.nl/",
+      "basis": true,
+      "sinds": 1798547197346
     },
     "dreso.nl": {
       "paginas": {},
@@ -159794,11 +159920,28 @@
       "paginas": {},
       "host": "eigenbouw.nl",
       "nulRondes": 0,
-      "laatst": 1798541924928,
-      "status": "ok",
-      "gevonden": 17,
+      "laatst": 1798547214011,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0,
       "methode": "automatisch",
-      "diepNa": 1798556606122
+      "diepNa": 1798556606122,
+      "kans": {
+        "url": "https://www.eigenbouw.nl/huurdersinfo",
+        "gezien": 1798547214011
+      },
+      "merk": {
+        "p": 6,
+        "h": 17,
+        "k": 6,
+        "js": false,
+        "s": 0,
+        "o": 0,
+        "b": "wp-content",
+        "v": "€ 750,- | div.mb-1<div.bg-orange-light<div.flex<div.w-full<div.grid-container<div.lg:col10/12 | #",
+        "u": "https://www.eigenbouw.nl/"
+      },
+      "missers": 1,
+      "ontdekNa": 1798892814011
     },
     "eigendom-utrecht.nl": {
       "paginas": {},
@@ -162850,10 +162993,23 @@
       "afgekeurd": {
         "ea42ac5fb68d39c5": 1798541914951
       },
-      "laatst": 1798541914953,
-      "status": "ok",
-      "gevonden": 2,
-      "methode": "automatisch"
+      "laatst": 1798547250329,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0,
+      "methode": "automatisch",
+      "merk": {
+        "p": 6,
+        "h": 21,
+        "k": 107,
+        "js": false,
+        "s": 0,
+        "o": 256,
+        "b": "realworks",
+        "v": "€ 350 per maand | p.font-display<div.flex<a.group<div.grid<div.mx-auto<div.min-h-screen | /woning/de-egmondenstraat-183-0-ong",
+        "u": "https://evimmakelaars.nl/woningen"
+      },
+      "missers": 1,
+      "ontdekNa": 1798892850329
     },
     "evinkenpetrovic.nl": {
       "paginas": {},
@@ -174120,10 +174276,23 @@
       "paginas": {},
       "host": "hap-horecamakelaardij.nl",
       "nulRondes": 0,
-      "laatst": 1798541920323,
-      "status": "ok",
-      "gevonden": 1,
-      "methode": "automatisch"
+      "laatst": 1798547227863,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0,
+      "methode": "automatisch",
+      "merk": {
+        "p": 2,
+        "h": 1,
+        "k": 13,
+        "js": false,
+        "s": 0,
+        "o": 2,
+        "b": "wp-content",
+        "v": "€ 5.000,= | h3<div.col-6<div.row<div.custom-listing-det<div.card-body<div.card-inner | https://hap-horecamakelaardij.nl/custom-listings/restaurant-den-hoorn/",
+        "u": "https://hap-horecamakelaardij.nl/aanbod/"
+      },
+      "missers": 1,
+      "ontdekNa": 1798892827863
     },
     "happy-point.nl": {
       "paginas": {},
@@ -182424,12 +182593,14 @@
       "paginas": {},
       "host": "nieuwbouw.nl",
       "nulRondes": 0,
-      "laatst": 1798543277784,
-      "status": "ok",
-      "gevonden": 14,
+      "laatst": 1798547184166,
+      "status": "platform",
+      "gevonden": 0,
       "methode": "automatisch",
       "diepNa": 1798560112757,
-      "sinds": 1798535586107
+      "sinds": 1798535586107,
+      "missers": 1,
+      "ontdekNa": 1799756784166
     },
     "hospa.nl": {
       "paginas": {},
@@ -182714,14 +182885,24 @@
     },
     "housemodernes.nl": {
       "paginas": {},
-      "host": "huis-huren.nl",
+      "host": "housemodernes.nl",
       "nulRondes": 0,
-      "laatst": 1798543374365,
-      "status": "ok",
-      "gevonden": 24,
+      "laatst": 1798547206698,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0,
       "methode": "automatisch",
       "diepNa": 1798560111457,
-      "sinds": 1798535607173
+      "sinds": 1798535607173,
+      "merk": {
+        "p": 1,
+        "h": 0,
+        "k": 0,
+        "js": false,
+        "s": 0,
+        "o": 0
+      },
+      "missers": 1,
+      "ontdekNa": 1798892806698
     },
     "houseofamsterdam.nl": {
       "paginas": {
@@ -185852,10 +186033,27 @@
       "paginas": {},
       "host": "huurbieding.nl",
       "nulRondes": 0,
-      "laatst": 1798541949324,
-      "status": "ok",
-      "gevonden": 4,
-      "methode": "automatisch"
+      "laatst": 1798547278855,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0,
+      "methode": "automatisch",
+      "kans": {
+        "url": "https://www.huurbieding.nl/alle-self-storages-te-huur",
+        "gezien": 1798547278855
+      },
+      "merk": {
+        "p": 8,
+        "h": 10,
+        "k": 0,
+        "js": false,
+        "s": 1134,
+        "o": 0,
+        "b": "realworks",
+        "v": "Jaarlijkse facturatie: €645 per jaar | div.price-card__price-<div.price-card__price-<div.price-card<div.prices-block__item<div.prices-block__item<div.container | account-aanmaken?plan=basic_year",
+        "u": "https://www.huurbieding.nl/hoe-verhuur-werkt"
+      },
+      "missers": 1,
+      "ontdekNa": 1798892878855
     },
     "huurdert.nl": {
       "paginas": {},
@@ -186258,31 +186456,37 @@
       "paginas": {},
       "host": "huurwoningen-maastricht.nl",
       "nulRondes": 0,
-      "laatst": 1798541951859,
-      "status": "ok",
-      "gevonden": 18,
+      "laatst": 1798547183894,
+      "status": "platform",
+      "gevonden": 0,
       "methode": "automatisch",
-      "diepNa": 1798563551857
+      "diepNa": 1798563551857,
+      "missers": 1,
+      "ontdekNa": 1799756783894
     },
     "huurwoningleiden.nl": {
       "paginas": {},
       "host": "huurwoningleiden.nl",
       "nulRondes": 0,
-      "laatst": 1798541955966,
-      "status": "ok",
-      "gevonden": 24,
+      "laatst": 1798547183926,
+      "status": "platform",
+      "gevonden": 0,
       "methode": "automatisch",
-      "diepNa": 1798563555964
+      "diepNa": 1798563555964,
+      "missers": 1,
+      "ontdekNa": 1799756783926
     },
     "huurwoningrotterdam.com": {
       "paginas": {},
       "host": "huurwoningrotterdam.com",
       "nulRondes": 0,
-      "laatst": 1798541953786,
-      "status": "ok",
-      "gevonden": 24,
+      "laatst": 1798547182356,
+      "status": "platform",
+      "gevonden": 0,
       "methode": "automatisch",
-      "diepNa": 1798563553783
+      "diepNa": 1798563553783,
+      "missers": 1,
+      "ontdekNa": 1799756782356
     },
     "huurzo.nl": {
       "paginas": {},
@@ -194318,11 +194522,13 @@
       "paginas": {},
       "host": "kamer-delft.nl",
       "nulRondes": 0,
-      "laatst": 1798541965958,
-      "status": "ok",
-      "gevonden": 24,
+      "laatst": 1798547184011,
+      "status": "platform",
+      "gevonden": 0,
       "methode": "automatisch",
-      "diepNa": 1798563565956
+      "diepNa": 1798563565956,
+      "missers": 1,
+      "ontdekNa": 1799756784011
     },
     "kamerdirekt.nl": {
       "paginas": {},
@@ -194403,11 +194609,13 @@
       "paginas": {},
       "host": "kamerseindhoven.nl",
       "nulRondes": 0,
-      "laatst": 1798541967220,
-      "status": "ok",
-      "gevonden": 24,
+      "laatst": 1798547184164,
+      "status": "platform",
+      "gevonden": 0,
       "methode": "automatisch",
-      "diepNa": 1798563567217
+      "diepNa": 1798563567217,
+      "missers": 1,
+      "ontdekNa": 1799756784164
     },
     "kamersgroningen.nl": {
       "paginas": {},
@@ -194416,11 +194624,13 @@
       "afgekeurd": {
         "eafc2b46318fd53a": 1798541968274
       },
-      "laatst": 1798541968277,
-      "status": "ok",
-      "gevonden": 24,
+      "laatst": 1798547184180,
+      "status": "platform",
+      "gevonden": 0,
       "methode": "automatisch",
-      "diepNa": 1798563568275
+      "diepNa": 1798563568275,
+      "missers": 1,
+      "ontdekNa": 1799756784180
     },
     "kamersinnederland.nl": {
       "paginas": {},
@@ -196390,11 +196600,24 @@
       "paginas": {},
       "host": "keurhuisnederland.nl",
       "nulRondes": 0,
-      "laatst": 1798543252027,
-      "status": "ongewijzigd",
-      "gevonden": 1,
+      "laatst": 1798547216238,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0,
       "methode": "automatisch",
-      "sinds": 1798535861439
+      "sinds": 1798535861439,
+      "merk": {
+        "p": 1,
+        "h": 4,
+        "k": 0,
+        "js": false,
+        "s": 0,
+        "o": 0,
+        "b": "wp-content",
+        "v": "€ 365,00 | p.tp-prijs<div.tp-keuring-groen<div.et_pb_text_inner<div.et_pb_module<div.et_pb_column<div.et_pb_row | https://www.keurhuisnederland.nl/keuringen/aanvraag-dienst/#p1",
+        "u": "https://www.keurhuisnederland.nl/"
+      },
+      "missers": 1,
+      "ontdekNa": 1798892816238
     },
     "keurspecialist.nl": {
       "paginas": {},
@@ -210435,11 +210658,23 @@
       "paginas": {},
       "host": "makelaardijlimburg.nl",
       "nulRondes": 0,
-      "laatst": 1798543255087,
-      "status": "ok",
-      "gevonden": 2,
+      "laatst": 1798547211556,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0,
       "methode": "automatisch",
-      "sinds": 1798536165780
+      "sinds": 1798536165780,
+      "merk": {
+        "p": 6,
+        "h": 2,
+        "k": 10,
+        "js": false,
+        "s": 0,
+        "o": 0,
+        "v": "Plaats je woning gratis, zet hem er voor € 695,- o | p.mt-1<div.mx-auto<section.border-y<div<main.flex-1<div.flex | /verkopen",
+        "u": "https://makelaardijlimburg.nl/"
+      },
+      "missers": 1,
+      "ontdekNa": 1798892811556
     },
     "makelaardijlolkema.nl": {
       "paginas": {},
@@ -260468,11 +260703,13 @@
       "paginas": {},
       "host": "studioleeuwarden.nl",
       "nulRondes": 0,
-      "laatst": 1798542029697,
-      "status": "ok",
-      "gevonden": 24,
+      "laatst": 1798547184184,
+      "status": "platform",
+      "gevonden": 0,
       "methode": "automatisch",
-      "diepNa": 1798563629695
+      "diepNa": 1798563629695,
+      "missers": 1,
+      "ontdekNa": 1799756784184
     },
     "studiomichelmulders.com": {
       "paginas": {},
@@ -260495,11 +260732,13 @@
       "paginas": {},
       "host": "studiomiddelburg.nl",
       "nulRondes": 0,
-      "laatst": 1798542022548,
-      "status": "ok",
-      "gevonden": 12,
+      "laatst": 1798547184056,
+      "status": "platform",
+      "gevonden": 0,
       "methode": "automatisch",
-      "diepNa": 1798563622546
+      "diepNa": 1798563622546,
+      "missers": 1,
+      "ontdekNa": 1799756784056
     },
     "studionas.nl": {
       "paginas": {},
@@ -260523,11 +260762,13 @@
       "paginas": {},
       "host": "studiosleiden.nl",
       "nulRondes": 0,
-      "laatst": 1798542029245,
-      "status": "ok",
-      "gevonden": 24,
+      "laatst": 1798547184163,
+      "status": "platform",
+      "gevonden": 0,
       "methode": "automatisch",
-      "diepNa": 1798563629242
+      "diepNa": 1798563629242,
+      "missers": 1,
+      "ontdekNa": 1799756784163
     },
     "studiosonsbeek.nl": {
       "paginas": {},
@@ -281656,11 +281897,24 @@
       "paginas": {},
       "host": "villea.nl",
       "nulRondes": 0,
-      "laatst": 1798543285408,
-      "status": "ongewijzigd",
-      "gevonden": 1,
+      "laatst": 1798547212536,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0,
       "methode": "automatisch",
-      "sinds": 1798539565088
+      "sinds": 1798539565088,
+      "merk": {
+        "p": 5,
+        "h": 4,
+        "k": 150,
+        "js": false,
+        "s": 0,
+        "o": 1,
+        "b": "_next",
+        "v": "€ 2.500 per m² | strong.font-semibold<p<div.flex<div.flex<div.grid<div.mx-auto | /specificatie/2-slaapkamers/",
+        "u": "https://villea.nl/specificatie/3-slaapkamers/"
+      },
+      "missers": 1,
+      "ontdekNa": 1798892812536
     },
     "villexwonen.nl": {
       "paginas": {},
@@ -298611,6 +298865,6 @@
       "gevonden": 0
     }
   },
-  "bijgewerkt": "2026-12-29T12:26:09.095Z",
+  "bijgewerkt": "2026-12-29T12:27:58.876Z",
   "versie": 5
 }
