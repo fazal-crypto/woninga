@@ -1059,7 +1059,7 @@ var PAGINA_STUK = /^(products?|producten|shop|webshop|winkelwagen|winkelmand|car
 var OVERZICHT = /^(rooms?-overview|overview|overzicht|woningaanbod|aanbod|huuraanbod|huurwoningen|huurwoning|te-huur|woningen|properties|listings|rentals|for-rent|kamers|objecten)$/;
 var STRAAT = /(straat|straatje|weg|laan|plein|kade|gracht|dijk|singel|plantsoen|steeg|dreef|hof|park|pad|baan|markt|boulevard|allee|wal|ring|burg|haven|donk|heuvel|erf)\b/i;
 var BESTAND = /\.(jpe?g|png|webp|gif|svg|pdf|zip|docx?|xlsx?)$/i;
-var PLATFORM = /(^|\.)(?:x\.com|(?:facebook|instagram|linkedin|twitter|youtube|tiktok|google|goo|wa|whatsapp|bit|linktr|funda|fundainbusiness|pararius|jaap|huislijn|kamernet|kamertje|kamer|kamerdirekt|kamerkampioen|directkamer|huurwoningen|huurwoningenvinden|huis-huren|housinganywhere|huurportaal|directwonen|woonza|flexestate|oranjewonen|nieuwbouw|rent|renthunter|findify|uprent|huurda|huurexpert|huurflits|huurmatcher|huurwoningbot|luntero|rentumo|rentmate|spotahome|uniplaces|nestpick|roomlala|roomster|trovit|mitula|nestoria|airbnb|booking|marktplaats|zoopla|woonbot|stekkies|rentbird|rentslam|huurstunt|rentola|woningnet|independer|abnamro|rabobank|ing|regiobank|snsbank|kvk|wikipedia|wixsite|business|yelp|telefoonboek|openingstijden|nvm|vbo|move)\.(?:com|nl|gl|me|ly|ee|eu|net|org|site))$/i;
+var PLATFORM = /(^|\.)(?:x\.com|(?:facebook|instagram|linkedin|twitter|youtube|tiktok|google|goo|wa|whatsapp|bit|linktr|funda|fundainbusiness|pararius|jaap|huislijn|kamernet|kamertje|kamer|kamerdirekt|kamerkampioen|directkamer|huurwoningen|huurwoningenvinden|huis-huren|housinganywhere|huurportaal|directwonen|domizo|woonza|flexestate|oranjewonen|nieuwbouw|rent|renthunter|findify|uprent|huurda|huurexpert|huurflits|huurmatcher|huurwoningbot|luntero|rentumo|rentmate|spotahome|uniplaces|nestpick|roomlala|roomster|trovit|mitula|nestoria|airbnb|booking|marktplaats|zoopla|woonbot|stekkies|rentbird|rentslam|huurstunt|rentola|woningnet|independer|abnamro|rabobank|ing|regiobank|snsbank|kvk|wikipedia|wixsite|business|yelp|telefoonboek|openingstijden|nvm|vbo|move)\.(?:com|nl|gl|me|ly|ee|eu|net|org|site))$/i;
 var hostVan = (url) => {
   try {
     return new URL(url).hostname.toLowerCase().replace(/^www\d?\./, "");
@@ -1568,7 +1568,25 @@ function vervolgPaginas(html, basis, max = 6) {
   if (!sjabloon) return [];
   return Array.from({ length: Math.min(max, hoogste) - 1 }, (_, i) => sjabloon(i + 2));
 }
-function extract(html, basisUrl, bron = {}) {
+function extract(html, basis, bron) {
+  const uit2 = leesAlles(html, basis, bron);
+  const host = (() => {
+    try {
+      return new URL(basis).host;
+    } catch {
+      return "";
+    }
+  })();
+  uit2.ruw = uit2.ruw.filter((r) => {
+    try {
+      return !r.url || zelfdeSite(new URL(r.url, basis).host, host);
+    } catch {
+      return true;
+    }
+  });
+  return uit2;
+}
+function leesAlles(html, basisUrl, bron = {}) {
   const $ = cheerio.load(html);
   let methode = "geen";
   let ruw = [];
@@ -3207,7 +3225,7 @@ var nu = Date.now();
 var vertrouwd = new Set(bronnen_default.filter((b2, i) => i < 226 || !/^[a-z0-9.-]+\.[a-z]{2,}$/.test(b2.naam)).map((b2) => b2.naam));
 var lijktWoning = (w) => kenPlaats(w.stad, 2) && [STRAAT.test(w.titel), /\d/.test(w.titel), w.m2, w.kamers, w.type && w.type !== "Woning"].filter(Boolean).length >= 2;
 var VAAG = /\b(appartement|apartment|woning|woonhuis|huis|studio|kamer|room|gemeubileerde?|furnished|available|beschikbaar|binnenstad|prachtige?|mooie?|ruime?|luxe|vrijstaande?|verhuur|herenhuis|bedroom|bekijken?|details?|property|perporty|per month|view)\b|^(in|te)\s/i;
-var NAGEKEKEN = /* @__PURE__ */ new Set(["vestim.nl"]);
+var NAGEKEKEN = /* @__PURE__ */ new Set(["vestim.nl", "nu-huren.nl", "housing4you.eu"]);
 var openBron = new Set(bronnen.filter((b2) => b2.open).map((b2) => b2.naam));
 var perSite = {};
 for (const w of Object.values(staat.woningen)) if (openBron.has(w.bron)) (perSite[w.bron] ||= []).push(w.stad);
