@@ -97398,10 +97398,24 @@
     },
     "garantiemakelaars.nl": {
       "paginas": {},
-      "laatst": 1798463457478,
+      "laatst": 1798547582603,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
-      "host": "garantiemakelaars.nl"
+      "host": "garantiemakelaars.nl",
+      "kans": {
+        "url": "https://www.garantiemakelaars.nl/woningaanbod/huur",
+        "gezien": 1798547582603
+      },
+      "merk": {
+        "p": 6,
+        "h": 0,
+        "k": 0,
+        "js": true,
+        "s": 0,
+        "o": 0
+      },
+      "missers": 1,
+      "ontdekNa": 1798569182603
     },
     "hetalternatief.nl": {
       "paginas": {},
@@ -140141,7 +140155,24 @@
     },
     "calvisie.nl": {
       "paginas": {},
-      "host": "calvisie.nl"
+      "host": "calvisie.nl",
+      "kans": {
+        "url": "https://calvisie.nl/woningaanbod/huur",
+        "gezien": 1798547579395
+      },
+      "merk": {
+        "p": 6,
+        "h": 0,
+        "k": 0,
+        "js": true,
+        "s": 0,
+        "o": 0
+      },
+      "missers": 1,
+      "ontdekNa": 1798893179395,
+      "laatst": 1798547579395,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0
     },
     "camalia.nl": {
       "paginas": {},
@@ -172440,7 +172471,13 @@
     },
     "gratisverhuizen.nl": {
       "paginas": {},
-      "host": "gratisverhuizen.nl"
+      "host": "gratisverhuizen.nl",
+      "detail": "UND_ERR_SOCKET",
+      "missers": 1,
+      "ontdekNa": 1798893155958,
+      "laatst": 1798547555958,
+      "status": "robots-onbereikbaar",
+      "gevonden": 0
     },
     "grayfield.nl": {
       "paginas": {},
@@ -223216,7 +223253,24 @@
     },
     "nationalehuizenmaatschappij.nl": {
       "paginas": {},
-      "host": "nationalehuizenmaatschappij.nl"
+      "host": "nationalehuizenmaatschappij.nl",
+      "kans": {
+        "url": "https://www.nationalehuizenmaatschappij.nl/woningaanbod/huur",
+        "gezien": 1798547579534
+      },
+      "merk": {
+        "p": 6,
+        "h": 0,
+        "k": 0,
+        "js": true,
+        "s": 0,
+        "o": 0
+      },
+      "missers": 1,
+      "ontdekNa": 1798893179534,
+      "laatst": 1798547579534,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0
     },
     "nationalevastgoedgroep.nl": {
       "paginas": {},
@@ -237058,7 +237112,24 @@
     },
     "pma-realestate.nl": {
       "paginas": {},
-      "host": "pma-realestate.nl"
+      "host": "pma-realestate.nl",
+      "kans": {
+        "url": "https://pma-realestate.nl/woningaanbod/huur",
+        "gezien": 1798547579248
+      },
+      "merk": {
+        "p": 6,
+        "h": 0,
+        "k": 0,
+        "js": true,
+        "s": 0,
+        "o": 0
+      },
+      "missers": 1,
+      "ontdekNa": 1798893179248,
+      "laatst": 1798547579248,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0
     },
     "pmb-naaijkens.nl": {
       "paginas": {},
@@ -270288,7 +270359,24 @@
     },
     "urban-vastgoed.nl": {
       "paginas": {},
-      "host": "urban-vastgoed.nl"
+      "host": "urban-vastgoed.nl",
+      "kans": {
+        "url": "https://urban-vastgoed.nl/woningaanbod/huur",
+        "gezien": 1798547578797
+      },
+      "merk": {
+        "p": 6,
+        "h": 0,
+        "k": 0,
+        "js": true,
+        "s": 0,
+        "o": 0
+      },
+      "missers": 1,
+      "ontdekNa": 1798893178797,
+      "laatst": 1798547578797,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0
     },
     "urbancaregroup.com": {
       "paginas": {},
@@ -293359,7 +293447,24 @@
     },
     "woninggarantplan.nl": {
       "paginas": {},
-      "host": "woninggarantplan.nl"
+      "host": "woninggarantplan.nl",
+      "kans": {
+        "url": "https://www.woninggarantplan.nl/woningaanbod/huur",
+        "gezien": 1798547579485
+      },
+      "merk": {
+        "p": 6,
+        "h": 0,
+        "k": 0,
+        "js": true,
+        "s": 0,
+        "o": 0
+      },
+      "missers": 1,
+      "ontdekNa": 1798893179485,
+      "laatst": 1798547579485,
+      "status": "geen-aanbod-gevonden",
+      "gevonden": 0
     },
     "woninghurenmp.nl": {
       "paginas": {
@@ -299857,6 +299962,6 @@
       "gevonden": 0
     }
   },
-  "bijgewerkt": "2026-12-29T12:32:26.986Z",
+  "bijgewerkt": "2026-12-29T12:33:08.392Z",
   "versie": 5
 }
