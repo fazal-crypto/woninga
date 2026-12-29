@@ -1112,6 +1112,7 @@ function geenWoning({ url = "", titel = "", tekst: tekst2 = "", huur = null, m2 
   if (/^student prices\b/.test(kop) || INFO.test(kop) || INFO.test(laatste.replace(/[-_]+/g, " "))) return "gewone-pagina";
   if (BUITEN.test(st.join("/") + " " + kop)) return "buitenland";
   if (GOKKEN.test(kop)) return "reclame";
+  if (/^\s*(?:d-)?\d{5}\s+\p{L}{3}/iu.test(kop) || /(^|\/)immobilien\//.test(st.join("/"))) return "buitenland";
   if (/(\d)\1{7}-(\d)\2{3}-/.test(url)) return "voorbeeld";
   if (/\?$/.test(kop.trim()) || NIEUWS.test(kop) || /^\d+\s+(?:huur)?(?:woningen|appartementen)\b/.test(kop)) return "gewone-pagina";
   const eind = kop.match(/\b(?:till|until|tot|t\/m)\s+(\d{1,2})[\s./-](\d{1,2})[\s./-](20\d\d)\b/);
@@ -1154,9 +1155,27 @@ function zonderStad(t, stad) {
   t = t.replace(/(?:\s*[–—-]\s+[^–—]*?\b|[\s,–—-]+)(?:(?:studenten)?kamer|appartement|apartment|room|studio|woning|huis)\s+(?:in|te)$/i, "").replace(/\s0$/, "");
   return t.replace(/[\s,–—|-]+$/, "").trim();
 }
+var TEKENS = { amp: "&", nbsp: " ", euro: "\u20AC", eacute: "\xE9", egrave: "\xE8", euml: "\xEB", iuml: "\xEF", ouml: "\xF6", uuml: "\xFC", rsquo: "\u2019", lsquo: "\u2018", quot: '"', apos: "'", ndash: "\u2013", mdash: "\u2013", sup2: "\xB2", hellip: "\u2026" };
+function schoneTekst(t) {
+  return String(t || "").replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16) || 32)).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n) || 32)).replace(/&([a-z]+\d?);/gi, (heel, n) => TEKENS[n.toLowerCase()] ?? heel).replace(/[\u0000-\u001f\u007f-\u009f\u00ad\u200b-\u200f\u2028-\u202f\ufeff\ufffd]/g, " ").replace(/[\u2190-\u21ff\u2500-\u27bf\u2b00-\u2bff\ue000-\uf8ff]|[\u{1f000}-\u{1faff}]/gu, " ").replace(/\s+/g, " ").trim();
+}
+function rareTitel(titel, url = "") {
+  const t = String(titel || "").trim();
+  if (!/\p{L}{3}/u.test(t) && !/^\p{Lu}\S{0,3}\s?\d/u.test(t)) return true;
+  if (/\.(jpe?g|png|webp|gif|svg|pdf|php|html?|aspx?)$/i.test(t) || /[<>{}\[\]=]|https?:|www\./i.test(t)) return true;
+  if (/\s/.test(t) || STRAAT.test(t)) return false;
+  let st = [];
+  try {
+    st = decodeURIComponent(new URL(url).pathname).split("/").filter(Boolean);
+  } catch {
+  }
+  if (st.some((s) => s.toLowerCase() === t.toLowerCase() && s.length <= 24 && /[a-z][A-Z]|[A-Z][a-z]+[A-Z]|\d[a-z]|[a-z]\d/.test(s))) return true;
+  return t.length >= 6 && /\d/.test(t) && !/^\d+-?(kamer|persoons)/i.test(t);
+}
 function titelUitLink(url, stad = "") {
   const st = padStukken(url).map((s) => s.replace(/\.(html?|php|aspx?)$/, ""));
   for (let i = st.length - 1; i >= 0; i--) {
+    if (!/[-_+ ]/.test(st[i]) && rareTitel(st[i], url)) continue;
     let s = st[i].replace(/[-_]h?[0-9a-f]{8}-[0-9a-f]{4}-.*$/, "").replace(/[-_]?ref[-_]\d+$/, "").replace(/[-_][0-9a-f]{16,}$/, "").replace(/[-_](?:[a-z]{0,2}\d{4,}|n\d{5,})$/, "");
     s = s.replace(/^(huis|appartement|woning|object)[-_]\d{5,}[-_]/, "").replace(/[-_]\d{4}[-_]?[a-z]{2}(?=[-_]|$)/, (m, o) => o > 4 ? "" : m);
     if (ID_STUK.test(s) || (s.match(/\p{L}/gu) || []).length < 4 || OVERZICHT.test(s)) continue;
@@ -1182,7 +1201,8 @@ function alleenAdres(t) {
 }
 var zonderTeHuur = (t) => t.replace(/\s+(?:apartment|house|room|studio|appartement|woning|huis|kamer)\s+(?:for rent|te huur)$/i, "").replace(/\s+(?:for rent|te huur)$/i, "");
 function netteTitel(titel, stad = "", url = "") {
-  let t = String(titel || "");
+  let t = schoneTekst(titel);
+  if (rareTitel(t, url)) t = titelUitLink(url, stad);
   for (let i = 0; i < 4; i++) {
     const beter = eenKeerNet(t, stad, url);
     if (beter === t) break;
@@ -1837,6 +1857,7 @@ function vasteUrl(url) {
   const u = new URL(canonieleUrl(url));
   for (const k of [...u.searchParams.keys()]) if (WISSELT.test(k)) u.searchParams.delete(k);
   if (/\/[^/]*\d{4,}[^/]*\/\d{13,}\/?$/.test(u.pathname)) u.pathname = u.pathname.replace(/\/\d{13,}\/?$/, "");
+  u.pathname = u.pathname.replace(/^\/(?:nl|en|en-gb|en-us|nl-nl)(?=\/.+)/i, "").replace(/\/([^/]+)(?:\/\1)+(?=\/)/g, "/$1");
   return u.href;
 }
 function idVoor(url) {
@@ -1916,7 +1937,12 @@ function herzie(w, bron = {}) {
   }
   const kamer = /\b(room|kamer)\s*\d+[a-z]?$/i.test(w.titel || "") && w.m2 > 60 && w.huur < 1100;
   const m2 = kamer ? null : klopt(w.m2, w.huur);
-  return { ...w, stad, m2, type: kamer ? "Kamer" : grootte(w.type, m2), titel: netteTitel(w.titel, stad, w.url) || w.titel };
+  let type = kamer ? "Kamer" : grootte(w.type, m2);
+  if (type === "Woning" && m2 && m2 <= 20) type = "Kamer";
+  let kamers = w.kamers > 0 && w.kamers <= 12 ? w.kamers : null;
+  if (!kamers && (m2 && m2 <= 28 || type === "Kamer")) kamers = 1;
+  const titel = netteTitel(w.titel, stad, w.url) || w.titel;
+  return { ...w, stad, m2, type, kamers, titel: rareTitel(titel, w.url) || /^(woonruimte|woning|huis|appartement|studio|kamer|bekijken?|details?)$/i.test(titel) ? stad ? `${type === "Woning" ? "Woonruimte" : type} in ${stad}` : "Huurwoning" : titel };
 }
 
 // src/nakijken.mjs
@@ -2046,6 +2072,48 @@ function isWeg(html, url = "https://x.invalid/a/b") {
   if (weg && !vrij) return true;
   $("br,p,div,li,td,th,dt,dd,span,h1,h2,h3,h4").append(" ");
   return STATUS_TEKST.test($("body").text().replace(/\s+/g, " ").slice(0, 4e4));
+}
+var KOOP_STERK = /(?<![a-z])k\.\s?k\.(?![a-z])|(?<![a-z])v\.\s?o\.\s?n\.(?![a-z])|\b(?:kosten koper|vrij op naam|vraagprijs|koopprijs|koopsom|asking price|bieden vanaf|nu te koop|verkocht)\b/i;
+var HUUR_STERK = /\b(te huur|for rent|to let|huurprijs|kale huur|huursom|maandhuur|huurwoning|huurappartement|rental price|monthly rent|huur per maand|huurperiode|huurtermijn|huurovereenkomst|rent per month)\b/i;
+function huurBewijs(html, w) {
+  const $ = cheerio2.load(html);
+  const kop = [$("h1").first().text(), $('meta[property="og:title"]').attr("content") || "", $("title").first().text(), $('meta[name="description"]').attr("content") || ""].join(" ");
+  $("script,style,noscript,svg,template,nav,footer,aside,form,select,button").remove();
+  const h1 = $("h1").first().get(0) || null;
+  $("[class],[id]").each((_, el) => {
+    if (/^(html|body|main|article)$/.test(el.name)) return;
+    if (/(^|[\s_-])(related|similar|vergelijkbare?|gerelateerde?|aanbevolen|recente?|latest|sidebar|menu|footer|breadcrumbs?)([\s_-]|$)/i.test((el.attribs.class || "") + " " + (el.attribs.id || "")) && !(h1 && bevat(el, h1))) $(el).remove();
+  });
+  $("a").each((_, a) => {
+    const t = $(a).text().trim();
+    if (t.length < 40 && !/€/.test(t)) $(a).remove();
+  });
+  $("br,p,div,li,td,th,dt,dd,span,h1,h2,h3,h4").append(" ");
+  const tekst2 = (kop + " | " + $("body").text()).replace(/\s+/g, " ").slice(0, 2e4);
+  let metNaam = false, los = false, groot = false;
+  const bedragen = [...tekst2.matchAll(BEDRAG)].map((m) => [m[1], m.index, m[0].length]);
+  for (const m of tekst2.matchAll(/(?<![\d.,])(?<!€\s?)(\d{1,2}[.,]\d{3}|\d{3,4})(?:,-|[.,]\d{2})?(?=\s*(?:€|euro\b|p\/m|p\.\s?m\.|per maand|per month|pcm))/gi)) bedragen.push([m[1], m.index, m[0].length]);
+  for (const [getal2, plek, lang] of bedragen) {
+    const kaal2 = Number(getal2.replace(/\s/g, "").replace(/[.,]+$/, "").replace(/[.,]\d{1,2}$/, "").replace(/[.,]/g, ""));
+    if (kaal2 >= 5e4 && plek < 8e3) groot = true;
+    if (Math.abs(kaal2 - w.huur) > 1) continue;
+    const voor = tekst2.slice(Math.max(0, plek - 60), plek), na = tekst2.slice(plek + lang, plek + lang + 45);
+    if (ANDERS2.test(voor) && !/\b(huurprijs|kale huur|huur|rent)\b[^€]{0,20}$/i.test(voor)) continue;
+    if (HUURNAAM.test(voor) || MAAND.test(na)) metNaam = true;
+    else los = true;
+  }
+  const koop = KOOP_STERK.test(tekst2.slice(0, 9e3)) || groot, huur = HUUR_STERK.test(tekst2);
+  const link = HUURLINK.test((() => {
+    try {
+      return new URL(w.url).pathname;
+    } catch {
+      return "";
+    }
+  })());
+  if (koop) return metNaam && huur ? "ja" : "nee";
+  if (metNaam && (huur || link || /per maand|p\/m|p\.\s?m\.|per month/i.test(tekst2))) return "ja";
+  if (los && (huur || link)) return "ja";
+  return "onbekend";
 }
 function paginaDatum(html) {
   let nieuwste = 0;
@@ -2342,7 +2410,7 @@ function voegSamen(vast, extra) {
 }
 
 // src/run.mjs
-var KEUR = 2;
+var KEUR = 3;
 var JAAR = 365 * 24 * 3600 * 1e3;
 var legeStaat = () => ({ woningen: {}, bronnen: {}, bijgewerkt: null });
 var UUR = 36e5;
@@ -2452,7 +2520,7 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
   const actief = new Map(bronnen2.filter((b2) => b2.actief).map((b2) => [b2.naam, b2]));
   const voor = {}, na = {}, eerst = {};
   let geschrapt = 0;
-  const bekendVoor = new Map(Object.values(staat2.woningen).map((w) => [idVoor(w.url), { eerstGezien: w.eerstGezien, melden: w.melden }]));
+  const bekendVoor = new Map(Object.values(staat2.woningen).map((w) => [idVoor(w.url), { eerstGezien: w.eerstGezien, melden: w.melden, ...w.wacht ? { wacht: true } : { wacht: void 0 } }]));
   for (const [id, w] of Object.entries(staat2.woningen)) {
     voor[w.bron] = (voor[w.bron] || 0) + 1;
     if (!eerst[w.bron] || w.eerstGezien < eerst[w.bron]) eerst[w.bron] = w.eerstGezien;
@@ -2506,6 +2574,11 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
     }
   }
   staat2.versie = VERSIE;
+  if (staat2.keur !== KEUR) for (const info of Object.values(staat2.bronnen)) {
+    if (info.kaart) info.kaart.klaar = false;
+    if (info.extra) info.extra.klaar = false;
+  }
+  staat2.keur = KEUR;
   const rijp = (bron, info) => !bron.open || info.sinds > 0 && now() - info.sinds > 24 * UUR;
   const vanHost = /* @__PURE__ */ new Map();
   function bruikbaar(ruw, bron) {
@@ -2567,7 +2640,7 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
         staat2.woningen[w.id] = { ...bestaand, ...w, ...extra, eerstGezien: bestaand.eerstGezien, laatstGezien: nu2 };
       } else {
         const was = bekendVoor.get(w.id);
-        staat2.woningen[w.id] = { ...w, eerstGezien: nu2, laatstGezien: nu2, melden: info.basis === true && !stil && rijp(bron, info), ...bron.open ? { wacht: true } : {}, ...was || {} };
+        staat2.woningen[w.id] = { ...w, eerstGezien: nu2, laatstGezien: nu2, melden: info.basis === true && !stil && rijp(bron, info), wacht: true, ...was || {} };
         if (!was) {
           nieuw.push(staat2.woningen[w.id]);
           teller.nieuw++;
@@ -2770,7 +2843,7 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
       if (teOud(bron, r.html)) return null;
       const x = leesWoning(r.html, url);
       const w = x.ruw ? normaliseer(x.ruw, bron) : null;
-      return w && !verdachtePrijs(w) ? { ...w, keur: KEUR, gekeken: now() } : null;
+      return w && !verdachtePrijs(w) && huurBewijs(r.html, w) === "ja" ? { ...w, keur: KEUR, bewijs: "ja", gekeken: now() } : null;
     };
     const kort = (id) => id.slice(0, 8);
     const vanBron = Object.values(staat2.woningen).filter((w) => w.bron === bron.naam);
@@ -2820,7 +2893,7 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
         delete staat2.woningen[w.id];
         continue;
       }
-      if (now() - new Date(w.laatstGezien).getTime() < 20 * UUR || na2 >= 20 || tijdOp()) continue;
+      if (w.keur === KEUR && now() - new Date(w.laatstGezien).getTime() < 20 * UUR || na2 >= 60 || tijdOp()) continue;
       na2++;
       const v = await lees(w.url);
       if (v === "stop") return;
@@ -2830,7 +2903,7 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
         k.gezien[kort(w.id)] = dag;
         continue;
       }
-      Object.assign(w, { huur: v.huur, m2: v.m2 ?? w.m2, kamers: v.kamers ?? w.kamers, stad: v.stad || w.stad, keur: KEUR, gekeken: now(), laatstGezien: new Date(now()).toISOString() });
+      Object.assign(w, { huur: v.huur, m2: v.m2 ?? w.m2, kamers: v.kamers ?? w.kamers, stad: v.stad || w.stad, keur: KEUR, bewijs: "ja", gekeken: now(), laatstGezien: new Date(now()).toISOString() });
     }
     if (!aanvullen2) teller.gevonden += Object.values(staat2.woningen).filter((w) => w.bron === bron.naam).length;
     const g = Object.entries(k.gezien);
@@ -2858,13 +2931,13 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
     return t > 0 && now() - t > JAAR;
   };
   async function keurNa(bron, info, teller) {
-    const open = bron.open === true, wanneer = (open ? 48 : 168) * UUR;
+    const open = bron.open === true, wanneer = (open ? 24 : 48) * UUR;
     const mist = (w) => {
       const t = Date.parse(w.laatstGezien);
       return info.vol > 0 && !w.viaKaart && !info.kaart && t < info.vol - 10 * 6e4 && now() - t < 48 * UUR && (w.gekeken || 0) < t + 10 * 6e4;
     };
-    const rang = (w) => verdachtePrijs(w) ? 0 : !w.nagekeken ? 1 : mist(w) ? 1.5 : open && w.keur !== KEUR ? 2 : !w.stad && !w.stadGezocht ? 3 : now() - (w.gekeken || 0) > wanneer ? 4 : 9;
-    const lijst2 = Object.values(staat2.woningen).filter((w) => w.bron === bron.naam && !(w.dicht && now() - w.dicht < 72 * UUR) && rang(w) < 9).sort((a, b2) => rang(a) - rang(b2) || (a.type === "Woning" ? 0 : 1) - (b2.type === "Woning" ? 0 : 1) || (a.gekeken || 0) - (b2.gekeken || 0) || (a.eerstGezien < b2.eerstGezien ? 1 : -1)).slice(0, open ? nakijken * 5 : nakijken).filter((w, i, l) => open || rang(w) < 4 || i < 5);
+    const rang = (w) => verdachtePrijs(w) ? 0 : w.wacht || !w.nagekeken ? 1 : mist(w) ? 1.5 : w.keur !== KEUR ? open ? 2 : 4 : !w.stad && !w.stadGezocht ? 3 : now() - (w.gekeken || 0) > wanneer ? 4 : 9;
+    const lijst2 = Object.values(staat2.woningen).filter((w) => w.bron === bron.naam && !(w.dicht && now() - w.dicht < 72 * UUR) && rang(w) < 9).sort((a, b2) => rang(a) - rang(b2) || (a.type === "Woning" ? 0 : 1) - (b2.type === "Woning" ? 0 : 1) || (a.gekeken || 0) - (b2.gekeken || 0) || (a.eerstGezien < b2.eerstGezien ? 1 : -1)).slice(0, nakijken * 5).filter((w, i) => open || rang(w) < 4 || i < nakijken * 1.5);
     const bestaatNiet = [], verhuurd = [];
     const schrap = (w, later = false) => {
       (info.afgekeurd ||= {})[w.id] = later ? -now() : now();
@@ -2894,6 +2967,11 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
           else {
             w.nagekeken = true;
             w.gekeken = now();
+            if (w.wacht) {
+              delete w.wacht;
+              w.melden = false;
+              w.bewijs = "onbekend";
+            }
           }
         }
         continue;
@@ -2912,10 +2990,20 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
           w.huur = echt;
         } else p.soort = "zakelijk";
       }
-      if (p.soort === "zakelijk") {
+      const bewijs = p.soort === "zakelijk" ? "nee" : huurBewijs(r.html, w);
+      if (bewijs === "nee") {
         schrap(w);
+        if (p.soort !== "zakelijk") teller.koop = (teller.koop || 0) + 1;
         continue;
       }
+      if (open && bewijs !== "ja") {
+        w.bewijs = bewijs;
+        w.gekeken = now();
+        w.dicht = now();
+        teller.onbekend = (teller.onbekend || 0) + 1;
+        continue;
+      }
+      w.bewijs = bewijs;
       if (!w.stad || !kenPlaats(w.stad, 2)) {
         w.stad = bepaalStad({ titel: w.titel, tekst: p.waar, url: w.url, pagina: true }) || "";
         w.stadGezocht = true;
@@ -2927,7 +3015,8 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
       delete w.pogingen;
       delete w.dicht;
       if (w.wacht) {
-        if (w.melden && Date.parse(w.eerstGezien) < start) w.eerstGezien = new Date(now()).toISOString();
+        if (bewijs !== "ja") w.melden = false;
+        else if (w.melden && Date.parse(w.eerstGezien) < start) w.eerstGezien = new Date(now()).toISOString();
         delete w.wacht;
       }
       teller.nagekeken = (teller.nagekeken || 0) + 1;
@@ -3081,7 +3170,7 @@ async function runScrape({ bronnen: bronnen2, opslag: opslag2, fetcher: fetcher2
     info.status = status;
     if (status !== "ongewijzigd") info.gevonden = teller.gevonden;
     if (teller.methode) info.methode = teller.methode;
-    verslag.push({ bron: bron.naam, status, detail: raak ? "" : info.detail || "", methode: teller.methode, gevonden: teller.gevonden, nieuw: teller.nieuw, nagekeken: teller.nagekeken || 0, afgekeurd: teller.afgekeurd || 0, verhuurd: teller.verhuurd || 0 });
+    verslag.push({ bron: bron.naam, status, detail: raak ? "" : info.detail || "", methode: teller.methode, gevonden: teller.gevonden, nieuw: teller.nieuw, nagekeken: teller.nagekeken || 0, afgekeurd: teller.afgekeurd || 0, verhuurd: teller.verhuurd || 0, koop: teller.koop || 0, onbekend: teller.onbekend || 0 });
   }
   for (const b2 of bronnen2) if (Array.isArray(b2.urls) && b2.urls.length) {
     const i = staat2.bronnen[b2.naam] ||= { paginas: {} };
@@ -3254,13 +3343,13 @@ var naamVoor = (w) => {
   return openBron.has(w.bron) && a && b2 && !zelfdeSite(a, b2) && !zelfdeBedrijf(a, b2) ? opHost.get(a) || a : toon.get(w.bron) || w.bron;
 };
 var dubbel = /* @__PURE__ */ new Set();
-var woningen = Object.values(staat.woningen).filter((w) => vers(w) && compleet(w) && (w.keur === KEUR || !openBron.has(w.bron)) && !wachtkamer.has(w.bron) && !verdachtePrijs(w)).sort((a, b2) => a.eerstGezien < b2.eerstGezien ? -1 : 1).filter((w) => {
+var woningen = Object.values(staat.woningen).filter((w) => vers(w) && compleet(w) && !w.wacht && w.bewijs !== "nee" && (w.keur === KEUR || !openBron.has(w.bron)) && !w.dicht && !wachtkamer.has(w.bron) && !verdachtePrijs(w)).sort((a, b2) => a.eerstGezien < b2.eerstGezien ? -1 : 1).filter((w) => {
   const k = dubbelSleutel(w);
   if (!k) return true;
   if (dubbel.has(k)) return false;
   dubbel.add(k);
   return true;
-}).map((w) => ({ id: w.id, titel: toonTitel(w), stad: w.stad || "", type: w.type || "", huur: w.huur, m2: w.m2 || null, kamers: w.kamers || null, bron: naamVoor(w), url: w.url, eerstGezien: w.eerstGezien, melden: w.melden !== false })).reverse();
+}).map((w) => ({ id: w.id, titel: toonTitel(w), stad: w.stad || "", type: w.type || "", huur: w.huur, m2: w.m2 || null, kamers: w.kamers || null, bron: naamVoor(w), url: w.url, eerstGezien: w.eerstGezien, melden: w.melden !== false && w.bewijs === "ja" })).reverse();
 var perBron = {};
 for (const w of woningen) perBron[w.bron] = (perBron[w.bron] || 0) + 1;
 var stand = (b2) => (staat.bronnen[b2.naam] || {}).status || "";
@@ -3268,7 +3357,7 @@ var lijst = Object.entries(perBron).map(([naam, aantal]) => ({ naam, aantal }));
 var leesbaar = bronnen.filter((b2) => ["ok", "ongewijzigd", "geen-aanbod-gevonden", "niets-herkend"].includes(stand(b2))).length;
 writeFileSync("data/woningen.json", JSON.stringify({ bijgewerkt: new Date(nu).toISOString(), gescand: leesbaar, lijst: bronnen.length, leveren: lijst.length, bronnen: lijst, woningen }));
 var som = (k) => uit.verslag.reduce((n, v) => n + (v[k] || 0), 0);
-console.log(`[${fase}] ${uit.nieuw.length} nieuw, ${woningen.length} woningen online, ${lijst.length} van ${bronnen.length} sites leveren, ${leesbaar} leesbaar, ${uit.geschrapt} geschrapt, ${som("nagekeken")} nagekeken, ${som("afgekeurd")} afgekeurd (${som("verhuurd")} verhuurd), ${Math.round(uit.duurMs / 1e3)} s`);
+console.log(`[${fase}] ${uit.nieuw.length} nieuw, ${woningen.length} woningen online, ${lijst.length} van ${bronnen.length} sites leveren, ${leesbaar} leesbaar, ${uit.geschrapt} geschrapt, ${som("nagekeken")} nagekeken, ${som("afgekeurd")} afgekeurd (${som("verhuurd")} verhuurd, ${som("koop")} koop, ${som("onbekend")} zonder bewijs), ${Math.round(uit.duurMs / 1e3)} s`);
 var tel = {};
 for (const v of uit.verslag) {
   const k = v.status + (v.detail ? " " + v.detail : "");
