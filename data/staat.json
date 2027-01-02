@@ -43482,7 +43482,7 @@
     "54aa24758a5d2da5": {
       "id": "54aa24758a5d2da5",
       "url": "http://www.housingandmore.nl/?objects&id=114",
-      "titel": "Woonruimte in Maastricht",
+      "titel": "Studio in Maastricht",
       "stad": "Maastricht",
       "wijk": "",
       "postcode": "",
@@ -145099,6 +145099,27 @@
       "laatstGezien": "2027-01-02T12:57:59.384Z",
       "nagekeken": true,
       "melden": true
+    },
+    "d782fae181514fbd": {
+      "id": "d782fae181514fbd",
+      "url": "https://ovida.com/wonen/aanbod/pinksterbloem-31-eijsden-mt106809",
+      "titel": "Pinksterbloem 31",
+      "stad": "Eijsden",
+      "wijk": "",
+      "postcode": "6245 TH",
+      "huur": 1675,
+      "m2": 134,
+      "kamers": 6,
+      "type": "Huis",
+      "oplevering": "",
+      "bron": "ovida.com",
+      "keur": 3,
+      "bewijs": "ja",
+      "gekeken": 1798894776836,
+      "eerstGezien": "2027-01-02T12:59:36.836Z",
+      "laatstGezien": "2027-01-02T12:59:36.836Z",
+      "nagekeken": true,
+      "melden": false
     }
   },
   "bronnen": {
@@ -162426,12 +162447,12 @@
     },
     "BeHousing": {
       "paginas": {},
-      "detail": "UND_ERR_CONNECT_TIMEOUT",
-      "laatst": 1798801775930,
+      "detail": "ENOTFOUND",
+      "laatst": 1798894769871,
       "status": "robots-onbereikbaar",
       "gevonden": 0,
-      "missers": 2,
-      "ontdekNa": 1798888175930
+      "missers": 3,
+      "ontdekNa": 1801486769871
     },
     "Domica": {
       "paginas": {},
@@ -162611,12 +162632,12 @@
     },
     "De Key": {
       "paginas": {},
-      "detail": "UND_ERR_CONNECT_TIMEOUT",
-      "laatst": 1798801776137,
+      "detail": "ENOTFOUND",
+      "laatst": 1798894770337,
       "status": "robots-onbereikbaar",
       "gevonden": 0,
-      "missers": 2,
-      "ontdekNa": 1798888176137
+      "missers": 3,
+      "ontdekNa": 1801486770337
     },
     "De Alliantie": {
       "paginas": {},
@@ -163859,12 +163880,12 @@
     },
     "Area": {
       "paginas": {},
-      "detail": "UND_ERR_CONNECT_TIMEOUT",
-      "laatst": 1798801775958,
+      "detail": "ENOTFOUND",
+      "laatst": 1798894769952,
       "status": "robots-onbereikbaar",
       "gevonden": 0,
-      "missers": 2,
-      "ontdekNa": 1798888175958
+      "missers": 3,
+      "ontdekNa": 1801486769952
     },
     "Actium": {
       "paginas": {},
@@ -163957,12 +163978,12 @@
     },
     "SOR": {
       "paginas": {},
-      "detail": "UND_ERR_CONNECT_TIMEOUT",
-      "laatst": 1798801775969,
+      "detail": "ENOTFOUND",
+      "laatst": 1798894770035,
       "status": "robots-onbereikbaar",
       "gevonden": 0,
-      "missers": 2,
-      "ontdekNa": 1798888175969
+      "missers": 3,
+      "ontdekNa": 1801486770035
     },
     "030makelaardij.nl": {
       "paginas": {
@@ -164077,7 +164098,7 @@
     },
     "a7.nl": {
       "paginas": {},
-      "laatst": 1798542722935,
+      "laatst": 1798894808734,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -164085,7 +164106,7 @@
       "host": "a7.nl",
       "kans": {
         "url": "https://www.a7.nl/aanbod/verhuurd/",
-        "gezien": 1798862508818
+        "gezien": 1798894808734
       },
       "merk": {
         "p": 4,
@@ -164098,8 +164119,8 @@
         "v": "€ 1.000 per maand ex BTW | div.price<div.sub-header<div.entry-content<article.object<a<main.archive | https://www.a7.nl/ons-aanbod/jachthaven-8-a2-sloten/",
         "u": "https://www.a7.nl/aanbod/verhuurd/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888322935
+      "missers": 2,
+      "ontdekNa": 1799499608734
     },
     "aankoopmakelaarutrecht.nl": {
       "paginas": {},
@@ -164341,7 +164362,7 @@
     },
     "amb-makelaars.nl": {
       "paginas": {},
-      "laatst": 1798542692743,
+      "laatst": 1798894789213,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -164349,12 +164370,12 @@
       "host": "amb-makelaars.nl",
       "kans": {
         "url": "https://www.amb-makelaars.nl/aanbod/huurwoningen",
-        "gezien": 1798862496516
+        "gezien": 1798894789213
       },
       "merk": {
         "p": 6,
         "h": 1,
-        "k": 112,
+        "k": 110,
         "js": false,
         "s": 0,
         "o": 518,
@@ -164362,8 +164383,8 @@
         "v": "€ 1.650,- p.m. | span<li<ul<div.info<a.property<div.js-load-item | https://www.amb-makelaars.nl/aanbod/emmaplein-35-22095",
         "u": "https://www.amb-makelaars.nl/aanbod/huurwoningen"
       },
-      "missers": 1,
-      "ontdekNa": 1798888292743
+      "missers": 2,
+      "ontdekNa": 1799499589213
     },
     "amersfoort.interhouse.nl": {
       "paginas": {},
@@ -164512,7 +164533,7 @@
     },
     "aprilmakelaars.nl": {
       "paginas": {},
-      "laatst": 1798542653361,
+      "laatst": 1798894794806,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -164527,8 +164548,8 @@
         "o": 388,
         "b": "wp-content"
       },
-      "missers": 1,
-      "ontdekNa": 1798888253361
+      "missers": 2,
+      "ontdekNa": 1799499594806
     },
     "are.nl": {
       "paginas": {
@@ -164551,7 +164572,7 @@
     },
     "assinkmakelaars.nl": {
       "paginas": {},
-      "laatst": 1798542664986,
+      "laatst": 1798894799481,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -164559,7 +164580,7 @@
       "host": "assinkmakelaars.nl",
       "kans": {
         "url": "https://assinkmakelaars.nl/verhuur/",
-        "gezien": 1798862507737
+        "gezien": 1798894799481
       },
       "merk": {
         "p": 3,
@@ -164567,13 +164588,13 @@
         "k": 44,
         "js": false,
         "s": 0,
-        "o": 91,
+        "o": 89,
         "b": "wp-content",
         "v": "€ 1.475,- | div.jet-listing-dynami<div.jet-listing-dynami<div.jet-listing<div.elementor-widget-c<div.elementor-element<div.elementor-widget-w | ",
         "u": "https://assinkmakelaars.nl/am-taxo-woning-makelaar/assink-nvm-makelaars/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888264986
+      "missers": 2,
+      "ontdekNa": 1799499599481
     },
     "athomeinutrecht.com": {
       "paginas": {},
@@ -164637,7 +164658,7 @@
     },
     "barten-tiemessen.nl": {
       "paginas": {},
-      "laatst": 1798542724461,
+      "laatst": 1798894811034,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -164649,13 +164670,13 @@
         "k": 15,
         "js": false,
         "s": 0,
-        "o": 929,
+        "o": 930,
         "b": "wp-content",
         "v": "€450,- Per maand | div.house-block__price<a.house-block<div.latest__slide<div.latest__slider<div.latest__houses<div.latest__tabs | https://barten-tiemessen.nl/bedrijven/object/betsy-van-goorstraat-78-0",
         "u": "https://barten-tiemessen.nl/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888324461
+      "missers": 2,
+      "ontdekNa": 1799499611034
     },
     "bartuwmakelaar.nl": {
       "paginas": {},
@@ -165919,7 +165940,7 @@
     },
     "carex.nl": {
       "paginas": {},
-      "laatst": 1798542625718,
+      "laatst": 1798894761400,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -165934,8 +165955,8 @@
         "o": 1,
         "b": "wp-content"
       },
-      "missers": 1,
-      "ontdekNa": 1798888225718
+      "missers": 2,
+      "ontdekNa": 1799499561400
     },
     "carpediemmakelaardij.nl": {
       "paginas": {},
@@ -166116,7 +166137,7 @@
     },
     "constanbeheer.nl": {
       "paginas": {},
-      "laatst": 1798542597276,
+      "laatst": 1798894801440,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -166124,21 +166145,21 @@
       "host": "constanbeheer.nl",
       "kans": {
         "url": "https://www.constanbeheer.nl/tehuur/",
-        "gezien": 1798862504144
+        "gezien": 1798894801440
       },
       "merk": {
-        "p": 3,
+        "p": 5,
         "h": 4,
         "k": 0,
         "js": false,
         "s": 34,
         "o": 29,
         "b": "wp-content",
-        "v": "€ 895,00 | span.listing-price<div.listing-thumb-meta<div.listing-widget-thu<div.listing-wrap<div.wp-listings-shortc<div.et_pb_text_inner | https://www.constanbeheer.nl/listing/rietgraaf/",
-        "u": "https://www.constanbeheer.nl/tehuur/"
+        "v": "Huurprijs: € 1.750,00 per maand, te vermeerderen o | p<div<div.listing-data<div.entry-content<article.post-5796<div.site-content | #listing-description",
+        "u": "https://www.constanbeheer.nl/listing/te-huur-bemmelseweg-81b/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888197276
+      "missers": 2,
+      "ontdekNa": 1799499601440
     },
     "cornelisseadvies.nl": {
       "paginas": {},
@@ -166352,7 +166373,7 @@
     },
     "degoedewoning.nl": {
       "paginas": {},
-      "laatst": 1798542621223,
+      "laatst": 1798894818757,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -166360,7 +166381,7 @@
       "host": "degoedewoning.nl",
       "kans": {
         "url": "https://www.degoedewoning.nl/ik-huur/",
-        "gezien": 1798862504551
+        "gezien": 1798894818757
       },
       "merk": {
         "p": 7,
@@ -166371,8 +166392,8 @@
         "o": 1,
         "b": "/portal/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888221223
+      "missers": 2,
+      "ontdekNa": 1799499618757
     },
     "degooischemakelaar.nl": {
       "paginas": {},
@@ -166394,7 +166415,7 @@
     },
     "dehaan-makelaars.nl": {
       "paginas": {},
-      "laatst": 1798542677970,
+      "laatst": 1798894780535,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -166409,8 +166430,8 @@
         "o": 180,
         "b": "ogonline"
       },
-      "missers": 1,
-      "ontdekNa": 1798888277970
+      "missers": 2,
+      "ontdekNa": 1799499580535
     },
     "dehaanvastgoed.nl": {
       "paginas": {},
@@ -167290,14 +167311,14 @@
     "dudokwonen.nl": {
       "paginas": {},
       "nulRondes": 0,
-      "laatst": 1798542548019,
+      "laatst": 1798894773752,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "linkgroep",
       "host": "dudokwonen.nl",
       "kans": {
         "url": "https://www.dudokwonen.nl/voor-bewoners/alles-over-je-huur/huur-betalen/",
-        "gezien": 1798862504263
+        "gezien": 1798894773752
       },
       "merk": {
         "p": 9,
@@ -167310,8 +167331,8 @@
         "v": "Maximale huurprijs: € 959,71 (peildatum 1 januari  | li<ul<div.text-widget__text<div.o-module<article.column-element<div.o-module | https://dudokwonen.nl/over-ons/onze-woningen/alles-over-passend-toewij",
         "u": "https://www.dudokwonen.nl/aanbod/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888148019
+      "missers": 2,
+      "ontdekNa": 1799499573752
     },
     "dunning.nl": {
       "paginas": {},
@@ -167461,7 +167482,7 @@
     },
     "ekz.nl": {
       "paginas": {},
-      "laatst": 1798542689664,
+      "laatst": 1798894793757,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -167473,11 +167494,11 @@
         "k": 0,
         "js": false,
         "s": 0,
-        "o": 341,
+        "o": 340,
         "b": "wp-content"
       },
-      "missers": 1,
-      "ontdekNa": 1798888289664
+      "missers": 2,
+      "ontdekNa": 1799499593757
     },
     "elstenco.nl": {
       "paginas": {},
@@ -167759,7 +167780,7 @@
     },
     "firstclasshousing.nl": {
       "paginas": {},
-      "laatst": 1798542597974,
+      "laatst": 1798894784239,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -167767,7 +167788,7 @@
       "host": "firstclasshousing.nl",
       "kans": {
         "url": "https://www.firstclasshousing.nl/document-goed-verhuurderschap",
-        "gezien": 1798862504383
+        "gezien": 1798894784239
       },
       "merk": {
         "p": 6,
@@ -167775,13 +167796,13 @@
         "k": 0,
         "js": false,
         "s": 0,
-        "o": 73,
+        "o": 77,
         "b": "_next",
         "v": "€1234,- | span.eazlee_onlangs_toe<div.eazlee_onlangs_toe<div.eazlee_onlangs_toe<div.eazlee_onlangs_toe<a.eazlee_onlangs_toe<div.eazlee_onlangs_toe | #",
         "u": "https://www.firstclasshousing.nl/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888197974
+      "missers": 2,
+      "ontdekNa": 1799499584239
     },
     "flexxiovastgoedbeheer.nl": {
       "paginas": {},
@@ -168555,7 +168576,7 @@
     },
     "heerenmakelaars.nl": {
       "paginas": {},
-      "laatst": 1798542776740,
+      "laatst": 1798894848706,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -168563,15 +168584,17 @@
       "host": "heerenmakelaars.nl",
       "merk": {
         "p": 6,
-        "h": 1,
+        "h": 2,
         "k": 15,
         "js": false,
         "s": 0,
-        "o": 538,
-        "b": "wp-content"
+        "o": 530,
+        "b": "wp-content",
+        "v": "Roompotstraat 1-2, 1078 KS Amsterdam In een rustig | p<div.objects-single-con<div.col-12<div.row<div.container<div.objects-single-con | //api.whatsapp.com/send?text=BekijkRoompotstraat+1+2+op%20+https://hee",
+        "u": "https://heerenmakelaars.nl/aanbod/roompotstraat-1-2-in-amsterdam/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888376740
+      "missers": 2,
+      "ontdekNa": 1799499648706
     },
     "heerenvansteen.nl": {
       "paginas": {},
@@ -169466,7 +169489,7 @@
     },
     "ieder1.nl": {
       "paginas": {},
-      "laatst": 1798542582139,
+      "laatst": 1798894793668,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -169474,7 +169497,7 @@
       "host": "ieder1.nl",
       "kans": {
         "url": "https://www.ieder1.nl/ik-huur/",
-        "gezien": 1798862504241
+        "gezien": 1798894793668
       },
       "merk": {
         "p": 6,
@@ -169487,8 +169510,8 @@
         "v": "Uw huur moet lager zijn dan € 959,71 per maand. Be | p<div.c-answer-content<div.c-answer<div.toggle-content<article.clearfix<section.o-module | https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/toeslagen",
         "u": "https://www.ieder1.nl/ik-huur/huurcontract/huur-betalen/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888182139
+      "missers": 2,
+      "ontdekNa": 1799499593668
     },
     "ierssel.nl": {
       "paginas": {},
@@ -170654,7 +170677,7 @@
     },
     "lammakelaars.nl": {
       "paginas": {},
-      "laatst": 1798542658080,
+      "laatst": 1798894834401,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -170662,7 +170685,7 @@
       "host": "lammakelaars.nl",
       "kans": {
         "url": "https://www.lammakelaars.nl/verhuur/",
-        "gezien": 1798862506284
+        "gezien": 1798894834401
       },
       "merk": {
         "p": 2,
@@ -170675,12 +170698,12 @@
         "v": "Een van de belangrijkste wijzigingen is de introdu | p.wp-block-paragraph<div.col-12<div.row<div.container<main | https://www.lammakelaars.nl/afspraak-maken/",
         "u": "https://www.lammakelaars.nl/verhuur/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888258080
+      "missers": 2,
+      "ontdekNa": 1799499634401
     },
     "leefengeniet.nl": {
       "paginas": {},
-      "laatst": 1798542636814,
+      "laatst": 1798894810481,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -170688,17 +170711,15 @@
       "host": "leefengeniet.nl",
       "merk": {
         "p": 5,
-        "h": 1,
-        "k": 6,
+        "h": 2,
+        "k": 7,
         "js": false,
         "s": 0,
         "o": 48,
-        "b": "wp-content",
-        "v": "€ 495,00 /mnd | dd<dl.nwpa-el-kenmerken_<div.nwpa-el-kenmerken_<div.nwpa-el-kenmerken<div.brxe-shortcode<div.brxe-block | ",
-        "u": "https://leefengeniet.nl/woningen/hoola-van-nootenstraat-345-utrecht/"
+        "b": "wp-content"
       },
-      "missers": 1,
-      "ontdekNa": 1798888236814
+      "missers": 2,
+      "ontdekNa": 1799499610481
     },
     "lekkernaarzee.nl": {
       "paginas": {},
@@ -171154,7 +171175,7 @@
     },
     "makelaardijvanbrussel.nl": {
       "paginas": {},
-      "laatst": 1798542624096,
+      "laatst": 1798894751645,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -171166,11 +171187,11 @@
         "k": 14,
         "js": false,
         "s": 0,
-        "o": 50,
+        "o": 47,
         "b": "wp-content"
       },
-      "missers": 1,
-      "ontdekNa": 1798888224096
+      "missers": 2,
+      "ontdekNa": 1799499551645
     },
     "makelaardijvdberg.nl": {
       "paginas": {},
@@ -171742,7 +171763,7 @@
     },
     "msmakelaars.nl": {
       "paginas": {},
-      "laatst": 1798542625384,
+      "laatst": 1798894802202,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -171750,7 +171771,7 @@
       "host": "hrs.nl",
       "kans": {
         "url": "https://hrs.nl/wonen/verkocht-verhuurd",
-        "gezien": 1798862504675
+        "gezien": 1798894802202
       },
       "merk": {
         "p": 5,
@@ -171761,8 +171782,8 @@
         "o": 58,
         "b": "move.nl"
       },
-      "missers": 1,
-      "ontdekNa": 1798888225384
+      "missers": 2,
+      "ontdekNa": 1799499602202
     },
     "mtbmakelaardij.nl": {
       "paginas": {},
@@ -172259,9 +172280,9 @@
     },
     "ovida.com": {
       "paginas": {},
-      "laatst": 1798542699456,
-      "status": "geen-aanbod-gevonden",
-      "gevonden": 0,
+      "laatst": 1798894807390,
+      "status": "ok",
+      "gevonden": 1,
       "methode": "sitemap",
       "nulRondes": 0,
       "host": "ovida.com",
@@ -172269,17 +172290,27 @@
         "url": "https://ovida.com/wonen/verkocht-verhuurd",
         "gezien": 1798862504818
       },
-      "merk": {
-        "p": 7,
-        "h": 0,
-        "k": 0,
-        "js": false,
-        "s": 0,
-        "o": 294,
-        "b": "move.nl"
+      "kaart": {
+        "gezien": {
+          "bf6ab2e6": 20820,
+          "b9cb9d2b": 20820,
+          "0488f4a4": 20820,
+          "531ea5ed": 20820,
+          "37fde356": 20820,
+          "8f59c6a8": 20820,
+          "39e19f91": 20820,
+          "86d2d24a": 20820,
+          "052a283e": 20820,
+          "80b85cac": 20820,
+          "bba34d52": 20820
+        },
+        "delen": [
+          "https://ovida.com/sitemap/properties.xml"
+        ],
+        "basis": "https://ovida.com/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888299456
+      "basis": true,
+      "sinds": 1798894807390
     },
     "ovmak.nl": {
       "paginas": {
@@ -172983,7 +173014,7 @@
     },
     "rietveldlimmen.nl": {
       "paginas": {},
-      "laatst": 1798542688385,
+      "laatst": 1798894836432,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -172992,14 +173023,14 @@
       "merk": {
         "p": 5,
         "h": 1,
-        "k": 93,
+        "k": 94,
         "js": false,
         "s": 0,
-        "o": 85,
+        "o": 86,
         "b": "wp-content"
       },
-      "missers": 1,
-      "ontdekNa": 1798888288385
+      "missers": 2,
+      "ontdekNa": 1799499636432
     },
     "riggelingmakelaars.nl": {
       "paginas": {
@@ -173609,7 +173640,7 @@
     },
     "spieringmakelaardij.nl": {
       "paginas": {},
-      "laatst": 1798542595987,
+      "laatst": 1798894785793,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -173624,8 +173655,8 @@
         "o": 33,
         "b": "wp-content"
       },
-      "missers": 1,
-      "ontdekNa": 1798888195987
+      "missers": 2,
+      "ontdekNa": 1799499585793
     },
     "spitmanmakelaars.nl": {
       "paginas": {
@@ -173667,7 +173698,7 @@
     },
     "stadenlanddordrecht.nl": {
       "paginas": {},
-      "laatst": 1798542641605,
+      "laatst": 1798894802605,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -173675,7 +173706,7 @@
       "host": "stadenlanddordrecht.nl",
       "kans": {
         "url": "https://www.stadenlanddordrecht.nl/woningen/huur/",
-        "gezien": 1798862506902
+        "gezien": 1798894802605
       },
       "merk": {
         "p": 2,
@@ -173683,11 +173714,11 @@
         "k": 3,
         "js": false,
         "s": 0,
-        "o": 71,
+        "o": 70,
         "b": "wp-content"
       },
-      "missers": 1,
-      "ontdekNa": 1798888241605
+      "missers": 2,
+      "ontdekNa": 1799499602605
     },
     "stadenlandmakelaardij.nl": {
       "paginas": {},
@@ -174033,7 +174064,7 @@
     },
     "tijmenkroes.nl": {
       "paginas": {},
-      "laatst": 1798542630866,
+      "laatst": 1798894803097,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -174050,8 +174081,8 @@
         "v": "€ 1.250,- p/m. | div.card__price<div.card__detail<div.card__inner<div.card<div.shortcode<div.elementor-shortcod | https://www.tijmenkroes.nl/aanbod-bedrijfspanden/stadskade-468-2/",
         "u": "https://www.tijmenkroes.nl/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888230866
+      "missers": 2,
+      "ontdekNa": 1799499603097
     },
     "timmermakelaars.nl": {
       "paginas": {
@@ -174522,7 +174553,7 @@
     },
     "vangulik.nl": {
       "paginas": {},
-      "laatst": 1798542762508,
+      "laatst": 1798894837435,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -174530,7 +174561,7 @@
       "host": "vangulik.nl",
       "kans": {
         "url": "https://vangulik.nl/diensten/verhuur/",
-        "gezien": 1798862510859
+        "gezien": 1798894837435
       },
       "merk": {
         "p": 6,
@@ -174541,8 +174572,8 @@
         "o": 261,
         "b": "_next"
       },
-      "missers": 1,
-      "ontdekNa": 1798888362508
+      "missers": 2,
+      "ontdekNa": 1799499637435
     },
     "vanheeswijkmakelaars.nl": {
       "paginas": {},
@@ -174826,7 +174857,7 @@
       "paginas": {},
       "nulRondes": 0,
       "afgekeurd": {},
-      "laatst": 1798542561183,
+      "laatst": 1798894748670,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "automatisch",
@@ -174841,8 +174872,8 @@
         "v": "Praktijk / kantoorruimtes te huur, | vanaf 17 m² t | p.font-light<div.flex<div.flex<div.image-a_card<div.swiper-wrapper<div.relative | https://vastadis.nl/projecten/luxe-zorgruimtes-gezondheidspark/praktij",
         "u": "https://vastadis.nl/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888161183,
+      "missers": 2,
+      "ontdekNa": 1799499548670,
       "eerder": [
         "e4c3e065f4dcd053"
       ]
@@ -175039,7 +175070,7 @@
     },
     "vdtmakelaardij.nl": {
       "paginas": {},
-      "laatst": 1798542684579,
+      "laatst": 1798894809116,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -175054,8 +175085,8 @@
         "o": 257,
         "b": "wp-content"
       },
-      "missers": 1,
-      "ontdekNa": 1798888284579
+      "missers": 2,
+      "ontdekNa": 1799499609116
     },
     "veermanmakelaardij.nl": {
       "paginas": {},
@@ -175535,7 +175566,7 @@
     },
     "voormamillenaar.nl": {
       "paginas": {},
-      "laatst": 1798542617845,
+      "laatst": 1798894755281,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -175550,8 +175581,8 @@
         "o": 1,
         "b": "wp-content"
       },
-      "missers": 1,
-      "ontdekNa": 1798888217845
+      "missers": 2,
+      "ontdekNa": 1799499555281
     },
     "voorneveld.nl": {
       "paginas": {},
@@ -175631,7 +175662,7 @@
     },
     "vuurtoren.nl": {
       "paginas": {},
-      "laatst": 1798542831098,
+      "laatst": 1798894899530,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -175646,8 +175677,8 @@
         "o": 384,
         "b": "wp-content"
       },
-      "missers": 1,
-      "ontdekNa": 1798888431098
+      "missers": 2,
+      "ontdekNa": 1799499699530
     },
     "w-j.nl": {
       "paginas": {
@@ -176257,14 +176288,14 @@
     "wonenbijsor.nl": {
       "paginas": {},
       "nulRondes": 0,
-      "laatst": 1798542574790,
+      "laatst": 1798894758518,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "automatisch",
       "host": "wonenbijsor.nl",
       "kans": {
         "url": "https://www.wonenbijsor.nl/aanbod/sociale-huur",
-        "gezien": 1798862504935
+        "gezien": 1798894758518
       },
       "merk": {
         "p": 3,
@@ -176277,8 +176308,8 @@
         "v": "Woningen t/m €932,93 netto huur p/mnd (huurtoeslag | div.offer-block__item_<div.offer-block__item-<div.offer-block__item-<div.offer-block__item-<div.offer-block__item<div.offer-block__items | /aanbod/sociale-huur",
         "u": "https://www.wonenbijsor.nl/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888174790
+      "missers": 2,
+      "ontdekNa": 1799499558518
     },
     "wonenvierlingsbeek.nl": {
       "paginas": {
@@ -176323,7 +176354,7 @@
     },
     "woon4you.nl": {
       "paginas": {},
-      "laatst": 1798542685801,
+      "laatst": 1798894784554,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -176338,8 +176369,8 @@
         "o": 319,
         "b": "ogonline"
       },
-      "missers": 1,
-      "ontdekNa": 1798888285801
+      "missers": 2,
+      "ontdekNa": 1799499584554
     },
     "woonaccentzwolle.nl": {
       "paginas": {},
@@ -176608,7 +176639,7 @@
     },
     "wstg-barneveld.nl": {
       "paginas": {},
-      "laatst": 1798542633930,
+      "laatst": 1798894820723,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -176616,7 +176647,7 @@
       "host": "wstg-barneveld.nl",
       "kans": {
         "url": "https://www.wstg-barneveld.nl/ik-huur/",
-        "gezien": 1798862504771
+        "gezien": 1798894820723
       },
       "merk": {
         "p": 7,
@@ -176627,8 +176658,8 @@
         "o": 16,
         "b": "/portal/"
       },
-      "missers": 1,
-      "ontdekNa": 1798888233930
+      "missers": 2,
+      "ontdekNa": 1799499620723
     },
     "wstubbergen.nl": {
       "paginas": {},
@@ -176677,7 +176708,7 @@
     },
     "wvmakelaardij.nl": {
       "paginas": {},
-      "laatst": 1798542690432,
+      "laatst": 1798894789185,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "sitemap",
@@ -176685,7 +176716,7 @@
       "host": "wvmakelaardij.nl",
       "kans": {
         "url": "https://www.wvmakelaardij.nl/nl/woningaanbod/huur?salesRentals=rentals",
-        "gezien": 1798862497584
+        "gezien": 1798894789185
       },
       "merk": {
         "p": 7,
@@ -176693,11 +176724,11 @@
         "k": 5,
         "js": false,
         "s": 0,
-        "o": 392,
+        "o": 391,
         "b": "ogonline"
       },
-      "missers": 1,
-      "ontdekNa": 1798888290432
+      "missers": 2,
+      "ontdekNa": 1799499589185
     },
     "wwwschinkeldeweerd.nl": {
       "paginas": {},
@@ -184640,7 +184671,7 @@
       "paginas": {},
       "host": "apartmenthub.nl",
       "nulRondes": 0,
-      "laatst": 1798547193328,
+      "laatst": 1798894744077,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "linkgroep",
@@ -184656,8 +184687,8 @@
         "v": "€ 7.066 | dd<div<dl<article.keuzehulp_kaart__y<div.keuzehulp_kaarten_<div.keuzehulp_uitkomst | ",
         "u": "https://www.apartmenthub.nl/"
       },
-      "missers": 1,
-      "ontdekNa": 1798892793328
+      "missers": 2,
+      "ontdekNa": 1799499544077
     },
     "apartmentrenting.nl": {
       "paginas": {},
@@ -186886,7 +186917,7 @@
       "paginas": {},
       "host": "atvastgoed.nl",
       "nulRondes": 0,
-      "laatst": 1798547255613,
+      "laatst": 1798894846684,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "linkgroep",
@@ -186902,8 +186933,8 @@
         "v": "Vanaf *€ 650,- | a.content-block-btn<div.content-block-butt<div.content-block<div.content-image<div.content-block<div.col-sm-3 | https://www.atvastgoed.nl/taxaties",
         "u": "https://www.atvastgoed.nl/"
       },
-      "missers": 1,
-      "ontdekNa": 1798892855613
+      "missers": 2,
+      "ontdekNa": 1799499646684
     },
     "audiovideospecialistfotohameeteman.nl": {
       "paginas": {},
@@ -207436,7 +207467,7 @@
       "paginas": {},
       "host": "osmakelaars.nl",
       "nulRondes": 0,
-      "laatst": 1798547205033,
+      "laatst": 1798894755888,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "automatisch",
@@ -207445,7 +207476,7 @@
       "sinds": 1798533309446,
       "kans": {
         "url": "https://www.osmakelaars.nl/woningaanbod/huur",
-        "gezien": 1798862504868
+        "gezien": 1798894755888
       },
       "merk": {
         "p": 7,
@@ -207456,8 +207487,8 @@
         "o": 31,
         "b": "wp-content"
       },
-      "missers": 1,
-      "ontdekNa": 1798892805033,
+      "missers": 2,
+      "ontdekNa": 1799499555888,
       "eerder": [
         "a1620367acbf8497"
       ]
@@ -222706,14 +222737,14 @@
       "paginas": {},
       "host": "eigenbouw.nl",
       "nulRondes": 0,
-      "laatst": 1798547214011,
+      "laatst": 1798894797523,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "automatisch",
       "diepNa": 1798556606122,
       "kans": {
         "url": "https://www.eigenbouw.nl/huurdersinfo",
-        "gezien": 1798862506414
+        "gezien": 1798894797523
       },
       "merk": {
         "p": 6,
@@ -222726,8 +222757,8 @@
         "v": "€ 750,- | div.mb-1<div.bg-orange-light<div.flex<div.w-full<div.grid-container<div.lg:col10/12 | #",
         "u": "https://www.eigenbouw.nl/"
       },
-      "missers": 1,
-      "ontdekNa": 1798892814011
+      "missers": 2,
+      "ontdekNa": 1799499597523
     },
     "eigendom-utrecht.nl": {
       "paginas": {},
@@ -225795,7 +225826,7 @@
       "host": "evimmakelaars.nl",
       "nulRondes": 0,
       "afgekeurd": {},
-      "laatst": 1798547250329,
+      "laatst": 1798894821290,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "automatisch",
@@ -225810,8 +225841,8 @@
         "v": "€ 350 per maand | p.font-display<div.flex<a.group<div.grid<div.mx-auto<div.min-h-screen | /woning/de-egmondenstraat-183-0-ong",
         "u": "https://evimmakelaars.nl/woningen"
       },
-      "missers": 1,
-      "ontdekNa": 1798892850329,
+      "missers": 2,
+      "ontdekNa": 1799499621290,
       "eerder": [
         "ea42ac5fb68d39c5"
       ]
@@ -234410,7 +234441,6 @@
     "gratisverhuizen.nl": {
       "paginas": {},
       "host": "gratisverhuizen.nl",
-      "detail": "UND_ERR_SOCKET",
       "missers": 1,
       "ontdekNa": 1798893155958,
       "laatst": 1798547555958,
@@ -237210,7 +237240,7 @@
       "paginas": {},
       "host": "hap-horecamakelaardij.nl",
       "nulRondes": 0,
-      "laatst": 1798547227863,
+      "laatst": 1798894800101,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "automatisch",
@@ -237225,8 +237255,8 @@
         "v": "€ 5.000,= | h3<div.col-6<div.row<div.custom-listing-det<div.card-body<div.card-inner | https://hap-horecamakelaardij.nl/custom-listings/restaurant-den-hoorn/",
         "u": "https://hap-horecamakelaardij.nl/aanbod/"
       },
-      "missers": 1,
-      "ontdekNa": 1798892827863
+      "missers": 2,
+      "ontdekNa": 1799499600101
     },
     "happy-point.nl": {
       "paginas": {},
@@ -246032,7 +246062,7 @@
       "paginas": {},
       "host": "housemodernes.nl",
       "nulRondes": 0,
-      "laatst": 1798547206698,
+      "laatst": 1798894754418,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "automatisch",
@@ -246046,8 +246076,8 @@
         "s": 0,
         "o": 0
       },
-      "missers": 1,
-      "ontdekNa": 1798892806698
+      "missers": 2,
+      "ontdekNa": 1799499554418
     },
     "houseofamsterdam.nl": {
       "paginas": {
@@ -249214,27 +249244,27 @@
       "paginas": {},
       "host": "huurbieding.nl",
       "nulRondes": 0,
-      "laatst": 1798547278855,
+      "laatst": 1798894858295,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "automatisch",
       "kans": {
         "url": "https://www.huurbieding.nl/alle-self-storages-te-huur",
-        "gezien": 1798862505344
+        "gezien": 1798894858295
       },
       "merk": {
         "p": 8,
-        "h": 10,
+        "h": 8,
         "k": 0,
         "js": false,
-        "s": 1134,
+        "s": 1130,
         "o": 0,
         "b": "realworks",
-        "v": "Jaarlijkse facturatie: €645 per jaar | div.price-card__price-<div.price-card__price-<div.price-card<div.prices-block__item<div.prices-block__item<div.container | account-aanmaken?plan=basic_year",
+        "v": "€675 ex per jaar – voordelig en eenvoudig met één  | div.price-card__price-<div.price-card__price-<div.price-card<div.prices-block__item<div.prices-block__item<div.container | account-aanmaken?plan=basic_year",
         "u": "https://www.huurbieding.nl/hoe-verhuur-werkt"
       },
-      "missers": 1,
-      "ontdekNa": 1798892878855
+      "missers": 2,
+      "ontdekNa": 1799499658295
     },
     "huurdert.nl": {
       "paginas": {},
@@ -260081,7 +260111,7 @@
       "paginas": {},
       "host": "keurhuisnederland.nl",
       "nulRondes": 0,
-      "laatst": 1798547216238,
+      "laatst": 1798894785409,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "automatisch",
@@ -260097,8 +260127,8 @@
         "v": "€ 365,00 | p.tp-prijs<div.tp-keuring-groen<div.et_pb_text_inner<div.et_pb_module<div.et_pb_column<div.et_pb_row | https://www.keurhuisnederland.nl/keuringen/aanvraag-dienst/#p1",
         "u": "https://www.keurhuisnederland.nl/"
       },
-      "missers": 1,
-      "ontdekNa": 1798892816238
+      "missers": 2,
+      "ontdekNa": 1799499585409
     },
     "keurspecialist.nl": {
       "paginas": {},
@@ -274424,7 +274454,7 @@
       "paginas": {},
       "host": "makelaardijlimburg.nl",
       "nulRondes": 0,
-      "laatst": 1798547211556,
+      "laatst": 1798894764599,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "automatisch",
@@ -274439,8 +274469,8 @@
         "v": "Plaats je woning gratis, zet hem er voor € 695,- o | p.mt-1<div.mx-auto<section.border-y<div<main.flex-1<div.flex | /verkopen",
         "u": "https://makelaardijlimburg.nl/"
       },
-      "missers": 1,
-      "ontdekNa": 1798892811556
+      "missers": 2,
+      "ontdekNa": 1799499564599
     },
     "makelaardijlolkema.nl": {
       "paginas": {},
@@ -280736,7 +280766,7 @@
       "host": "mercari.nl",
       "kans": {
         "url": "https://www.mercari.nl/huurobjecten/",
-        "gezien": 1798866126649
+        "gezien": 1798894809240
       },
       "merk": {
         "p": 9,
@@ -280747,9 +280777,9 @@
         "o": 0,
         "b": "wp-content"
       },
-      "missers": 1,
-      "ontdekNa": 1798881961089,
-      "laatst": 1798536361089,
+      "missers": 2,
+      "ontdekNa": 1799499609240,
+      "laatst": 1798894809240,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "pauzeTot": 1798887726649
@@ -347389,7 +347419,7 @@
       "paginas": {},
       "host": "villea.nl",
       "nulRondes": 0,
-      "laatst": 1798547212536,
+      "laatst": 1798894766379,
       "status": "geen-aanbod-gevonden",
       "gevonden": 0,
       "methode": "automatisch",
@@ -347405,8 +347435,8 @@
         "v": "€ 2.500 per m² | strong.font-semibold<p<div.flex<div.flex<div.grid<div.mx-auto | /specificatie/2-slaapkamers/",
         "u": "https://villea.nl/specificatie/3-slaapkamers/"
       },
-      "missers": 1,
-      "ontdekNa": 1798892812536
+      "missers": 2,
+      "ontdekNa": 1799499566379
     },
     "villexwonen.nl": {
       "paginas": {},
@@ -364731,7 +364761,7 @@
       "gevonden": 0
     }
   },
-  "bijgewerkt": "2027-01-02T12:58:38.149Z",
+  "bijgewerkt": "2027-01-02T13:01:39.555Z",
   "versie": 5,
   "keur": 4
 }
